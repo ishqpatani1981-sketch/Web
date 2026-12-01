@@ -1,1 +1,48 @@
 # domain | result | date checked
+sharo.co.uk | skipped (already seen or chain) | 2026-12-01
+linktr.ee | skipped (already seen or chain) | 2026-12-01
+nileva.co.uk | skipped (already seen or chain) | 2026-12-01
+cheatmeals.co.uk | skipped (already seen or chain) | 2026-12-01
+caveloungebar.co.uk | skipped (already seen or chain) | 2026-12-01
+imageclub.as.me | skipped (already seen or chain) | 2026-12-01
+trimhub.co.uk | skipped (already seen or chain) | 2026-12-01
+hudsonmarshall.co.uk | skipped (already seen or chain) | 2026-12-01
+g.co | skipped (already seen or chain) | 2026-12-01
+knightsplc.com | skipped (already seen or chain) | 2026-12-01
+mioritabrasserie.co.uk | skipped (already seen or chain) | 2026-12-01
+art-of-barbering.jany.io | skipped (already seen or chain) | 2026-12-01
+levelheadbarbers.co.uk | skipped (already seen or chain) | 2026-12-01
+serenityrestaurant.com | skipped (already seen or chain) | 2026-12-01
+tikkanation.com | skipped (already seen or chain) | 2026-12-01
+justmortgages.co.uk | skipped (already seen or chain) | 2026-12-01
+turkish.co.uk | skipped (already seen or chain) | 2026-12-01
+jugaroo.co.uk | skipped (already seen or chain) | 2026-12-01
+martinsplace.com | skipped (already seen or chain) | 2026-12-01
+speedidrivingschool.co.uk | skipped (already seen or chain) | 2026-12-01
+toniandguy.com | skipped (already seen or chain) | 2026-12-01
+centreguru.pw | skipped (already seen or chain) | 2026-12-01
+rush.co.uk | skipped (already seen or chain) | 2026-12-01
+chickenvalleyuxbridge.com | skipped (already seen or chain) | 2026-12-01
+hotville.co.uk | skipped (already seen or chain) | 2026-12-01
+headmasters.com | skipped (already seen or chain) | 2026-12-01
+crispydosa.com | skipped (already seen or chain) | 2026-12-01
+flowerdeliveryhatchend.co.uk | no fault | 2026-12-01
+flowersbypost.org.uk | no fault | 2026-12-01
+alondoncleaning.co.uk | QUALIFIED: visible OAuthException error on homepage; Ltd on site | 2026-12-01
+skelectricalworks.uk | no fault (gmail address) | 2026-12-01
+fabflowers.co.uk | default hosting page, no business email | 2026-12-01
+floristhatchend.co.uk | no fault | 2026-12-01
+rupalflorist.co.uk | domain expired/for sale, no email | 2026-12-01
+a1harrowboilerrepairservices.co.uk | no fault, no email | 2026-12-01
+greensparkcleaningltd.co.uk | no fault (gmail address) | 2026-12-01
+haeotcleanservices.co.uk | no fault | 2026-12-01
+charter-house.net | weak (media player error only) | 2026-12-01
+mhsolicitors.com | no fault | 2026-12-01
+best4cleaning.com | no fault | 2026-12-01
+sitelift.site | no fault | 2026-12-01
+capitalcleanerslondon.co.uk | no fault | 2026-12-01
+mdxcleaning.com | no fault | 2026-12-01
+optimumcleaners.co.uk | no fault | 2026-12-01
+cslawuk.com | no fault | 2026-12-01
+beauidealarchitects.co.uk | no fault | 2026-12-01
+mlc.law | no fault, no email | 2026-12-01
