@@ -46,3 +46,26 @@ optimumcleaners.co.uk | no fault | 2026-12-01
 cslawuk.com | no fault | 2026-12-01
 beauidealarchitects.co.uk | no fault | 2026-12-01
 mlc.law | no fault, no email | 2026-12-01
+flowerdeliveryqueensbury.co.uk | skipped: same template network as flowerdeliveryhatchend (no fault) | 2026-12-02
+flowerdeliverystanmore.co.uk | skipped: same template network (no fault) | 2026-12-02
+flowersstanmore.co.uk | skipped: same template network (no fault) | 2026-12-02
+enchantedfloristry.com | no fault | 2026-12-02
+learnmax.co.uk | no fault (gmail) | 2026-12-02
+kamal-dhaliwal.co.uk | no fault | 2026-12-02
+luxbeautysalon.co.uk | no fault (yahoo) | 2026-12-02
+selinaspetals.com | no fault, no email | 2026-12-02
+insightfs.co.uk | QUALIFIED: footer Copyright 2019; Insight Financial Limited | 2026-12-02
+gg-architecture.co.uk | no fault | 2026-12-02
+harrowendoftenancy.uk | no content read, no email | 2026-12-02
+millschody.com | no fault | 2026-12-02
+ifa-affinity.co.uk | QUALIFIED: footer 2021; Affinity Financial Advisors Ltd | 2026-12-02
+capitallegalsolicitors.com | no fault | 2026-12-02
+saymur.co.uk | no fault | 2026-12-02
+roshremovals.co.uk | HELD: error "ERROR for site owner: Invalid site key", footer 2020, but Ltd not confirmed | 2026-12-02
+banavaid.com | no fault | 2026-12-02
+lawrencegrant.co.uk | weak (outdated-browser notice only) | 2026-12-02
+harrowdentist.com | no fault | 2026-12-02
+biharisamosa.uk | no fault, no email | 2026-12-02
+kokodoo.co.uk | no fault | 2026-12-02
+sskarchitects.com | QUALIFIED: placeholder "{title}" on page; SSK Architects Ltd | 2026-12-02
+yooparchitects.co.uk | no fault | 2026-12-02
