@@ -109,3 +109,23 @@ frontroomcoffee.co.uk | no fault | 2026-12-04
 polpitiya.co.uk | no fault | 2026-12-04
 lhlegal.co.uk | HELD: footer 2018 but Ltd not confirmed (Lighthouse Solicitors) | 2026-12-04
 vanitasbeautystudio.com | no fault, no email | 2026-12-04
+https://www.bizaccountingltd.com/ | no fault | 2026-12-05
+https://williamsfinancialservices.co.uk/ | no fault (c2026) | 2026-12-05
+http://www.ibarbeautysalon.com/ | no fault, gmail | 2026-12-05
+https://www.stylensmile.co.uk/ | HOLD: "Error: No connected account." c2024, hotmail, Ltd unconfirmed | 2026-12-05
+http://abstrkthairstudio.com/ | no email | 2026-12-05
+https://vmkaccountants.co.uk/ | no fault | 2026-12-05
+http://houseofam.co.uk/ | no email | 2026-12-05
+https://www.ghld.uk.com/ | no fault | 2026-12-05
+https://varshabeauty.co.uk/ | 403, no email | 2026-12-05
+http://www.ardenhousevets.co.uk/ | no fault, gmail | 2026-12-05
+http://www.atalaw.co.uk/ | c2022 + typo but sole practice (SRA) - skip | 2026-12-05
+https://www.crystalfs.co.uk/ | no fault | 2026-12-05
+http://www.edclord.com/ | no fault | 2026-12-05
+http://www.zinabeauty.uk/ | no fault | 2026-12-05
+https://www.solidumsolicitors.co.uk/ | no fault | 2026-12-05
+http://www.marksandmarks.eu/ | redirects to Law Society page, no email | 2026-12-05
+https://www.aschfordslaw.com/ | no fault | 2026-12-05
+http://www.makesworth.co.uk/ | no fault | 2026-12-05
+https://daralshawarma.co.uk/ | no email | 2026-12-05
+http://www.ammalsolicitors.co.uk/ | SENT: c2024, Ammal Solicitors Ltd | 2026-12-05
