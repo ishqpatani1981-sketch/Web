@@ -8,17 +8,18 @@ import { SectionReveal } from "@/components/motion/section-reveal";
 import { LocationMap } from "@/components/property/location-map";
 import { JsonLd } from "@/components/seo/json-ld";
 import { isDeliveryConfigured } from "@/lib/enquiry/deliver";
-import { DEPARTMENTS, type Department } from "@/lib/enquiry/schema";
+import { DEPARTMENTS, type Department } from "@/lib/enquiry/constants";
+import { pageMetadata } from "@/lib/metadata";
 import { absoluteUrl, addressLines, company, contact, documents } from "@/lib/site";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Contact us",
   description:
     "Call Major Estates on 020 8424 8686, email the sales, lettings or mortgage team, or visit our office at 77 High Street, Wealdstone, Harrow HA3 5DQ.",
-  alternates: { canonical: "/contact" },
-  openGraph: { title: "Contact Major Estates", url: "/contact" },
-};
+  path: "/contact",
+  shareTitle: "Contact Major Estates",
+});
 
 const teams = [
   { label: "Sales", email: contact.emails.sales },

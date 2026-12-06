@@ -28,24 +28,38 @@ export function RiseText({
   const words = text
     .split("*")
     .flatMap((segment, s) => segment.split(" ").filter(Boolean).map((word) => ({ word, italic: s % 2 === 1 })));
+  const animated = (
+    <span aria-hidden="true" className="block">
+      {words.map(({ word, italic }, i) => (
+        <Fragment key={`${word}-${i}`}>
+          <span className="-mt-[0.06em] -mb-[0.2em] inline-block overflow-hidden pt-[0.06em] pb-[0.2em] align-bottom">
+            <span
+              className={cn("inline-block animate-rise", italic && "italic")}
+              style={{ animationDelay: `${(delay + i * stagger).toFixed(2)}s` } as CSSProperties}
+            >
+              {word}
+            </span>
+          </span>
+          {i < words.length - 1 ? " " : null}
+        </Fragment>
+      ))}
+    </span>
+  );
+
+  // Screen readers get the sentence whole rather than word by word. A heading can carry it as
+  // aria-label, so the words exist once in the page (search engines and copy and paste see them
+  // once). Other elements may not be named that way, so they keep a visually hidden copy.
+  if (Tag === "h1" || Tag === "h2") {
+    return (
+      <Tag id={id} className={className} aria-label={plain}>
+        {animated}
+      </Tag>
+    );
+  }
   return (
     <Tag id={id} className={className}>
       <span className="sr-only">{plain}</span>
-      <span aria-hidden="true" className="block">
-        {words.map(({ word, italic }, i) => (
-          <Fragment key={`${word}-${i}`}>
-            <span className="-mt-[0.06em] -mb-[0.2em] inline-block overflow-hidden pt-[0.06em] pb-[0.2em] align-bottom">
-              <span
-                className={cn("inline-block animate-rise", italic && "italic")}
-                style={{ animationDelay: `${(delay + i * stagger).toFixed(2)}s` } as CSSProperties}
-              >
-                {word}
-              </span>
-            </span>
-            {i < words.length - 1 ? " " : null}
-          </Fragment>
-        ))}
-      </span>
+      {animated}
     </Tag>
   );
 }

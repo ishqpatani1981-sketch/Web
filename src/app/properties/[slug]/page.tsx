@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Fragment, Suspense } from "react";
+import { Fragment } from "react";
 import { PropertyEnquiryForm } from "@/components/forms/property-enquiry-form";
 import { RiseText } from "@/components/motion/rise-text";
 import { SectionReveal } from "@/components/motion/section-reveal";
@@ -15,45 +15,43 @@ import { Price } from "@/components/property/price";
 import { PropertyCard } from "@/components/property/property-card";
 import { ShareActions } from "@/components/property/share-actions";
 import { StatusBadge } from "@/components/property/status-badge";
-import { ListingSkeleton } from "@/components/property/listing-skeleton";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { ButtonAnchor, TextLink } from "@/components/ui/button";
 import { LETTINGS_DISCLAIMER, SALES_DISCLAIMER, SALES_MORTGAGE_NOTE } from "@/content/listing-notes";
+import { MISSING_LISTING_SLUG } from "@/data/listing-slugs";
 import { getPropertyBySlug, getPropertySlugs, getRelatedProperties, toCardData } from "@/data/properties";
 import { isDeliveryConfigured } from "@/lib/enquiry/deliver";
 import { listingTypeLabel } from "@/lib/format";
+import { clip, pageMetadata } from "@/lib/metadata";
 import { isStudio, statusGroup } from "@/lib/property-search";
 import { absoluteUrl, contact } from "@/lib/site";
 import { breadcrumbJsonLd, listingJsonLd } from "@/lib/structured-data";
-import type { DescriptionBlock, Property } from "@/types/property";
+import type { DescriptionBlock } from "@/types/property";
 
 export function generateStaticParams() {
-  return getPropertySlugs().map((slug) => ({ slug }));
+  // The extra slug is prerendered as the listing "not found" page (404). The proxy
+  // (src/proxy.ts) answers the address of any home that is not listed with it.
+  return [...getPropertySlugs(), MISSING_LISTING_SLUG].map((slug) => ({ slug }));
 }
 
 /** Size of the "-lg" variant the image loader serves for a photo (never upscaled). */
-function largeVariant(image: Property["images"][number]) {
-  const width = Math.min(1600, image.width);
-  return { url: image.src.replace(/\.webp$/, "-lg.webp"), width, height: Math.round((image.height * width) / image.width) };
-}
-
 export async function generateMetadata({ params }: PageProps<"/properties/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const p = getPropertyBySlug(slug);
-  if (!p) return { title: "Property not found" };
+  // The not-found page (not-found.tsx) sets its own title.
+  if (!p) notFound();
   const title = `${p.title}, ${p.location.displayAddress}`;
   const price = `${p.priceQualifier ? `${p.priceQualifier} ` : ""}${p.priceLabel}`;
-  const description = `${price}. ${p.summary}`.slice(0, 300);
-  const image = largeVariant(p.images[0]);
-  const path = `/properties/${p.slug}`;
-  return {
+  const { src, width, height } = p.shareImage;
+  return pageMetadata({
     title,
-    description,
-    alternates: { canonical: path },
-    openGraph: { type: "website", title, description, url: path, images: [{ ...image, alt: p.images[0].alt }] },
-    twitter: { card: "summary_large_image", title, description, images: [image.url] },
-  };
+    description: clip(`${price}. ${p.summary}`, 200),
+    path: `/properties/${p.slug}`,
+    shareTitle: title,
+    // The listing's first photo, as a JPEG cropped for link previews (built by the import).
+    images: [{ url: src, width, height, alt: p.images[0].alt }],
+  });
 }
 
 function Description({ blocks }: { blocks: DescriptionBlock[] }) {
@@ -84,17 +82,17 @@ function SectionHeading({ id, children }: { id: string; children: string }) {
   );
 }
 
-export default function PropertyPage({ params }: PageProps<"/properties/[slug]">) {
-  // Everything below depends on the slug, so it sits in Suspense: client navigations show the
-  // layout skeleton at once, while direct visits get the fully prerendered page.
-  return (
-    <Suspense fallback={<ListingSkeleton />}>
-      <Listing params={params} />
-    </Suspense>
-  );
-}
+/**
+ * Every listing is prerendered from generateStaticParams, so its whole page is in the static
+ * HTML and the gallery paints with the first frame of a direct visit (most visitors arrive
+ * from a portal, a search engine or a shared link). There is deliberately no Suspense
+ * boundary here: React holds a large streamed boundary back for about 300 ms before
+ * revealing it, which showed a skeleton first and delayed the main photo. A navigation
+ * into a listing therefore waits for its static payload instead of showing a skeleton.
+ */
+export const instant = false;
 
-async function Listing({ params }: Pick<PageProps<"/properties/[slug]">, "params">) {
+export default async function PropertyPage({ params }: PageProps<"/properties/[slug]">) {
   const { slug } = await params;
   const property = getPropertyBySlug(slug);
   if (!property) notFound();

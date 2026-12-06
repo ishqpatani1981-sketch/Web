@@ -59,7 +59,7 @@ export function StickyChapters({ chapters }: { chapters: Chapter[] }) {
           ))}
           <div className="absolute inset-x-0 bottom-0 z-10 flex items-center gap-5 bg-[linear-gradient(0deg,rgba(24,2,15,0.6),transparent)] px-7 pt-16 pb-6 text-white">
             <span className="tabular text-[0.75rem] font-semibold tracking-[0.2em]">
-              {pad(active + 1)} <span className="text-white/50">/ {pad(chapters.length)}</span>
+              {pad(active + 1)} <span className="text-white/70">/ {pad(chapters.length)}</span>
             </span>
             <span aria-hidden="true" className="relative h-px flex-1 bg-white/25">
               <motion.span

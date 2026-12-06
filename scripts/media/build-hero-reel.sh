@@ -66,7 +66,9 @@ ffmpeg -hide_banner -loglevel error -y -i "$OUT/master.mp4" -an -c:v libvpx-vp9 
   -row-mt 1 -tile-columns 2 -deadline good -cpu-used 2 -g 48 -pass 2 -passlogfile "$OUT/vp9" "$OUT/hero-1080.webm"
 rm -f "$OUT"/vp9*.log
 
-# Poster = the reel's first frame, so the swap from poster to video is invisible
+# Poster = the reel's first frame, so the swap from poster to video is invisible.
+# Publish into public/video under versioned names (hero-reel-v<N>-720.mp4, -1080.mp4, -1080.webm,
+# -poster.webp, -poster-960.webp): /video is cached for a year, so a new reel needs a new version.
 ffmpeg -hide_banner -loglevel error -y -i "$OUT/master.mp4" -frames:v 1 -q:v 3 "$OUT/hero-poster.jpg"
 ffmpeg -hide_banner -loglevel error -y -i "$OUT/master.mp4" -frames:v 1 -c:v libwebp -quality 78 "$OUT/hero-poster.webp"
 ls -la "$OUT"

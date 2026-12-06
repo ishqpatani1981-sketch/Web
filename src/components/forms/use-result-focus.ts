@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, type RefObject } from "react";
-import type { EnquiryState } from "@/lib/enquiry/schema";
+import type { EnquiryState } from "@/lib/enquiry/constants";
 
 /**
  * After the server answers, move focus to what changed: the first field with a

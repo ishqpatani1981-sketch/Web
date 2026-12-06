@@ -24,7 +24,7 @@
   --color-sand: #efe9e4;
   --color-ink: #221a1f;
   --color-ink-soft: #5b4e56;
-  --color-ink-faint: #8a7d85;
+  --color-ink-faint: #70646b;
   --color-line: #e5dce1;
   --color-line-strong: #cfc2c9;
 
@@ -392,8 +392,10 @@
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
 }

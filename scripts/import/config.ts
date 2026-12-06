@@ -14,6 +14,8 @@ export const paths = {
   cache: path.join(ROOT, ".cache/import"),
   /** Generated dataset consumed by the website. */
   dataset: path.join(ROOT, "src/data/listings.generated.json"),
+  /** Just the listing slugs, small enough for the request proxy (src/proxy.ts) to load. */
+  slugs: path.join(ROOT, "src/data/listing-slugs.generated.json"),
   /** Summary of the last import (counts, warnings). */
   report: path.join(ROOT, "src/data/import-report.json"),
   /** Optimised WebP images served by the website. */

@@ -117,6 +117,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJZQAAvmGRbzn5sQA/uGpUN2pIL3yi7EYTKwXB765enHenyMs5fxF7vE0lutIuxRYbj9Gt057s/AhPHlUFH73qkOAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2404/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [
       {
         "src": "/media/listings/2404/floorplan-0.webp",
@@ -268,6 +273,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAwAA4BaJQBOgBgP7ijd/gAA/teTkxssfQn9VXXI10l+VtvwIYVJ0nk642YWDglQo1Sct6jx6sE4VI2bsHjg6lEXw/MLJW897DCX/YJ77n9PwloAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2265/share.jpg",
+      "width": 1024,
+      "height": 538
+    },
     "floorplans": [
       {
         "src": "/media/listings/2265/floorplan-0.webp",
@@ -391,6 +401,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAwAA4BaJZwAAZgK2VyAAP57rfUbLl9isFu9NFeXRU6kvuBnQc1tM++eoZ1PtEivBz0wBWG2yI/pv5bQJVzlF4OYtcAoAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2539/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2539/floorplan-0.webp",
@@ -515,6 +530,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAwAA4BaJZQCdAYtfzP7Iw6JgAD+bAu9amZG+XqJKcXSSOaYAqE5VdL29J/3qkPY/GomVXoxc34Rmy2TpdVhapWKHXrZPvlRECTHb9RBPzFCNYIEjufp0ZgAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2242/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2242/floorplan-0.webp",
@@ -634,6 +654,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAwAA4BaJZACdAC1HnvzHAAAzh5SumI7sWj1ru8ZbFsetfqwLA9oco62sWRt8q8Jg3B0n5E4hqIdc2kXLj21tYyYTruV9lgJDvk8IFv0ZzRjvKXAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2538/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [
       {
         "src": "/media/listings/2538/floorplan-0.webp",
@@ -767,6 +792,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAA4BaJbACdAERFz+98AD+t+2VZLpQjrq3x1hFW+YfwtpBpFEOqh5/fW3vCpyJW2tPqaPHFeYNkVz51rxmpKCFfWymhfKkzCeXAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2327/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2327/floorplan-0.webp",
@@ -888,6 +918,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAwAA4BaJQBdgB6Wb/FfDxgA/sozeeNo1L/E39+dHt9UbXv3qb9rWqA55W5C/Hjvll0sFDxIyIxcj2JOH7TopU6ZzkLLOnPUCjw/oAAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2511/share.jpg",
+      "width": 1138,
+      "height": 597
+    },
     "floorplans": [
       {
         "src": "/media/listings/2511/floorplan-0.webp",
@@ -1023,6 +1058,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJQBdgMWMtq+ibEiqoAD3PJjQGA5gBy6ML1txDb0wRnG3eTcqnj+5a06ji7kMXuY9+OejsjLLCbDkTOTC44yX+PIckBxt0nBeRGt4AAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2301/share.jpg",
+      "width": 800,
+      "height": 420
+    },
     "floorplans": [
       {
         "src": "/media/listings/2301/floorplan-0.webp",
@@ -1198,6 +1238,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJZgCdAEQ9N5fNtb9AAD+0z1yuZFSXiC1aIMrzSH3ABbPGtEAuM5Abb7ioxkn8moy1KWKePP8x0EHrTIIHR3WQMv88qfRoxvYUpbzAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2537/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": null,
@@ -1369,6 +1414,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAwAA4BaJZwC7AEPh2/tqVbwAP6aklNBk1RzcWholDDHIOZn79NbXWrBJOFBYB0Grxqy/qy3zOF5XCs+AAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2388/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [
       {
         "src": "/media/listings/2388/floorplan-0.webp",
@@ -1509,6 +1559,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAgCdASoQAAwAA4BaJQBdj+AQWpihM7jXzDIuQWAA9ZR9om5olajQ3sSSxbkKvB7cvzrzYpfxGe7PeEc8trx+901R0wQj11kepe21BdwyGB9F8AnPXOoAGac4pkAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2413/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [
       {
         "src": "/media/listings/2413/floorplan-0.webp",
@@ -1670,6 +1725,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAwAA4BaJbACdAEX9E+2mq/PNQAA/ty4bdtOAkvCfzJ3l0eysx5XSrBgaHt6ExvAAHJ0ijK6aNQy5mLLFYTex5AUEbBrWKSg1LFZbq+xnyFFzwAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2429/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2429/floorplan-0.webp",
@@ -1850,6 +1910,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoMABAAA4BaJYgCdH8AGLDu1TW3xAD+jicF1/GHooHPPzjQqN5uV8aWlim7pBc/Gf1/EubZFqaqgJkQgcXc9B7SCJ8l188gHSZgC2rJULBni0xaZSWEfX4AAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2354/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2354/floorplan-0.webp",
@@ -1979,6 +2044,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAwAA4BaJYgC7AEUr1B14s96QAD+56/s5SAHTvdoVZ6FZHVvlNo21kK50Bn4x4NYFic608hEfS4YEr1/u0S33cvBGA0qCi4AAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2355/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2355/floorplan-0.webp",
@@ -2137,6 +2207,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAwAA4BaJZQCdAEWQ/x7yxbugAD88ktkzFNy2OCVjdoX+j2BreGhL75mkn/8Ly3CccrKli1oEDg+N2wPmWGoB3xEF0ackUjkYsIx0AA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2399/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [
       {
         "src": "/media/listings/2399/floorplan-0.webp",
@@ -2276,6 +2351,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoQAAwAA4BaJZACdAEPh+pg+VSGAAD+7mGMk2CIBvOfGZYApUxXPQMpZWbzxZqkR6sOWW/UOMTW3X9NJpMHijyeosEL1kD+M4AAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2356/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2356/floorplan-0.webp",
@@ -2438,6 +2518,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoMABAAA4BaJZAC7AEDe2oqewAAzZoETlqNv1jV0SP3nyuzsfEGA4mswrK6orz11RrhKfwtwune1eF532H2MTtK4AA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2462/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2462/floorplan-0.webp",
@@ -2598,6 +2683,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJYwCdAEQMiFhVd4AAP7wGqISKCTwYDuVjWNHYirS+jbgD95OJ6FLW3RR2AFhWXAYPB2s85VHEi/ffmwrXzg3QpYAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2205/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2205/floorplan-0.webp",
@@ -2746,6 +2836,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJYwAD4xrcSJrg5kAAPXSDCRUdvfASQDvjZLgdON7bV3B7xXVpbad4xUY9TkLb8CdntDTvPFv2uuTIXJXPUoy4Fj8YAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2442/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2442/floorplan-0.webp",
@@ -2902,6 +2997,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAwAA4BaJQBOgCHNgFWAAP7z8WIRQa61WBecK5/ydEWSon4inVEI5n5Qv48u9EdJkYbCISFeAHTgAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2305/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2305/floorplan-0.webp",
@@ -3066,6 +3166,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJZgCdAENuzwuoTgAAP7KBrVm/L6mnBdd5sxS+N7M1wAjA72vA9t8ZO8TaYgvAsNT5u29S0NtMM9NLpHU0kKRFSeAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2446/share.jpg",
+      "width": 537,
+      "height": 282
+    },
     "floorplans": [
       {
         "src": "/media/listings/2446/floorplan-0.webp",
@@ -3236,6 +3341,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJbACdAEO9IJrQwHQAPefjTB/s2jlyRt41fzXxo641Aa/MVHrPRWS/vfQXV83cvYAlp/E2oM8iVYv1vUyeNiMNvYGSw8AAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2199/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2199/floorplan-0.webp",
@@ -3439,6 +3549,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAwAA4BaJZgCdAEfbc5bRQ/IAAD+8Hp+AXLlzZCaj4M8tY39+UX8d8Y0qw981yZ4EMOp1lkuR/F6cSWPoJzvx5yGF1m7LtnTUAyf5dlLAAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2338/share.jpg",
+      "width": 720,
+      "height": 378
+    },
     "floorplans": [
       {
         "src": "/media/listings/2338/floorplan-0.webp",
@@ -3596,6 +3711,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAwAA4BaJbACdAELzGZlQneSAAD+qeiPrWEqT5AjP6Dmch8jncCkFBJBIULExfGuihuMt6WySBkHKfkX0S5IVmzGcD3/5KpFvgKERuBK6C20N+wn7/aCgAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2431/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2431/floorplan-0.webp",
@@ -3750,6 +3870,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJZgCdAEK9Lb02oAAAP7FF62D0F1fPOFc53I/v+CFRnSvq2uOT1BkNfBzmGkxEjRk6QGOcFcl66fvgY/vEIEW2BpXDSOVIXmJENhZkFkDAAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2378/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [
       {
         "src": "/media/listings/2378/floorplan-0.webp",
@@ -3899,6 +4024,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAwAA4BaJbACdACRXeEgjeAA/nvvbPWa7A5lKl0Ovb8ZYpjfPVi94R0BEN2hzksaMY7Bto716u/6bL+Sjiqaxq94swakusirOdR74s7+WHpAOeLhqqOrMAgaAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2322/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2322/floorplan-0.webp",
@@ -4108,6 +4238,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJbACdAD2NlZS1sPgAP7wG8JcV47ZCLkqyFjWV5lN2MzKb7KPSMEZZGUfQjbrhAMnI053m/A0IS8GPJ3Qj2WwNplIIfn4wAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2502/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2502/floorplan-0.webp",
@@ -4303,6 +4438,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJZACdAEfcbDZBwAA/vBNFYLBSTWqaF0f3Er0leadGUXk7fp1rALgtiHM1bd+fchbd3L47LU6LJDZ8HHdxA70AAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2298/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2298/floorplan-0.webp",
@@ -4518,6 +4658,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJbACdAD0YMosqguoAPyO968J/W6idegp+b61S+y5Xpkhwh4Rj+J3qz1ELtDmhb8in1UptNFQWf5lGYVdQ64wl7/PrbdqsmAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2389/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2389/floorplan-0.webp",
@@ -4776,6 +4921,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADQAQCdASoQAAwAA4BaJYgCdAYuknUtAAD5fAHP5dFM8KXeDrNqdEeA/x3xCWtQnUiGhg/bRyBhLv8Sz/06Ap7PysQAffMyYSjwp5d7XTL+zhWdNj8PoxzvP1zaku3lCexO3BLYAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2247/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [
       {
         "src": "/media/listings/2247/floorplan-0.webp",
@@ -5016,6 +5166,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJZAC7AEfpzHFOycvwAD+yPdEskI8BqZKmq/Y1rdM9gxkgFZ4A8KcLDOG55SZMvRA8GzLVImz9QoSs6oKlJnWMHaawAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/2543/share.jpg",
+      "width": 1080,
+      "height": 567
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -5094,6 +5249,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAQCdASoMABAAA4BaJYwC7ADYtg4AAP7ib8fHNC+S/p5ny/1mAA9Z/xuQRV7R7F2H3jeDKOmOdZrCMVWNidrOyjZ2FgQRl7mqGS1U28LQrW7gHir8nwpdC6XIKN7BAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10745987/share.jpg",
+      "width": 432,
+      "height": 227
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -5177,6 +5337,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMABAAA4BaJYwCsAEQ/eBPmSSAAP7uZOF33uQVbNjCgb7jTupYh85598raU1K8p07XDwxn1GPH1zLyqNs1YMLo9NoE9VaMWgAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10745248/share.jpg",
+      "width": 480,
+      "height": 252
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -5251,6 +5416,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoMABAAA4BaJQBOgBY+rOJgAP7qMUHGVzJCZQTu23H6S8AgKWXm0HwjeAG5b2ubdWG80n2R7ZErw5Ro6AFjSgZvX072CPXiwjAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10861566/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -5328,6 +5498,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoLABAAA4BaJZACdADdLK3AM9WAAP6Qt0SGxO1VdwcPtgJHxchwWfI9VVvrsO/ePeazDzJoIHsIe2YMYKMhkRCFKpwAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10190937/share.jpg",
+      "width": 800,
+      "height": 420
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -5428,6 +5603,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoJABAAA4BaJZQCdADbIGdKnVgA/thhdK2HjdOm+Y93UfDEaLrqy9EzzPu565TvxttWSHZtlH/6Ub1QjZOkAAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10602911/share.jpg",
+      "width": 1134,
+      "height": 595
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -5529,6 +5709,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoMABAAA4BaJYwCdAERB1JY6x0AAPZW4RikEZr34/N/9obgFYT9HTO/Wkr5r9/9oZv4LranVyAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10885602/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -5621,6 +5806,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoMABAAA4BaJYwCsAEWDyZOy4QAAP62CqZp+w5rYs7/uZ/X9PzL6fCVJrzCyw+8Iohjpbuvzr1iDwAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10397246/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -5724,6 +5914,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAgCdASoMABAAA4BaJZQCdAEfbj0ku4rAAP7tb/Mg8pAVFQEFSqZo/eeoAyJ3/l8zqpBAAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10190971/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -5819,6 +6014,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoMABAAA4BaJZwAAmZfJE92AAD2iGArvf5AC+gtw8vHQb15XbOezK3G0fihZpR3S7+Z8V+vyyBYaXL+bOW4XYwppqS0swAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10885840/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -5928,6 +6128,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoQAAwAA4BaJQBOgCKUXmqAAP5li3vgXG89ICkWaakaTbW3FhPTBL7tXJ67PvdApz4iO7eehwLlavN7Blg3HTKVpirmTBAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10190347/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6029,6 +6234,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoMABAAA4BaJQBOgCPOkkcq4AAA/o8rb5rAU5pbISGu0WcHaY+zbNl67FEJfQuNvJjw7zvf2PFyDHeU5aODT/5KKlO1H0KKGkAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10886646/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6130,6 +6340,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoMABAAA4BaJQBOgBuYVaUD9AAA/uroRkPIPeOpM2uuowjnoZAGnQW55NtDNgSGbgFUxjlEjHcd8dEYompgAAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191800/share.jpg",
+      "width": 1024,
+      "height": 538
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -6221,6 +6436,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAwAA4BaJQBOgB9CHMm0AAD+63luw+QYwVx81SbwNUZzxhEk+36gqxeZIb+kC3YN+nR7SpIddvRHGBklnoHJQ+izpxZfL60CaPAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10885035/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6348,6 +6568,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMABAAA4BaJQBOgCP8sT3lCnAAAP3ufxZY5TbYTzLfZPOvsJ1p2EJcwY77vAwTz1IA6IPCKyitoLAgHq409QEdFrR/mqvQ6RjgAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191726/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6441,6 +6666,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMABAAA4BaJQBOgCfITKRIbYgAAP7rcWnh2InE90DoIPWMzfOk0UlAyVCARuwYKXHTkptPYxL3fPin0EZo3om9fkBf+d1kGZbAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10887710/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6508,6 +6738,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJZACdAELz77qVcOAAP7yE0la6tUaOG/KMfG72jA51R+KXa0NN3siHT11uLiQlrWIvjV4SeHxn7MncVy9YOgQjBo5mygA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10190763/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6606,6 +6841,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAwAA4BaJZwAAxePUar4AP7wcD7R8kfQv3dnY+5lCM3mczO4ZIdr9utoYk9hcmuNhoYAPAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10753597/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6705,6 +6945,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAwAA4BaJYgC7ADc03CXgAD9T/6cppqa9Gr8Re8cWWGsdYCnc01bVEs062a9UXIquMIAgthJuJTAKuSRa9RXEhuv/AAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10190989/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -6811,6 +7056,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoMABAAA4BaJaQAAveIzaPYWgAA/vi4NZre7fRjYgNYnCf5DwPCWUugnzYWEoAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191782/share.jpg",
+      "width": 1138,
+      "height": 597
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -6905,6 +7155,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAwAA4BaJZQC7AEG2k1Y2AD9/RePYC44xzHiOErKSMu0w1jXqX+jvVCFzjSpbBza8SGXdNpAjOBsVTnj7WAAePnEq+AA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10596865/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -7018,6 +7273,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMABAAA4BaJYwCdAEDlY31KQAA/uDaAd1Q38/lMHDSPed/QyLsOu2yPrNJsAqg8MSDHI2S0KiMDlXT6Mw4jwdqn/dnOm91iIBbzZjRR6KAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10190556/share.jpg",
+      "width": 480,
+      "height": 252
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -7125,6 +7385,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAQCdASoMABAAA4BaJZQAAXTSiBAA/asxBELlqvblYTrK0NHYvodwCpWmHxnuqWtiHbNyLc3S+d31+RlujBGgV33i4AAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10886261/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -7263,6 +7528,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMABAAA4BaJZgCdADdJAxYrVVAAPynFDcljLVYaAj8ojuSriCPQ3cy5W48AlCzQQdk+k+M1otj6KURwvfdz16kiAAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10190951/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -7384,6 +7654,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoMABAAA4BaJQBOgBIk49iThQAA/cbs98yzntqkxe5ZDkTsLIXECLU5xI2o+u9uN+li/DAGhX9FBTcs+bvCJDIPcSm9waUNqLO7JmQo6RQAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10737512/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -7487,6 +7762,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAwAA4BaJZQCw7CIEUOIAAD+8eBVRE7nOgxpAMjiaz8jEux5EzQQuNwNDepExz131UAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10861136/share.jpg",
+      "width": 800,
+      "height": 420
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -7604,6 +7884,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMABAAA4BaJbACdAEOgj36jMOSAAD+WbM1Cf17zTOHp6SpTkW5FSuWg0+vmwI4kv4qgv5VgHRZNx/IBFl0yz4Bbw28YPGVfO/FdU5XXTgAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191789/share.jpg",
+      "width": 1024,
+      "height": 538
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -7721,6 +8006,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoMABAAA4BaJbACdADb69x58gAA/FT6UNrfA6DMHQBfZHSHxq0HpQQ34HuZb/tXjwHuOIGLjZAT7INXMxfWb31pQd0VYw58gAghJ4YAAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10886643/share.jpg",
+      "width": 618,
+      "height": 324
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -7820,6 +8110,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAkAA4BaJZQAAnSsMr5kAAD+hzxvcaHozXNO1y4KUv3D6uQfrnMQVPMaQ/2D/Lr0u5dHiw1wPCp0WBRtcYzJAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10546854/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -7918,6 +8213,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoMABAAA4BaJQBOgBs1OScUgAD8iCC14o9EzKZUJK4lVGwiamESiSdx1sbMbONAqFwxuVt7k3t0AA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10885195/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8019,6 +8319,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoMABAAA4BaJagCdAEWB68errAA/kmQ1DQymenjTFa3Xzd7Nww6DpmKAcb7lvdE7KBHtF8XzPxfhU/W5h8E0ZgcBNx1Hd3wmBI+boMDfIjHHAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10414604/share.jpg",
+      "width": 1150,
+      "height": 604
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8123,6 +8428,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMABAAA4BaJQBOgMX/1aw9CzrAAP7mB1IvXS/LXbRVH9b4gOZiBoaKq8G4YQDBrJb7a5ARRkjRkIMtHJkFFdtCPkWkeSyXMYYc3Y6jIcG/b0AA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10536831/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8243,6 +8553,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAwAA4BaJZwAAfY4ZtNLgAD+yizgxGqSZh/v3xAN96GvRt59oV7Tm0QwkSWN5StWzOUAmZyXz6T0olcXa1cCdKJ/IPW0oQAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10861751/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -8341,6 +8656,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoMABAAA4BaJQBOgBu1Vmun7mgA/opDMG0j+5yyPLIQNP/cW2ZNR/6gP5FfNk1ja+Mfm47OKMj4FVNh3PaLUXJ2u/PicV0AAAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10858454/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8484,6 +8804,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoMABAAA4BaJZgCdEf/geGey1q0AAD9w98T0IcA0xKzBnlRJZ3afBZzCZl6BhISmChwsES+d9btcZJACqBxuFRPj1seo8RRjg6NND/iLA/lIgAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10421896/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8598,6 +8923,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoMABAAA4BaJQBOgBuUnZn4aAAA/mPBHwaQXbL/ZV3a33+tGDOZO4BGnvDz7b9GmwPA7p0IR+XgAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10712361/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8715,6 +9045,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAgCdASoMABAAA4BaJbACdGuAAtMhg9v/gA4AAP7gfcBBc7skmD0UzqDcsWYa6c/KVDpKFt9CWNgxxSEDSD6UZODX/nybSJ1CpJvsd9pGWzFG5EZQAAAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191247/share.jpg",
+      "width": 1164,
+      "height": 611
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8810,6 +9145,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoMABAAA4BaJYgC7AEO+i4okeQA/utIP9MZnHL5S5X15LJm+L5zYb/VuwLXExwGri7rqEdngAA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191874/share.jpg",
+      "width": 576,
+      "height": 302
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -8939,6 +9279,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAgCdASoQAAwAA4BaJagCdAYtVlWbCAkntGAAAP7g1n7FVFDus53t454J7thEJOQTlEC+biEZoXbi7c+sFfMKmeAMMK0njVi8RPOySFQd764CWiytt/shALaswLBnoyFN9gAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191725/share.jpg",
+      "width": 480,
+      "height": 252
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -9007,6 +9352,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAwAA4BaJQBOgBuJvdlpLcAA/soPKqk2o0rq17MmCCT75MuN2N8gJsbkyl5kmQx9UplVJaJB47VrBMM3+PeFlmgTXIbSutGhjVjwYENTxNbHnOYAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10191565/share.jpg",
+      "width": 1024,
+      "height": 538
+    },
     "floorplans": [],
     "epc": null,
     "virtualTourUrl": null,
@@ -9136,6 +9486,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQAAwAA4BaJQBOgMXh5Z6YQNEu2AAA/mFql27/V/ZqjgGOLbkfjEXTZ+40dntr0lNWF3MYVaCfFO/ZBY+Gg9fhw8en2CzN2QuqGdZrc4mRn4cIoQOsCeAA"
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10886275/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -9251,6 +9606,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACQAQCdASoMABAAA4BaJZwAAlc1VAAA+mYrxE/p8ygJnjwvdsbxZe+GomOjVyhTa28XbVjk+AA="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10886636/share.jpg",
+      "width": 1086,
+      "height": 570
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -9385,6 +9745,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAwAA4BaJQBOgCDo+O8aAAD9doTGsxwHvj4TsW9IssnBB5RZn4fTmUuFTMtFT409luYz/0VPXG0+F1ITzoWmasGluImbs6g6YuejDMssL0ZSaZAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10689802/share.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -9530,6 +9895,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAwAA4BaJZQAD4qGxnaDhAAA/tYilHG/STKKJmbxbQ4P4vqYF+ZsyffN5fLDNbYiM5l18up9JztlTiQhh5Af+2K23l8+4Vrg/1dp/mAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10414747/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -9665,6 +10035,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJYgC7ADhRS9Qcl+AAP7VD7n17Az3fcNrz2fuCUQdiOc2uFAUjiJnGXBjIeFm89/Xxqskqhq6+zbaF0k9Bs9eHuJtTmIRhwAAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10667111/share.jpg",
+      "width": 640,
+      "height": 336
+    },
     "floorplans": [],
     "epc": {
       "image": {
@@ -9817,6 +10192,11 @@
         "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAQCdASoMABAAA4BaJYgCdADdh0e2RAD45K/ZEG2oM/8SFM/v2zdUJU4twogytIEM6GQvgCIK0M+GzB1ajLQcfv02fg7mDR7+a4kPOPSvtt6j19/NaKikWCasf+kXORJAAA=="
       }
     ],
+    "shareImage": {
+      "src": "/media/listings/majorestates-10852852/share.jpg",
+      "width": 480,
+      "height": 252
+    },
     "floorplans": [],
     "epc": {
       "image": {

@@ -2,7 +2,7 @@
 
 import { useActionState, useId, useRef } from "react";
 import { submitEnquiry } from "@/lib/enquiry/actions";
-import { LIMITS, initialEnquiryState } from "@/lib/enquiry/schema";
+import { LIMITS, initialEnquiryState } from "@/lib/enquiry/constants";
 import { DeliveryNotice } from "./delivery-notice";
 import { ChoiceField, FormProblem, FormSent, Honeypot, PrivacyNote, SubmitButton, TextArea, TextField } from "./fields";
 import { useResultFocus } from "./use-result-focus";

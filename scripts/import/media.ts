@@ -3,6 +3,7 @@
  *
  *   public/media/listings/<folder>/<nn>-sm.webp        800px wide photo
  *   public/media/listings/<folder>/<nn>-lg.webp        1600px wide photo
+ *   public/media/listings/<folder>/share.jpg           first photo, 1200 x 630 JPEG for link previews
  *   public/media/listings/<folder>/floorplan-<k>-{sm,lg}.webp
  *   public/media/listings/<folder>/epc.webp
  *
@@ -54,6 +55,33 @@ async function writeVariants(
   return { ...largest, blur };
 }
 
+/** Link-preview size and shape recommended by the social networks (1.91:1). */
+const SHARE = { width: 1200, height: 630 };
+
+/**
+ * The first photo as a JPEG cropped to 1.91:1, for social share previews. JPEG because
+ * some networks and messaging apps do not preview WebP. Never enlarges a small photo.
+ */
+async function writeShareImage(source: string, out: string): Promise<{ width: number; height: number }> {
+  if (!(await isFresh(out, source))) {
+    const meta = await sharp(source).metadata();
+    const turned = (meta.orientation ?? 1) >= 5;
+    const srcW = (turned ? meta.height : meta.width) ?? SHARE.width;
+    const srcH = (turned ? meta.width : meta.height) ?? SHARE.height;
+    const ratio = SHARE.width / SHARE.height;
+    const cropW = Math.min(srcW, Math.round(srcH * ratio));
+    const width = Math.min(SHARE.width, cropW);
+    const height = Math.round(width / ratio);
+    await sharp(source)
+      .rotate()
+      .resize(width, height, { fit: "cover", position: "centre" })
+      .jpeg({ quality: 80, mozjpeg: true })
+      .toFile(out);
+  }
+  const meta = await sharp(out).metadata();
+  return { width: meta.width ?? 0, height: meta.height ?? 0 };
+}
+
 export interface MediaInput {
   id: string;
   imageIndexes: number[];
@@ -64,6 +92,7 @@ export interface MediaInput {
 
 export interface MediaResult {
   images: PropertyImage[];
+  shareImage: { src: string; width: number; height: number };
   floorplans: PropertyImage[];
   epcImage: PropertyImage | null;
   epcExternalUrl: string | null;
@@ -96,6 +125,13 @@ export async function processListingMedia(input: MediaInput, opts: CacheOptions,
       blurDataURL: blur,
     } satisfies PropertyImage;
   });
+
+  // The first photo (already downloaded above) also becomes the share image.
+  const first = input.imageIndexes[0];
+  if (first === undefined) throw new Error(`${input.id}: listing has no photos`);
+  const firstOriginal = path.join(cacheDir, "photos", input.id, `${String(first).padStart(2, "0")}.jpg`);
+  const shareImage = { src: url("share.jpg"), ...(await writeShareImage(firstOriginal, path.join(outDir, "share.jpg"))) };
+  files.push("share.jpg");
 
   const floorplans: PropertyImage[] = [];
   for (const [k, fpUrl] of input.floorplans.entries()) {
@@ -147,7 +183,7 @@ export async function processListingMedia(input: MediaInput, opts: CacheOptions,
   for (const name of await readdir(outDir)) {
     if (!files.includes(name)) await rm(path.join(outDir, name), { force: true });
   }
-  return { images, floorplans, epcImage, epcExternalUrl, files };
+  return { images, shareImage, floorplans, epcImage, epcExternalUrl, files };
 }
 
 /** Delete media folders of listings that are no longer on the source website. */

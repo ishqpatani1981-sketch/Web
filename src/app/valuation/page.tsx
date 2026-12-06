@@ -10,16 +10,17 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ButtonAnchor } from "@/components/ui/button";
 import { stockImage } from "@/data/stock";
 import { isDeliveryConfigured } from "@/lib/enquiry/deliver";
+import { pageMetadata } from "@/lib/metadata";
 import { contact } from "@/lib/site";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Free property valuation",
   description:
     "Thinking of selling or letting, or just curious what your home is worth? Book a free, no obligation sales or lettings valuation with Major Estates in Harrow.",
-  alternates: { canonical: "/valuation" },
-  openGraph: { title: "Free, no obligation valuation | Major Estates", url: "/valuation" },
-};
+  path: "/valuation",
+  shareTitle: "Free, no obligation valuation | Major Estates",
+});
 
 const linkClass = "text-plum-700 underline decoration-plum-300 underline-offset-4 hover:text-plum-900";
 

@@ -15,11 +15,14 @@ import { getAvailability, getLocationSuggestions, getShowcaseProperties, toCardD
 import { stockImage } from "@/data/stock";
 import { approach, services } from "@/content/services";
 import { featuredTestimonials } from "@/content/testimonials";
+import { pageMetadata } from "@/lib/metadata";
+import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: { absolute: "Major Estates | Independent estate & letting agents in Harrow" },
-  alternates: { canonical: "/" },
-};
+  description: site.description,
+  path: "/",
+});
 
 export default function HomePage() {
   const availability = getAvailability();

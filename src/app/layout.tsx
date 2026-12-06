@@ -5,7 +5,8 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { MotionProvider } from "@/components/motion/motion-provider";
 import { JsonLd } from "@/components/seo/json-ld";
-import { site } from "@/lib/site";
+import { baseOpenGraph, defaultShareImage } from "@/lib/metadata";
+import { indexable, site } from "@/lib/site";
 import { organizationJsonLd } from "@/lib/structured-data";
 import "./globals.css";
 
@@ -37,12 +38,10 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   formatDetection: { telephone: false, address: false, email: false },
-  openGraph: {
-    type: "website",
-    siteName: site.name,
-    locale: "en_GB",
-  },
-  twitter: { card: "summary_large_image" },
+  openGraph: { ...baseOpenGraph, images: [defaultShareImage] },
+  twitter: { card: "summary_large_image", images: [defaultShareImage] },
+  // Until the real domain is configured, and on previews, ask search engines not to index (see src/lib/site.ts).
+  robots: indexable ? undefined : { index: false, follow: false },
 };
 
 export const viewport: Viewport = {

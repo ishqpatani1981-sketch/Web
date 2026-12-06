@@ -1,5 +1,10 @@
+import type { Metadata } from "next";
 import { RiseText } from "@/components/motion/rise-text";
 import { ButtonLink, TextLink } from "@/components/ui/button";
+
+export const metadata: Metadata = {
+  title: "Property not found",
+};
 
 /** Shown for listing addresses we don't have, such as an old link to a home that has since come off the market. */
 export default function ListingNotFound() {

@@ -38,7 +38,8 @@ export function PageHero({
           src={image.src}
           alt=""
           fill
-          preload
+          loading="eager"
+          fetchPriority="high"
           sizes="100vw"
           placeholder={image.blurDataURL as `data:image/${string}`}
           className="animate-settle object-cover"

@@ -62,7 +62,7 @@ export function SiteFooter() {
         <nav aria-label="Footer" className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:col-span-5">
           {columns.map((col) => (
             <div key={col.heading}>
-              <h2 className="eyebrow mb-5 text-white/45">{col.heading}</h2>
+              <h2 className="eyebrow mb-5 text-white/60">{col.heading}</h2>
               <ul className="space-y-3 text-[0.9375rem]">
                 {col.links.map((l) => (
                   <li key={l.href}>
@@ -77,7 +77,7 @@ export function SiteFooter() {
         </nav>
 
         <div className="lg:col-span-3">
-          <h2 className="eyebrow mb-5 text-white/45">Visit or call</h2>
+          <h2 className="eyebrow mb-5 text-white/60">Visit or call</h2>
           <address className="text-[0.9375rem] leading-relaxed not-italic">
             {addressLines.map((line) => (
               <span key={line} className="block">
@@ -112,7 +112,7 @@ export function SiteFooter() {
 
       <div className="container-page border-t border-white/10 py-8">
         <ul className="flex flex-wrap items-center gap-x-8 gap-y-3 text-[0.75rem] tracking-[0.08em] text-white/55 uppercase">
-          <li className="text-white/40">Members of</li>
+          <li className="text-white/60">Members of</li>
           {memberships.map((m) => (
             <li key={m.short}>
               <a
@@ -128,7 +128,7 @@ export function SiteFooter() {
         </ul>
       </div>
 
-      <div className="container-page space-y-3 border-t border-white/10 py-8 text-[0.75rem] leading-relaxed text-white/45">
+      <div className="container-page space-y-3 border-t border-white/10 py-8 text-[0.75rem] leading-relaxed text-white/60">
         <p>
           {company.agency.name} trading as {company.agency.tradingAs}. Company registration no. {company.agency.number}.{" "}
           {company.financial.name}. Company registration no. {company.financial.number}.
@@ -144,7 +144,7 @@ export function SiteFooter() {
           </a>
           ). Property listings last updated {listingsUpdatedLabel}.
         </p>
-        <p className="text-white/35">
+        <p className="text-white/55">
           © {new Date(listingsImportedAt).getFullYear()} {site.name}
         </p>
       </div>

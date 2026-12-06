@@ -4,11 +4,11 @@ import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion
 import { Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { preload } from "react-dom";
-import { LUXE } from "@/components/motion/section-reveal";
 import { ButtonLink } from "@/components/ui/button";
 
-const POSTER = "/video/hero-poster.webp";
-const POSTER_SMALL = "/video/hero-poster-960.webp";
+// Files under /video are cached for a year, so a new film or poster needs a new version in its name.
+const POSTER = "/video/hero-reel-v1-poster.webp";
+const POSTER_SMALL = "/video/hero-reel-v1-poster-960.webp";
 
 type Word = { text: string; italic?: boolean; order: number };
 const LINES: Word[][] = [
@@ -24,8 +24,10 @@ function subscribe(onChange: () => void) {
   return () => query.removeEventListener("change", onChange);
 }
 function canPlayVideo() {
-  const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData === true;
-  return !saveData && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
+  // Skip the film when the visitor saves data or is on a slow connection; the still poster stays.
+  const slow = connection?.saveData === true || /(^|-)(2g|3g)$/.test(connection?.effectiveType ?? "");
+  return !slow && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
 export function Hero({ forSale, toRent }: { forSale: number; toRent: number }) {
@@ -113,51 +115,42 @@ export function Hero({ forSale, toRent }: { forSale: number; toRent: number }) {
         className="container-page relative pb-28 sm:pb-32 lg:pb-36"
         style={reduceMotion ? undefined : { y: copyY, opacity: copyOpacity }}
       >
-        <motion.p
-          className="eyebrow mb-6 text-white/75 sm:mb-8"
-          initial={reduceMotion ? false : { opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, ease: LUXE, delay: 0.15 }}
-        >
+        {/* Entrance animations are CSS, so they start with the first paint rather than after the
+            JavaScript has loaded; on a slow phone that is the difference between the headline and
+            introduction appearing at once and appearing seconds later. */}
+        <p className="eyebrow mb-6 animate-fade-up text-white/75 sm:mb-8" style={{ animationDelay: "0.15s" }}>
           Major Estates · Harrow
-        </motion.p>
+        </p>
 
-        <h1 className="text-display-2xl font-light">
-          <span className="sr-only">{HEADLINE}</span>
+        {/* The words are animated one by one, so the heading takes its name from aria-label and the
+            split copy is hidden from screen readers. The words exist once in the page, so search engines
+            and copy and paste see the headline once. */}
+        <h1 className="text-display-2xl font-light" aria-label={HEADLINE}>
           <span aria-hidden="true">
             {LINES.map((line, li) => (
               <span key={li} className="block">
-                {line.map((word, wi) => {
-                  const i = word.order;
-                  return (
-                    <span key={word.text}>
-                      <span className="-mt-[0.08em] -mb-[0.22em] inline-block overflow-hidden pt-[0.08em] pb-[0.22em] align-bottom">
-                        <motion.span
-                          data-reveal=""
-                          className={`inline-block will-change-transform ${word.italic ? "font-display italic text-plum-100" : ""}`}
-                          initial={reduceMotion ? false : { y: "115%" }}
-                          animate={{ y: "0%" }}
-                          transition={{ duration: 1.2, ease: LUXE, delay: 0.25 + i * 0.075 }}
-                        >
-                          {word.text}
-                        </motion.span>
+                {/* Keeps a space between the lines in the page text ("in Something"). */}
+                {li > 0 ? " " : null}
+                {line.map((word, wi) => (
+                  <span key={word.text}>
+                    <span className="-mt-[0.08em] -mb-[0.22em] inline-block overflow-hidden pt-[0.08em] pb-[0.22em] align-bottom">
+                      <span
+                        className={`inline-block animate-rise ${word.italic ? "font-display italic text-plum-100" : ""}`}
+                        style={{ animationDelay: `${(0.25 + word.order * 0.075).toFixed(3)}s`, animationDuration: "1.2s" }}
+                      >
+                        {word.text}
                       </span>
-                      {wi < line.length - 1 ? " " : null}
                     </span>
-                  );
-                })}
+                    {wi < line.length - 1 ? " " : null}
+                  </span>
+                ))}
               </span>
             ))}
           </span>
         </h1>
 
         <div className="mt-8 flex flex-col gap-10 sm:mt-10 lg:flex-row lg:items-end lg:justify-between">
-          <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: LUXE, delay: 0.95 }}
-            className="max-w-xl"
-          >
+          <div className="max-w-xl animate-fade-up" style={{ animationDelay: "0.7s", animationDuration: "1s" }}>
             <p className="text-[1.0625rem] leading-relaxed text-white/85 sm:text-lg">
               Discover exceptional properties and a more personal approach to property.
             </p>
@@ -169,14 +162,9 @@ export function Hero({ forSale, toRent }: { forSale: number; toRent: number }) {
                 Contact Our Team
               </ButtonLink>
             </div>
-          </motion.div>
+          </div>
 
-          <motion.dl
-            initial={reduceMotion ? false : { opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1.2, delay: 1.3 }}
-            className="flex gap-10 text-white/80"
-          >
+          <dl className="flex animate-fade-up gap-10 text-white/80" style={{ animationDelay: "1.05s", animationDuration: "1.2s" }}>
             <div>
               <dt className="eyebrow text-white/55">For sale</dt>
               <dd className="font-display tabular mt-1 text-4xl text-white">{forSale}</dd>
@@ -185,7 +173,7 @@ export function Hero({ forSale, toRent }: { forSale: number; toRent: number }) {
               <dt className="eyebrow text-white/55">To rent</dt>
               <dd className="font-display tabular mt-1 text-4xl text-white">{toRent}</dd>
             </div>
-          </motion.dl>
+          </dl>
         </div>
       </motion.div>
 

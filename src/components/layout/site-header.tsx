@@ -279,13 +279,13 @@ export function SiteHeader() {
               className="container-page grid shrink-0 gap-6 border-t border-white/15 py-8 text-sm text-white/70 sm:grid-cols-2"
             >
               <div>
-                <p className="eyebrow mb-2 text-white/50">Call</p>
+                <p className="eyebrow mb-2 text-white/60">Call</p>
                 <a href={contact.phoneHref} className="tabular text-lg text-white">
                   {contact.phone}
                 </a>
               </div>
               <div>
-                <p className="eyebrow mb-2 text-white/50">Visit</p>
+                <p className="eyebrow mb-2 text-white/60">Visit</p>
                 <p>
                   {contact.address.street}, {contact.address.locality}, {contact.address.town} {contact.address.postcode}
                 </p>

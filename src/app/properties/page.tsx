@@ -4,6 +4,7 @@ import { PropertySearch } from "@/components/search/property-search";
 import { SearchSkeleton } from "@/components/search/search-skeleton";
 import { JsonLd } from "@/components/seo/json-ld";
 import { getAllProperties, getAvailability, getLocationSuggestions, listingsUpdatedLabel, toCardData } from "@/data/properties";
+import { pageMetadata } from "@/lib/metadata";
 import { parseSearchParams } from "@/lib/property-search";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
@@ -26,12 +27,7 @@ export async function generateMetadata({ searchParams }: PageProps<"/properties"
         : `Search ${sale.available} homes for sale and ${rent.available} to rent with Major Estates, independent estate and letting agents in Harrow.`;
   // Filtered views share the canonical URL of their Buy / Rent listing.
   const canonical = type === "all" ? "/properties" : `/properties?type=${type}`;
-  return {
-    title: TITLES[type],
-    description,
-    alternates: { canonical },
-    openGraph: { title: TITLES[type], description, url: canonical },
-  };
+  return pageMetadata({ title: TITLES[type], description, path: canonical });
 }
 
 export default function PropertiesPage({ searchParams }: PageProps<"/properties">) {

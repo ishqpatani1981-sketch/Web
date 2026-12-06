@@ -63,7 +63,7 @@ export function Showcase({ properties, total }: { properties: PropertyCardData[]
         {properties.map((p, i) => (
           <div key={p.id} className="w-[82vw] flex-none snap-start sm:w-[58vw] lg:w-[32vw] xl:w-[27vw]">
             <p className="eyebrow tabular mb-4 text-ink-faint">
-              {String(i + 1).padStart(2, "0")} <span className="text-line-strong">/ {String(properties.length).padStart(2, "0")}</span>
+              {String(i + 1).padStart(2, "0")} <span className="text-ink-faint">/ {String(properties.length).padStart(2, "0")}</span>
             </p>
             <PropertyCard property={p} sizes="(min-width: 1280px) 27vw, (min-width: 1024px) 32vw, (min-width: 640px) 58vw, 82vw" />
           </div>

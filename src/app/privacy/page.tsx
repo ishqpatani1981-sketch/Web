@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal/legal-page";
 import type { LegalBlock } from "@/components/legal/legal-document";
 import privacy from "@/content/legal/privacy-policy.json";
+import { pageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Privacy notice",
-  description: "How Major Estates Harrow Ltd handles your personal data, your rights, and who to contact about data protection.",
-  alternates: { canonical: "/privacy" },
-};
+  description:
+    "How Major Estates Harrow Ltd handles your personal data, your rights, and who to contact about data protection.",
+  path: "/privacy",
+});
 
 /**
  * The agent's privacy notice as published on majorestate.com. Before launch the

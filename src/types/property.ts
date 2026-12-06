@@ -89,6 +89,8 @@ export interface Property {
   description: DescriptionBlock[];
   features: string[];
   images: PropertyImage[];
+  /** The first photo cropped to 1.91:1 and saved as JPEG, for link previews on social networks and messaging apps. */
+  shareImage: { src: string; width: number; height: number };
   floorplans: PropertyImage[];
   epc: EnergyCertificate | null;
   virtualTourUrl: string | null;

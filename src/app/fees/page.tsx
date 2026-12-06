@@ -9,16 +9,16 @@ import { SectionReveal } from "@/components/motion/section-reveal";
 import { JsonLd } from "@/components/seo/json-ld";
 import { COMPLAINTS, LANDLORD_FEES } from "@/content/fees";
 import { TENANT_FEES } from "@/content/listing-notes";
+import { pageMetadata } from "@/lib/metadata";
 import { company, contact, documents } from "@/lib/site";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Fees and documents",
   description:
     "Major Estates landlord and tenant fees, Client Money Protection, deposit protection with the Tenancy Deposit Scheme, and our complaints procedure.",
-  alternates: { canonical: "/fees" },
-  openGraph: { title: "Fees and documents | Major Estates", url: "/fees" },
-};
+  path: "/fees",
+});
 
 const linkClass = "text-plum-700 underline decoration-plum-300 underline-offset-4 hover:text-plum-900";
 

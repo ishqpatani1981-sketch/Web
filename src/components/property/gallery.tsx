@@ -158,8 +158,9 @@ export function PropertyGallery({
                 alt={photo.alt}
                 fill
                 sizes={tileSizes(i, count)}
-                preload={i === 0}
-                loading={i === 0 ? undefined : "lazy"}
+                // The first photo is the page's largest element: fetch it first, at high priority.
+                loading={i === 0 ? "eager" : "lazy"}
+                fetchPriority={i === 0 ? "high" : undefined}
                 placeholder={photo.blurDataURL as `data:image/${string}`}
                 className="animate-settle object-cover transition-transform duration-[1400ms] ease-[var(--ease-luxe)] group-hover/tile:scale-[1.035]"
                 style={{ animationDelay: `${Math.min(i, 4) * 0.08}s` }}

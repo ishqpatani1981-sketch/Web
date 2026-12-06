@@ -9,16 +9,17 @@ import { JsonLd } from "@/components/seo/json-ld";
 import { ButtonAnchor, ButtonLink } from "@/components/ui/button";
 import { serviceNotes, services, type Service } from "@/content/services";
 import { stockImage } from "@/data/stock";
+import { pageMetadata } from "@/lib/metadata";
 import { absoluteUrl, company, contact, documents } from "@/lib/site";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Services: selling, buying, lettings, management and mortgages",
   description:
     "Sales, lettings, property management, free valuations and independent, whole-of-market mortgage advice from Major Estates on Wealdstone High Street, Harrow.",
-  alternates: { canonical: "/services" },
-  openGraph: { title: "Services | Major Estates", url: "/services" },
-};
+  path: "/services",
+  shareTitle: "Services | Major Estates",
+});
 
 const pad = (n: number) => String(n).padStart(2, "0");
 

@@ -3,7 +3,10 @@
 import { useRef } from "react";
 import { gsap, useGSAP } from "@/components/motion/gsap";
 
-/** A statement whose words brighten one by one as it scrolls through the viewport. */
+/**
+ * A statement whose words darken one by one as it scrolls through the viewport.
+ * Words wait at half strength, which still reads at 3:1 for text this size.
+ */
 export function IntroStatement({ eyebrow, text, children }: { eyebrow: string; text: string; children?: React.ReactNode }) {
   const scope = useRef<HTMLDivElement>(null);
 
@@ -13,7 +16,7 @@ export function IntroStatement({ eyebrow, text, children }: { eyebrow: string; t
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         gsap.fromTo(
           "[data-word]",
-          { opacity: 0.16 },
+          { opacity: 0.5 },
           {
             opacity: 1,
             ease: "none",

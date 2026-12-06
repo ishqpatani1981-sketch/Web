@@ -8,7 +8,7 @@
  *
  * See docs/LISTINGS.md for the full update process.
  */
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { datasetSchema } from "../../src/lib/property-schema";
 import type { ListingType, Property } from "../../src/types/property";
@@ -25,6 +25,16 @@ const pageOpts: CacheOptions = { useCache: pagesFromCache, offline };
 const mediaOpts: CacheOptions = { useCache: !args.has("--refresh-media"), offline };
 
 const htmlCache = (...parts: string[]) => path.join(paths.cache, "html", ...parts);
+
+/** `importedAt` from the last report, if there is one. */
+async function previousImportDate(): Promise<string | null> {
+  try {
+    const report = JSON.parse(await readFile(paths.report, "utf8")) as { importedAt?: unknown };
+    return typeof report.importedAt === "string" ? report.importedAt : null;
+  } catch {
+    return null;
+  }
+}
 const log = (...m: unknown[]) => console.log("[import]", ...m);
 
 async function collectCards(kind: ListingType, instruction: string, warnings: string[]): Promise<RawCard[]> {
@@ -92,6 +102,7 @@ async function main() {
     properties.push({
       ...d.fields,
       images: media.images,
+      shareImage: media.shareImage,
       floorplans: media.floorplans,
       epc: media.epcImage || media.epcExternalUrl ? { image: media.epcImage, externalUrl: media.epcExternalUrl } : null,
     });
@@ -103,10 +114,12 @@ async function main() {
 
   await mkdir(path.dirname(paths.dataset), { recursive: true });
   await writeFile(paths.dataset, `${JSON.stringify(dataset, null, 2)}\n`, "utf8");
+  await writeFile(paths.slugs, `${JSON.stringify(dataset.map((p) => p.slug), null, 2)}\n`, "utf8");
 
   const count = (pred: (p: Property) => boolean) => dataset.filter(pred).length;
   const report = {
-    importedAt: new Date().toISOString(),
+    // When pages come from the cache (--offline, --media-only), the listings were last fetched at the previous import.
+    importedAt: (pagesFromCache && (await previousImportDate())) || new Date().toISOString(),
     source: SOURCE_BASE,
     totals: {
       listings: dataset.length,

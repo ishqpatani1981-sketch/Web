@@ -6,7 +6,7 @@ import { useFormStatus } from "react-dom";
 import type { ReactNode } from "react";
 import { buttonClasses } from "@/components/ui/button";
 import { cn } from "@/lib/cn";
-import { HONEYPOT_FIELD, type EnquiryState } from "@/lib/enquiry/schema";
+import { HONEYPOT_FIELD, type EnquiryState } from "@/lib/enquiry/constants";
 
 type Common = {
   id: string;

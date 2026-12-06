@@ -44,6 +44,11 @@ export const propertySchema = z.object({
   description: z.array(block),
   features: z.array(z.string().min(1)),
   images: z.array(image).min(1),
+  shareImage: z.object({
+    src: z.string().regex(/^\/media\/.+\.jpg$/),
+    width: z.number().int().positive(),
+    height: z.number().int().positive(),
+  }),
   floorplans: z.array(image),
   epc: z.object({ image: image.nullable(), externalUrl: z.string().url().nullable() }).nullable(),
   virtualTourUrl: z.string().url().nullable(),

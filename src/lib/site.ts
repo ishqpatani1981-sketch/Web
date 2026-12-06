@@ -6,13 +6,42 @@
  * experience: 25 / 32 / 35; landlords: 400 / 450) the conservative figure is used.
  */
 
-function resolveSiteUrl(): string {
-  const explicit = process.env.NEXT_PUBLIC_SITE_URL;
-  if (explicit) return explicit.replace(/\/$/, "");
-  const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
+type SiteEnv = Partial<
+  Record<"NEXT_PUBLIC_SITE_URL" | "VERCEL_ENV" | "VERCEL_PROJECT_PRODUCTION_URL" | "VERCEL_BRANCH_URL" | "VERCEL_URL", string>
+>;
+
+const processEnv: SiteEnv = {
+  NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+  VERCEL_ENV: process.env.VERCEL_ENV,
+  VERCEL_PROJECT_PRODUCTION_URL: process.env.VERCEL_PROJECT_PRODUCTION_URL,
+  VERCEL_BRANCH_URL: process.env.VERCEL_BRANCH_URL,
+  VERCEL_URL: process.env.VERCEL_URL,
+};
+
+/**
+ * The site's public address, for canonical links, the sitemap and share images.
+ * Set NEXT_PUBLIC_SITE_URL to the real domain at launch. Until then a Vercel
+ * production build uses the project's production domain, and a preview uses its
+ * own deployment URL so links and images resolve there.
+ */
+export function resolveSiteUrl(env: SiteEnv = processEnv): string {
+  const explicit = env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (explicit) return explicit.replace(/\/+$/, "");
+  const vercel = env.VERCEL_ENV === "production" ? env.VERCEL_PROJECT_PRODUCTION_URL : (env.VERCEL_BRANCH_URL ?? env.VERCEL_URL);
   if (vercel) return `https://${vercel}`;
   return "http://localhost:3000";
 }
+
+/**
+ * Whether search engines may index the site: only once NEXT_PUBLIC_SITE_URL names
+ * its real domain, and never on a preview deployment. This keeps a test or
+ * staging copy from competing with the live site for the same listings.
+ */
+export function isIndexable(env: SiteEnv = processEnv): boolean {
+  return Boolean(env.NEXT_PUBLIC_SITE_URL?.trim()) && (env.VERCEL_ENV ?? "production") === "production";
+}
+
+export const indexable = isIndexable();
 
 export const site = {
   name: "Major Estates",

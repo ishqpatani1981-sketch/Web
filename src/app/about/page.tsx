@@ -10,16 +10,17 @@ import { ButtonAnchor, ButtonLink } from "@/components/ui/button";
 import { aboutChapters, aboutIntro, membershipNotes } from "@/content/about";
 import { testimonials } from "@/content/testimonials";
 import { stockImage } from "@/data/stock";
+import { pageMetadata } from "@/lib/metadata";
 import { addressLines, company, contact, memberships } from "@/lib/site";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "About us",
   description:
     "A well established, independent estate and letting agent on Wealdstone High Street, Harrow, with over 30 years’ experience in the property industry and a dedicated, named contact for every client.",
-  alternates: { canonical: "/about" },
-  openGraph: { title: "About Major Estates", url: "/about" },
-};
+  path: "/about",
+  shareTitle: "About Major Estates",
+});
 
 const facts = [
   { value: "30+", spoken: "Over 30", label: "Years’ experience in the property industry" },
@@ -114,7 +115,7 @@ export default function AboutPage() {
                 </p>
                 <dl className="mt-8 grid gap-6 border-t border-white/15 pt-8 sm:grid-cols-2">
                   <div>
-                    <dt className="eyebrow text-white/50">Office</dt>
+                    <dt className="eyebrow text-white/60">Office</dt>
                     <dd className="mt-2">
                       <a href={contact.phoneHref} className="font-display tabular text-2xl hover:text-plum-200">
                         {contact.phone}
@@ -122,7 +123,7 @@ export default function AboutPage() {
                     </dd>
                   </div>
                   <div>
-                    <dt className="eyebrow text-white/50">Mobile</dt>
+                    <dt className="eyebrow text-white/60">Mobile</dt>
                     <dd className="mt-2">
                       <a href={adviser.mobileHref} className="font-display tabular text-2xl hover:text-plum-200">
                         {adviser.mobile}
@@ -130,7 +131,7 @@ export default function AboutPage() {
                     </dd>
                   </div>
                   <div className="sm:col-span-2">
-                    <dt className="eyebrow text-white/50">Email</dt>
+                    <dt className="eyebrow text-white/60">Email</dt>
                     <dd className="mt-2">
                       <a href={`mailto:${contact.emails.mortgages}`} className="link-underline pb-0.5 text-[1.0625rem] text-white/90 hover:text-white">
                         {contact.emails.mortgages}

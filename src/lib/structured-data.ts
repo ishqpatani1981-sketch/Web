@@ -1,4 +1,5 @@
 import type { Property } from "@/types/property";
+import { largeVariant } from "./media";
 import { absoluteUrl, company, contact, site, socials } from "./site";
 
 const ORG_ID = "/#organization";
@@ -56,7 +57,7 @@ export function listingJsonLd(p: Property) {
     url,
     name: `${p.title}, ${p.location.displayAddress}`,
     description: p.summary,
-    image: p.images.slice(0, 6).map((img) => absoluteUrl(img.src.replace(/\.webp$/, "-lg.webp"))),
+    image: p.images.slice(0, 6).map((img) => absoluteUrl(largeVariant(img).url)),
     provider: { "@id": absoluteUrl(ORG_ID) },
     offers: p.price
       ? {

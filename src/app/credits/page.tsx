@@ -7,13 +7,15 @@ import { Stagger } from "@/components/motion/reveal";
 import { JsonLd } from "@/components/seo/json-ld";
 import { heroClips, licences } from "@/content/credits";
 import { allStockImages } from "@/data/stock";
+import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Image and video credits",
-  description: "Credits and licences for the photography, video, fonts and icons used on the Major Estates website.",
-  alternates: { canonical: "/credits" },
-};
+  description:
+    "Credits and licences for the photography, video, fonts and icons used on the Major Estates website.",
+  path: "/credits",
+});
 
 const linkClass = "text-plum-700 underline decoration-plum-300 underline-offset-4 hover:text-plum-900";
 
