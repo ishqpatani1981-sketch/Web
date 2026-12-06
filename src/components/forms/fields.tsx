@@ -142,7 +142,13 @@ export function SelectField({
   return (
     <div className={className}>
       <Label id={id} label={label} required={required} />
+      {/*
+        Keyed on the default so a new default (e.g. echoed back after a failed send)
+        remounts the select. React does not update a mounted select's default option,
+        and the automatic form reset after an action would otherwise restore the old one.
+      */}
       <select
+        key={defaultValue ?? ""}
         id={id}
         name={name}
         required={required}

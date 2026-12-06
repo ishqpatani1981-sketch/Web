@@ -155,12 +155,15 @@ async function sendToWebhook(url: string, payload: unknown) {
   if (!res.ok) throw new Error(`Webhook responded ${res.status}`);
 }
 
+/** HTTPS only, except a localhost receiver during local development (for testing the form end to end). */
 function webhookUrl(): string | null {
   const raw = process.env.ENQUIRY_WEBHOOK_URL;
   if (!raw) return null;
   try {
     const url = new URL(raw);
-    return url.protocol === "https:" ? url.toString() : null;
+    if (url.protocol === "https:") return url.toString();
+    const local = url.protocol === "http:" && (url.hostname === "localhost" || url.hostname === "127.0.0.1");
+    return local && process.env.NODE_ENV === "development" ? url.toString() : null;
   } catch {
     return null;
   }

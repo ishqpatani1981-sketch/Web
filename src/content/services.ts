@@ -60,7 +60,7 @@ export const services: Service[] = [
     title: "Lettings",
     summary: "Residential lettings for landlords and tenants, from tenant find to full management, with a professional and personal service.",
     body: [
-      "Landlords can choose the level of service that suits them: tenant find, tenant find with rent collection, or full management, at competitive rates starting from 5%.*",
+      "Landlords can choose the level of service that suits them: tenant find, tenant find with rent collection, or full management, at competitive rates.",
       "For tenants, we always have varied properties on our books, from studios to five-bedroom homes, across a range of budgets.",
     ],
     includes: [
@@ -125,7 +125,6 @@ export const services: Service[] = [
 ];
 
 export const serviceNotes = {
-  lettingsFees: "* Dependent upon service options chosen.",
   buyToLet: "* Not all buy-to-let mortgages are regulated by the Financial Conduct Authority.",
   applicationFee: "** There may be an application fee depending upon client circumstances.",
   repossession: "Your home may be repossessed if you do not keep up repayments on your mortgage.",

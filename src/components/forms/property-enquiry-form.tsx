@@ -1,10 +1,11 @@
 "use client";
 
-import { useActionState, useEffect, useId, useRef } from "react";
+import { useActionState, useId, useRef } from "react";
 import { submitEnquiry } from "@/lib/enquiry/actions";
 import { LIMITS, initialEnquiryState } from "@/lib/enquiry/schema";
 import { DeliveryNotice } from "./delivery-notice";
 import { ChoiceField, FormProblem, FormSent, Honeypot, PrivacyNote, SubmitButton, TextArea, TextField } from "./fields";
+import { useResultFocus } from "./use-result-focus";
 
 export function PropertyEnquiryForm({
   slug,
@@ -19,22 +20,12 @@ export function PropertyEnquiryForm({
 }) {
   const [state, formAction] = useActionState(submitEnquiry, initialEnquiryState);
   const id = useId();
-  const form = useRef<HTMLFormElement>(null);
-
-  // After a response, move focus to what changed: the first problem field, the message, or the confirmation.
-  useEffect(() => {
-    if (state.status === "idle") return;
-    const root = form.current?.parentElement;
-    const target =
-      state.status === "invalid" && Object.keys(state.fieldErrors).length > 0
-        ? root?.querySelector<HTMLElement>('[aria-invalid="true"] input, input[aria-invalid="true"], textarea[aria-invalid="true"]')
-        : root?.querySelector<HTMLElement>("[data-form-problem], [data-form-sent]");
-    target?.focus();
-  }, [state]);
+  const container = useRef<HTMLDivElement>(null);
+  useResultFocus(state, container);
 
   if (state.status === "sent") {
     return (
-      <div>
+      <div ref={container}>
         <FormSent reference={state.reference} email={state.email} />
       </div>
     );
@@ -44,9 +35,9 @@ export function PropertyEnquiryForm({
   const errors = state.status === "idle" ? {} : state.fieldErrors;
 
   return (
-    <div className="space-y-6">
+    <div ref={container} className="space-y-6">
       {deliveryReady ? null : <DeliveryNotice email={teamEmail} />}
-      <form ref={form} action={formAction} className="relative space-y-6" noValidate={false}>
+      <form action={formAction} className="relative space-y-6">
         <input type="hidden" name="kind" value="property" />
         <input type="hidden" name="propertySlug" value={slug} />
         <Honeypot />

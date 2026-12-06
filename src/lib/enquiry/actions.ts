@@ -23,7 +23,7 @@ function fallback(raw: Record<string, unknown>): string {
   if (raw.kind === "property" && typeof raw.propertySlug === "string") {
     if (getPropertyBySlug(raw.propertySlug)?.listingType === "rent") email = contact.emails.lettings;
   }
-  return `please call us on ${contact.phone} or email ${email}`;
+  return `call us on ${contact.phone} or email ${email}`;
 }
 
 /** Text fields from the submission, trimmed to sane lengths, to refill the form. */
@@ -53,7 +53,7 @@ export async function submitEnquiry(_previous: EnquiryState, formData: FormData)
     // Almost certainly automated. Say plainly that nothing was sent.
     return {
       status: "rejected",
-      message: `Sorry, we couldn't send this form. To reach us, ${FALLBACK}.`,
+      message: `Sorry, we couldn't send this form. To reach us, please ${FALLBACK}.`,
       fieldErrors: {},
       values,
     };
@@ -74,7 +74,7 @@ export async function submitEnquiry(_previous: EnquiryState, formData: FormData)
   if (enquiry.kind === "property" && !property) {
     return {
       status: "invalid",
-      message: `We couldn't find that property. To ask about it, ${FALLBACK}.`,
+      message: `We couldn't find that property. To ask about it, please ${FALLBACK}.`,
       fieldErrors: {},
       values,
     };
@@ -82,9 +82,10 @@ export async function submitEnquiry(_previous: EnquiryState, formData: FormData)
 
   const limit = rateLimit(await clientKey());
   if (!limit.allowed) {
+    const minutes = Math.max(1, Math.ceil(limit.retryAfterSeconds / 60));
     return {
       status: "rate-limited",
-      message: `You've sent several messages in a short time. Please try again in ${Math.ceil(limit.retryAfterSeconds / 60)} minutes, or ${FALLBACK}.`,
+      message: `You've sent several messages in a short time. Please try again in ${minutes} ${minutes === 1 ? "minute" : "minutes"}, or ${FALLBACK}.`,
       fieldErrors: {},
       values,
     };
@@ -96,7 +97,7 @@ export async function submitEnquiry(_previous: EnquiryState, formData: FormData)
   if (result.reason === "not-configured") {
     return {
       status: "unavailable",
-      message: `Online enquiries aren't connected yet, so this message has not been sent. To reach the team, ${FALLBACK}.`,
+      message: `Online enquiries aren't connected yet, so this message has not been sent. To reach the team, please ${FALLBACK}.`,
       fieldErrors: {},
       values,
     };

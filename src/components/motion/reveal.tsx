@@ -96,7 +96,13 @@ export function Stagger({
   );
 }
 
-/** An image (or any block) uncovered by a wipe, with a slow settle in scale. */
+/**
+ * An image (or any block) uncovered by a wipe, with a slow settle in scale.
+ *
+ * The clip is applied to an inner element: Chrome's IntersectionObserver takes an
+ * element's own clip-path into account, so a fully clipped element would never
+ * count as "in view" and the wipe would never start.
+ */
 export function ImageWipe({
   children,
   className,
@@ -110,24 +116,26 @@ export function ImageWipe({
 }) {
   const reduceMotion = useReducedMotion();
   const hidden =
-    from === "left" ? "inset(0 100% 0 0)" : from === "right" ? "inset(0 0 0 100%)" : "inset(100% 0 0 0)";
+    from === "left" ? "inset(0% 100% 0% 0%)" : from === "right" ? "inset(0% 0% 0% 100%)" : "inset(100% 0% 0% 0%)";
+  const clip: Variants = {
+    hidden: { clipPath: hidden },
+    shown: { clipPath: "inset(0% 0% 0% 0%)", transition: { duration: 1.3, ease: LUXE, delay } },
+  };
+  const settle: Variants = {
+    hidden: { scale: 1.18 },
+    shown: { scale: 1, transition: { duration: 1.8, ease: LUXE, delay } },
+  };
   return (
     <motion.div
-      data-reveal=""
       className={className}
-      initial={reduceMotion ? false : { clipPath: hidden }}
-      whileInView={{ clipPath: "inset(0% 0% 0% 0%)" }}
+      initial={reduceMotion ? false : "hidden"}
+      whileInView="shown"
       viewport={{ once: true, amount: 0.25 }}
-      transition={{ duration: 1.3, ease: LUXE, delay }}
     >
-      <motion.div
-        className="h-full w-full"
-        initial={reduceMotion ? false : { scale: 1.18 }}
-        whileInView={{ scale: 1 }}
-        viewport={{ once: true, amount: 0.25 }}
-        transition={{ duration: 1.8, ease: LUXE, delay }}
-      >
-        {children}
+      <motion.div data-reveal="" variants={clip} className="h-full w-full">
+        <motion.div data-reveal="" variants={settle} className="h-full w-full">
+          {children}
+        </motion.div>
       </motion.div>
     </motion.div>
   );
@@ -147,5 +155,21 @@ export function Fade({ children, className, delay = 0 }: { children: ReactNode; 
     >
       {children}
     </motion.div>
+  );
+}
+
+/** A hairline that draws itself from left to right as it scrolls into view. */
+export function DrawnRule({ className, delay = 0 }: { className?: string; delay?: number }) {
+  const reduceMotion = useReducedMotion();
+  return (
+    <motion.span
+      aria-hidden="true"
+      data-reveal=""
+      className={className ?? "block h-px w-full origin-left bg-current"}
+      initial={reduceMotion ? false : { scaleX: 0 }}
+      whileInView={{ scaleX: 1 }}
+      viewport={{ once: true, amount: 1 }}
+      transition={{ duration: 1.4, ease: LUXE, delay }}
+    />
   );
 }
