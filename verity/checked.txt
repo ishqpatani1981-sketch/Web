@@ -129,3 +129,23 @@ https://www.aschfordslaw.com/ | no fault | 2026-12-05
 http://www.makesworth.co.uk/ | no fault | 2026-12-05
 https://daralshawarma.co.uk/ | no email | 2026-12-05
 http://www.ammalsolicitors.co.uk/ | SENT: c2024, Ammal Solicitors Ltd | 2026-12-05
+http://crayonfs.com/ | no fault | 2026-12-06
+http://www.cleverfs.co.uk/ | c2023 only, no qualifying fault | 2026-12-06
+https://www.headlinebarbers.co.uk/ | no email | 2026-12-06
+https://kristalbeauty.com/ | no fault | 2026-12-06
+http://www.somasolicitors.co.uk/ | SENT: c2019, Soma Solicitors Ltd (CH 09522867) | 2026-12-06
+http://www.nativefs.co.uk/ | SENT: "Google Maps API Key Is Missing.", Native Financial Services Ltd | 2026-12-06
+https://handyprosltd.com/ | SENT: lorem ipsum placeholder, Handy Pros Ltd | 2026-12-06
+https://haroldbenjamin.com/ | no fault | 2026-12-06
+https://www.davidconway.co.uk/ | no email, chain partner | 2026-12-06
+https://www.mettaaccountants.com/ | no fault | 2026-12-06
+https://www.amigosburgersandshakes.com/ | no fault, chain | 2026-12-06
+https://www.northstar-removals.com/ | no fault | 2026-12-06
+https://www.wilson-hawkins.co.uk/ | no email | 2026-12-06
+https://www.theedenlounge.uk/ | no email | 2026-12-06
+http://www.northharrowdental.co.uk/ | no fault | 2026-12-06
+http://www.bemoveremovals.com/ | "Loading..." only, Ltd unconfirmed - skip | 2026-12-06
+http://www.skylarkhill.co.uk/ | no fault | 2026-12-06
+http://www.bird-lovibond.co.uk/ | no fault | 2026-12-06
+http://www.drivinggenius.co.uk/ | c2017 but no email | 2026-12-06
+https://360degreecleaningltd.co.uk/ | no fault | 2026-12-06
