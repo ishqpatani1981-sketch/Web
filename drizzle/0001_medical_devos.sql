@@ -1,0 +1,1 @@
+ALTER TABLE "products" ADD COLUMN "price_is_placeholder" boolean DEFAULT false NOT NULL;

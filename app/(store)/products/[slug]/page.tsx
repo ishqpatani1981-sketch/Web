@@ -16,6 +16,7 @@ import { Badge } from '@/components/ui/Button';
 import { PlaceholderNotice } from '@/components/ui/PageHeader';
 import { Reveal } from '@/components/motion/Motion';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { ProductStory } from '@/components/product/ProductStory';
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -146,7 +147,14 @@ export default async function ProductPage({ params }: Props) {
               )}
               {p.discountPercent > 0 && <span className="pb-1.5 text-sm text-champagne">Save {formatPrice((p.originalPricePence ?? 0) - (p.pricePence ?? 0))}</span>}
             </div>
-            <p className="mt-1 text-xs text-titanium">Price includes VAT where applicable (owner to confirm VAT status).</p>
+            {p.priceIsPlaceholder ? (
+              <p className="mt-2 inline-flex items-center gap-2 text-xs text-warning/85" data-testid="pdp-price-placeholder">
+                <span className="h-1.5 w-1.5 rounded-full bg-warning/80" aria-hidden="true" />
+                Placeholder price — the final price is to be confirmed by Pens Outlet.
+              </p>
+            ) : (
+              <p className="mt-1 text-xs text-titanium">Price includes VAT where applicable (owner to confirm VAT status).</p>
+            )}
 
             <div className="mt-6 flex items-center gap-3">
               <Badge tone={AVAIL_TONE[p.availability]}>{p.availabilityLabel}</Badge>
@@ -189,7 +197,7 @@ export default async function ProductPage({ params }: Props) {
                   ))}
                 </dl>
               </Details>
-              <Details title="Delivery & returns">
+              <Details title="Delivery & returns" open={p.images.length > 0}>
                 <div className="space-y-3 text-sm text-silver/85">
                   <p>{settings.delivery.productPageNote}</p>
                   <ul className="space-y-1.5">
@@ -217,6 +225,8 @@ export default async function ProductPage({ params }: Props) {
           </div>
         </div>
       </div>
+
+      {p.images.length > 1 && <ProductStory name={p.name} description={p.description || p.shortDescription} images={p.images} />}
 
       <section className="mx-auto mt-24 max-w-7xl px-5 sm:px-8" aria-labelledby="reviews-heading">
         <div className="glass glass-edge flex flex-col items-start justify-between gap-4 rounded-[28px] p-7 md:flex-row md:items-center">

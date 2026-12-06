@@ -73,6 +73,35 @@ function assert(cond, msg) {
     assert(await page.getByRole('button', { name: /Price on request/ }).first().isDisabled(), 'price TBC button should be disabled');
   });
 
+  await step('Owner products: photo gallery, placeholder price, basket', async () => {
+    // Own context, so this basket does not affect the totals checked below.
+    const c = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+    const pg = await c.newPage();
+    try {
+      await pg.goto(BASE + '/shop', { waitUntil: 'networkidle' });
+      await pg.getByRole('link', { name: 'View Black Autograph Gift Set' }).first().click();
+      await pg.waitForURL(/\/products\/black-autograph-gift-set$/);
+      const gallery = pg.getByTestId('product-gallery');
+      assert((await gallery.locator('img[alt^="Black Autograph Gift Set"]').count()) === 1, 'lead photograph missing');
+      assert((await pg.getByRole('button', { name: /^Show image/ }).count()) === 4, 'expected 4 thumbnails');
+      await pg.getByRole('button', { name: 'Next image' }).first().click();
+      await pg.waitForFunction(() => /02\s*\/\s*04/.test(document.querySelector('[data-testid="product-gallery"]')?.textContent || ''));
+      assert(await pg.getByTestId('pdp-price-placeholder').isVisible(), 'placeholder price note missing');
+      await pg.getByTestId('product-story').scrollIntoViewIfNeeded();
+      await pg.getByRole('button', { name: 'Increase quantity' }).first().click();
+      await pg.locator('main [data-testid="add-to-basket"]').first().click();
+      await pg.waitForFunction(() => document.querySelector('[data-testid="basket-count"]')?.textContent === '2');
+      await pg.goto(BASE + '/products/pink-and-silver-premium-pen', { waitUntil: 'networkidle' });
+      await pg.locator('main [data-testid="add-to-basket"]').first().click();
+      await pg.waitForFunction(() => document.querySelector('[data-testid="basket-count"]')?.textContent === '3');
+      await pg.goto(BASE + '/basket', { waitUntil: 'networkidle' });
+      // Server-priced: 2 × £65 + £45 = £175 (placeholder prices, demo mode only).
+      await pg.waitForFunction(() => /£175\.00/.test(document.body.innerText));
+    } finally {
+      await c.close();
+    }
+  });
+
   await step('Add to basket opens drawer and updates count', async () => {
     await page.goto(BASE + '/products/titanium-signature-fountain-pen', { waitUntil: 'networkidle' });
     await page.locator('main [data-testid="add-to-basket"]').first().click();
@@ -196,7 +225,7 @@ function assert(cond, msg) {
     await page.goto(BASE + '/admin/launch', { waitUntil: 'networkidle' });
     const text = await page.locator('main').innerText();
     assert(/of \d+ required steps done/.test(await page.locator('[data-testid="launch-progress"]').innerText()), 'progress not shown');
-    for (const t of ['Replace the demonstration products', 'Permanent database', 'Stripe payments connected', 'Demo mode is off']) assert(text.includes(t), `missing item: ${t}`);
+    for (const t of ['Replace the demonstration products', 'Confirm the placeholder prices', 'Permanent database', 'Stripe payments connected', 'Demo mode is off']) assert(text.includes(t), `missing item: ${t}`);
   });
 
   await step('Admin: create a product, upload a photo, then delete it', async () => {

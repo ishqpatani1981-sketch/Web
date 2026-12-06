@@ -4,6 +4,7 @@ import * as schema from './schema';
 import { MIGRATIONS } from './migrations.generated';
 import { POLICIES_SQL } from './policies.generated';
 import { seedIfEmpty } from './seed';
+import { CATALOGUE_ADDITIONS_KEY, ensureCatalogueAdditions } from './catalogue-additions';
 import type { DB } from './index';
 
 /** Minimal, idempotent migration runner shared by PGlite and Postgres. */
@@ -32,6 +33,8 @@ async function isBootstrapped(sql: postgres.Sql): Promise<boolean> {
     if (!MIGRATIONS.every((m) => applied.has(m.name))) return false;
     const [marker] = await sql`select 1 as ok from site_settings where key = ${MARKER_KEY}`;
     if (!marker) return false;
+    const [additions] = await sql`select 1 as ok from site_settings where key = ${CATALOGUE_ADDITIONS_KEY}`;
+    if (!additions) return false;
     const adminEmail = process.env.ADMIN_EMAIL?.trim().toLowerCase();
     if (adminEmail) {
       const [admin] = await sql`select 1 as ok from users where email = ${adminEmail}`;
@@ -86,4 +89,6 @@ export async function bootstrapPostgres(sql: postgres.Sql, opts: BootstrapOption
     // Another instance owns seeding; make sure the administrator exists (idempotent).
     await seedIfEmpty(db, { demo: false });
   }
+  // The owner's real products — added once per database, after any demo collections exist.
+  await ensureCatalogueAdditions(db);
 }

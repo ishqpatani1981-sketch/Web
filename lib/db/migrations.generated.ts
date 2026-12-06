@@ -47,5 +47,11 @@ export const MIGRATIONS: { name: string; statements: string[] }[] = [
       "CREATE UNIQUE INDEX \"subscribers_unsub_idx\" ON \"subscribers\" USING btree (\"unsubscribe_token\");",
       "CREATE UNIQUE INDEX \"users_email_idx\" ON \"users\" USING btree (\"email\");"
     ]
+  },
+  {
+    "name": "0001_medical_devos.sql",
+    "statements": [
+      "ALTER TABLE \"products\" ADD COLUMN \"price_is_placeholder\" boolean DEFAULT false NOT NULL;"
+    ]
   }
 ];

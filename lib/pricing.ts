@@ -82,7 +82,7 @@ export async function quoteBasket(
     let issue: string | null = null;
     const availability = computeAvailability(p);
     if (!isPurchasable(p)) {
-      issue = p.pricePence === null ? 'Price to be confirmed — not yet available to buy.' : availability === 'coming_soon' ? 'Coming soon — not yet available.' : 'This item is sold out.';
+      issue = p.pricePence === null || p.priceIsPlaceholder ? 'Price to be confirmed — not yet available to buy.' : availability === 'coming_soon' ? 'Coming soon — not yet available.' : 'This item is sold out.';
       quantity = 0;
     } else if (p.stockQuantity !== null && availability !== 'preorder' && quantity > p.stockQuantity) {
       quantity = Math.max(0, p.stockQuantity);

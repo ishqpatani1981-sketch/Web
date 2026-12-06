@@ -30,11 +30,15 @@ const list = (items: string[]) => (items.length ? items.join(', ') : 'none');
 export async function computeLaunchChecks(): Promise<LaunchItem[]> {
   const db = await getDb();
   const s = await getSettings();
-  const [[demoProducts], [demoCollections], [demoPromos], [demoCodes]] = await Promise.all([
+  const [[demoProducts], [demoCollections], [demoPromos], [demoCodes], placeholderPrices] = await Promise.all([
     db.select({ n: count() }).from(products).where(and(eq(products.isPlaceholder, true), eq(products.status, 'active'))),
     db.select({ n: count() }).from(categories).where(eq(categories.isPlaceholder, true)),
     db.select({ n: count() }).from(promotions).where(eq(promotions.isPlaceholder, true)),
     db.select({ n: count() }).from(discountCodes).where(eq(discountCodes.isPlaceholder, true)),
+    db
+      .select({ name: products.name })
+      .from(products)
+      .where(and(eq(products.priceIsPlaceholder, true), eq(products.isPlaceholder, false), eq(products.status, 'active'))),
   ]);
 
   const b = s.business;
@@ -84,6 +88,17 @@ export async function computeLaunchChecks(): Promise<LaunchItem[]> {
       detail: demoProducts.n ? `${demoProducts.n} demo products are still on sale pages (SKUs DEMO-…).` : 'No demonstration products are listed.',
       how: 'Add the real pens in Products (edit, or delete the demo ones). Photos upload straight from the product form.',
       href: '/admin/products?placeholder=1',
+    },
+    {
+      id: 'placeholder-prices',
+      group: 'Content',
+      label: 'Confirm the placeholder prices',
+      done: placeholderPrices.length === 0,
+      detail: placeholderPrices.length
+        ? `${list(placeholderPrices.map((p) => p.name))} ${placeholderPrices.length === 1 ? 'shows' : 'show'} a placeholder price and cannot be bought on the live shop.`
+        : 'Every real product has a confirmed price.',
+      how: 'Open the product, enter the real price and untick “Placeholder price”.',
+      href: '/admin/products',
     },
     {
       id: 'demo-collections',

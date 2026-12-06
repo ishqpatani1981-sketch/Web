@@ -39,12 +39,15 @@ const ProductSchema = z.object({
   dimensions: opt(200),
   packaging: opt(300),
   specifications: z.array(z.object({ label: z.string().trim().min(1).max(80), value: z.string().trim().min(1).max(300) })).max(40),
-  images: z.array(z.object({ url: z.string().min(1).max(1000), alt: z.string().max(200) })).max(20),
+  images: z
+    .array(z.object({ url: z.string().min(1).max(1000), alt: z.string().max(200), width: z.number().int().positive().max(20000).optional(), height: z.number().int().positive().max(20000).optional() }))
+    .max(20),
   isFeatured: z.boolean(),
   isBestseller: z.boolean(),
   isNewArrival: z.boolean(),
   isOnSale: z.boolean(),
   isPlaceholder: z.boolean(),
+  priceIsPlaceholder: z.boolean(),
   seoTitle: opt(120),
   seoDescription: opt(320),
 });
@@ -71,6 +74,7 @@ export async function saveProduct(_prev: FormState, fd: FormData): Promise<FormS
     isNewArrival: fd.get('isNewArrival') === 'on',
     isOnSale: fd.get('isOnSale') === 'on',
     isPlaceholder: fd.get('isPlaceholder') === 'on',
+    priceIsPlaceholder: fd.get('priceIsPlaceholder') === 'on',
   });
   if (!parsed.success) {
     const fieldErrors: Record<string, string> = {};
@@ -119,6 +123,8 @@ export async function saveProduct(_prev: FormState, fd: FormData): Promise<FormS
     pricePence,
     originalPricePence,
     discountLabel: d.discountLabel,
+    // A blank price is already ‘to be confirmed’; the placeholder flag only applies to a set price.
+    priceIsPlaceholder: pricePence !== null && d.priceIsPlaceholder,
     images,
     stockQuantity,
     lowStockThreshold: d.lowStockThreshold,

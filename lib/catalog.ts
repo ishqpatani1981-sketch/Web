@@ -33,9 +33,17 @@ export function computeAvailability(p: Pick<Product, 'availability' | 'stockQuan
   return 'in_stock';
 }
 
+/**
+ * A placeholder price (awaiting the owner) can be bought in demo mode only — never on the live
+ * shop, so nobody is ever charged an unconfirmed price.
+ */
+export function placeholderPriceBlocked(p: Pick<Product, 'priceIsPlaceholder'>) {
+  return p.priceIsPlaceholder && process.env.DEMO_MODE !== 'true';
+}
+
 export function isPurchasable(p: Product) {
   const a = computeAvailability(p);
-  return p.status === 'active' && p.pricePence !== null && (a === 'in_stock' || a === 'low_stock' || a === 'preorder');
+  return p.status === 'active' && p.pricePence !== null && !placeholderPriceBlocked(p) && (a === 'in_stock' || a === 'low_stock' || a === 'preorder');
 }
 
 /** Serializable storefront view of a product (safe to pass to client components). */
@@ -47,10 +55,12 @@ export type ProductView = {
   shortDescription: string | null;
   description: string | null;
   pricePence: number | null;
+  /** The price shown is a placeholder awaiting the owner's confirmation. */
+  priceIsPlaceholder: boolean;
   originalPricePence: number | null;
   discountPercent: number;
   discountLabel: string | null;
-  images: { url: string; alt: string }[];
+  images: { url: string; alt: string; width?: number; height?: number }[];
   availability: Availability;
   availabilityLabel: string;
   /** Max quantity a customer can add (null = not tracked). */
@@ -88,6 +98,7 @@ export function toView(p: Product, category?: Pick<Category, 'name' | 'slug'> | 
     shortDescription: p.shortDescription,
     description: p.description,
     pricePence: p.pricePence,
+    priceIsPlaceholder: p.priceIsPlaceholder,
     originalPricePence: p.originalPricePence && p.pricePence && p.originalPricePence > p.pricePence ? p.originalPricePence : null,
     discountPercent: pct,
     discountLabel: p.discountLabel || (pct > 0 ? `-${pct}%` : null),

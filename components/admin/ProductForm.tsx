@@ -179,6 +179,7 @@ export function ProductForm({ product, categories }: { product?: Product; catego
                 <Field label="Price (£)" name="price" inputMode="decimal" defaultValue={penceToPounds(p?.pricePence)} hint="Leave blank for ‘price to be confirmed’ (cannot be bought)" />
                 <Field label="Original price (£)" name="originalPrice" inputMode="decimal" defaultValue={penceToPounds(p?.originalPricePence)} hint="Shown struck through when higher than the price" />
                 <Field label="Discount badge (optional)" name="discountLabel" defaultValue={p?.discountLabel ?? ''} hint="Overrides the automatic ‘-20%’ badge" />
+                <Toggle label="Placeholder price" name="priceIsPlaceholder" defaultChecked={p?.priceIsPlaceholder} hint="Shows ‘Price to be confirmed’ and cannot be bought on the live shop. Untick once the price is final." />
               </div>
             </Card>
 

@@ -33,6 +33,8 @@ const nextConfig: NextConfig = {
   },
   images: {
     formats: ['image/avif', 'image/webp'],
+    // 75 for thumbnails and cards; 90 for large product photography so detail survives compression.
+    qualities: [75, 90],
     remotePatterns: [
       ...(supabaseHost ? [{ protocol: 'https' as const, hostname: supabaseHost, pathname: '/storage/v1/object/public/**' }] : []),
       { protocol: 'https', hostname: '*.supabase.co', pathname: '/storage/v1/object/public/**' },

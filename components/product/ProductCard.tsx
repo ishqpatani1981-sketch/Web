@@ -53,6 +53,7 @@ export function ProductCard({ product, className, priority, sizes }: { product: 
           </h3>
           <div className="shrink-0 text-right">
             <p className="text-[15px] text-paper">{formatPrice(p.pricePence)}</p>
+            {p.priceIsPlaceholder && <p className="text-[10px] uppercase tracking-[0.14em] text-warning/80">Price TBC</p>}
             {p.originalPricePence && <p className="text-xs text-titanium line-through">{formatPrice(p.originalPricePence)}</p>}
           </div>
         </div>

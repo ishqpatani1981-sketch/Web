@@ -26,7 +26,8 @@ const timestamps = {
   updatedAt: timestamp('updated_at', { withTimezone: true }).notNull().defaultNow(),
 };
 
-export type ProductImage = { url: string; alt: string };
+/** width/height (optional) are the photo's natural size, used to avoid layout shift and pick crops. */
+export type ProductImage = { url: string; alt: string; width?: number; height?: number };
 export type ProductSpec = { label: string; value: string };
 export type Address = {
   line1: string;
@@ -76,6 +77,8 @@ export const products = pgTable(
     originalPricePence: integer('original_price_pence'),
     /** Optional manual discount label override (e.g. "Save 20%"). Otherwise computed. */
     discountLabel: text('discount_label'),
+    /** True while the price is a placeholder awaiting the owner. Purchasable only in demo mode, labelled everywhere. */
+    priceIsPlaceholder: boolean('price_is_placeholder').notNull().default(false),
     images: jsonb('images').$type<ProductImage[]>().notNull().default([]),
     /** Null = stock not tracked. */
     stockQuantity: integer('stock_quantity'),

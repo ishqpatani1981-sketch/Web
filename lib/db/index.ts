@@ -67,6 +67,8 @@ async function init(): Promise<DB> {
   const db = drizzlePglite(client, { schema }) as unknown as DB;
   const { seedIfEmpty } = await import('./seed');
   await seedIfEmpty(db, { demo: true });
+  const { ensureCatalogueAdditions } = await import('./catalogue-additions');
+  await ensureCatalogueAdditions(db);
   return db;
 }
 

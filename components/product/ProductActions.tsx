@@ -24,7 +24,7 @@ export function AddToBasketButton({ product, quantity = 1, variant = 'pill', cla
   const [state, setState] = useState<'idle' | 'adding' | 'added'>('idle');
 
   if (!product.purchasable) {
-    const label = product.pricePence === null ? 'Price on request' : product.availability === 'coming_soon' ? 'Coming soon' : 'Sold out';
+    const label = product.pricePence === null ? 'Price on request' : product.priceIsPlaceholder ? 'Price to be confirmed' : product.availability === 'coming_soon' ? 'Coming soon' : 'Sold out';
     return (
       <button type="button" disabled className={cn(variant === 'full' ? 'h-14 w-full text-[12px]' : variant === 'icon' ? 'h-10 w-10' : 'h-10 px-4 text-[10.5px]', 'cursor-not-allowed rounded-full border border-white/10 uppercase tracking-[0.16em] text-titanium', className)} aria-label={`${product.name}: ${label}`}>
         {variant === 'icon' ? <ShoppingBag className="mx-auto h-4 w-4 opacity-40" /> : label}

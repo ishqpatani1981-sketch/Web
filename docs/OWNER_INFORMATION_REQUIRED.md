@@ -60,6 +60,19 @@ For each real product, collect:
 
 **Tip:** a spreadsheet with one row per product is the quickest way to collect this.
 
+### Real products already added (with the owner's photographs)
+
+| Product | Collection | Still needed from the owner |
+|---|---|---|
+| **Black Autograph Gift Set** (`/products/black-autograph-gift-set`, 4 photos) | Gift Sets (new) | Real price (shows a **placeholder £65.00**), SKU, brand/model, pen writing system (ballpoint / rollerball / fountain), notebook page count and size, materials, dimensions, warranty, stock level |
+| **Pink & Silver Premium Pen** (`/products/pink-and-silver-premium-pen`, 2 photos) | Autograph Pens | Real price (shows a **placeholder £45.00**), SKU, brand/model, writing system and refill, materials, dimensions, packaging, warranty, stock level |
+
+Placeholder prices are labelled "Placeholder price" / "Price TBC" on the site and **cannot be
+bought once `DEMO_MODE=false`**. To confirm: Admin → Products → open the product → enter the
+real price → untick **Placeholder price** → Save. The Launch checklist lists any product still
+on a placeholder price. Of the six photographs supplied, four show the gift set and two show the
+pink pen, so they were assigned by what each photo shows.
+
 ## 3. Operations
 
 | Item | Status | Notes |
