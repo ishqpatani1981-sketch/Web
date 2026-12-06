@@ -5,7 +5,7 @@
  *   public/media/listings/<folder>/<nn>-lg.webp        1600px wide photo
  *   public/media/listings/<folder>/share.jpg           first photo, 1200 x 630 JPEG for link previews
  *   public/media/listings/<folder>/floorplan-<k>-{sm,lg}.webp
- *   public/media/listings/<folder>/epc.webp
+ *   public/media/listings/<folder>/epc-{sm,lg}.webp           EPC graph, when the source hosts it
  *
  * Originals are cached in .cache/import/media so re-running is incremental.
  */

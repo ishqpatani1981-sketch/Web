@@ -131,7 +131,7 @@ ${rows.map(([k, v]) => `<tr><td style="color:#5b4e56;vertical-align:top;white-sp
 </table>
 <p style="font-size:14px;margin:16px 0 4px;color:#5b4e56">Message</p>
 <p style="font-size:14px;margin:0;white-space:pre-wrap">${escapeHtml(message)}</p>
-<p style="font-size:12px;color:#8a7d85;margin-top:24px">Website reference ${escapeHtml(reference)} &middot; ${escapeHtml(when)} (UK time)</p>
+<p style="font-size:12px;color:#70646b;margin-top:24px">Website reference ${escapeHtml(reference)} &middot; ${escapeHtml(when)} (UK time)</p>
 </body></html>`;
   return { text, html };
 }
