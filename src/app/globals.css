@@ -1,0 +1,397 @@
+@import "tailwindcss";
+
+/*
+ * Major Estates design tokens.
+ * The brand plum (#5B093F) was sampled from the supplied logo file; the rest of the
+ * palette is built from it (tints/shades) plus warm neutrals.
+ */
+@theme {
+  --color-plum-950: #18020f;
+  --color-plum-900: #26041a;
+  --color-plum-850: #320624;
+  --color-plum-800: #430831;
+  --color-plum-700: #5b093f;
+  --color-plum-600: #73174f;
+  --color-plum-500: #8c2f67;
+  --color-plum-400: #a95a88;
+  --color-plum-300: #c992b2;
+  --color-plum-200: #e4c6d6;
+  --color-plum-100: #f3e6ed;
+  --color-plum-50: #faf4f7;
+
+  --color-ivory: #faf8f6;
+  --color-paper: #ffffff;
+  --color-sand: #efe9e4;
+  --color-ink: #221a1f;
+  --color-ink-soft: #5b4e56;
+  --color-ink-faint: #8a7d85;
+  --color-line: #e5dce1;
+  --color-line-strong: #cfc2c9;
+
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-swift: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --breakpoint-3xl: 112rem;
+}
+
+@theme inline {
+  --font-display: var(--font-display-family), "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-sans-family), "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Page gutter shared by every section */
+@utility container-page {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 92rem;
+  padding-inline: clamp(1.25rem, 4.5vw, 5rem);
+}
+
+/* Editorial display sizes (Cormorant Garamond) */
+@utility text-display-2xl {
+  font-family: var(--font-display);
+  font-size: clamp(2.9rem, 7vw, 8.25rem);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  font-weight: 400;
+}
+@utility text-display-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 6.4vw, 6.75rem);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+@utility text-display-lg {
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 4.6vw, 4.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+  font-weight: 400;
+}
+@utility text-display-md {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.1vw, 3.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+@utility text-display-sm {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.1vw, 2.125rem);
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+@layer base {
+  :root {
+    --header-h: 4.5rem;
+  }
+  @media (min-width: 64rem) {
+    :root {
+      --header-h: 5.5rem;
+    }
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01" on;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--color-plum-700);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-plum-600);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .on-dark :focus-visible,
+  [data-theme="dark"] :focus-visible {
+    outline-color: #fff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+  }
+
+  /* Native form controls in brand colours */
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: var(--color-plum-700);
+  }
+}
+
+@layer components {
+  /* Small uppercase label above headings */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  /* Long-form copy (descriptions, legal pages) */
+  .prose-estate {
+    color: var(--color-ink-soft);
+    font-size: 1.0625rem;
+    line-height: 1.8;
+  }
+  .prose-estate > * + * {
+    margin-top: 1.1em;
+  }
+  .prose-estate h2,
+  .prose-estate h3 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    font-weight: 500;
+    line-height: 1.15;
+    margin-top: 2em;
+  }
+  .prose-estate h2 {
+    font-size: 1.875rem;
+  }
+  .prose-estate h3 {
+    font-size: 1.5rem;
+  }
+  .prose-estate h4 {
+    color: var(--color-ink);
+    font-weight: 600;
+    margin-top: 1.6em;
+  }
+  .prose-estate ul,
+  .prose-estate ol {
+    padding-left: 1.25rem;
+  }
+  .prose-estate ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .prose-estate ul > li {
+    position: relative;
+    padding-left: 1.5rem;
+  }
+  .prose-estate ul > li::before {
+    content: "";
+    position: absolute;
+    left: 0.15rem;
+    top: 0.8em;
+    width: 0.5rem;
+    height: 1px;
+    background: var(--color-plum-500);
+  }
+  .prose-estate ol {
+    list-style: decimal;
+  }
+  .prose-estate li + li {
+    margin-top: 0.45em;
+  }
+  .prose-estate a {
+    color: var(--color-plum-700);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  .prose-estate strong {
+    color: var(--color-ink);
+    font-weight: 600;
+  }
+  .prose-estate table {
+    width: 100%;
+    font-size: 0.9375rem;
+    border-collapse: collapse;
+  }
+  .prose-estate th,
+  .prose-estate td {
+    border-bottom: 1px solid var(--color-line);
+    padding: 0.6rem 0.75rem 0.6rem 0;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  /* Animated underline for text links */
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.5s var(--ease-luxe);
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  /* Hide scrollbars on horizontal carousels while keeping them scrollable */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Visually hidden until focused */
+  .skip-link {
+    position: fixed;
+    left: 1rem;
+    top: 1rem;
+    z-index: 100;
+    transform: translateY(-200%);
+    border-radius: 9999px;
+    background: var(--color-plum-700);
+    color: #fff;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: transform 0.2s var(--ease-luxe);
+  }
+  .skip-link:focus-visible {
+    transform: translateY(0);
+    outline-color: #fff;
+  }
+
+  /* Form controls */
+  .field-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-ink-soft);
+    margin-bottom: 0.5rem;
+  }
+  .field-input {
+    display: block;
+    width: 100%;
+    border-radius: 0.375rem;
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    padding: 0.8rem 0.95rem;
+    font-size: 1rem;
+    line-height: 1.4;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .field-input::placeholder {
+    color: var(--color-ink-faint);
+  }
+  .field-input:hover {
+    border-color: var(--color-plum-300);
+  }
+  .field-input:focus-visible {
+    outline: none;
+    border-color: var(--color-plum-600);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-plum-600) 22%, transparent);
+  }
+  .field-input[aria-invalid="true"] {
+    border-color: #b42318;
+  }
+  select.field-input {
+    appearance: none;
+    padding-right: 2.5rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235b4e56' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+  }
+  select.field-input:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+}
+
+@keyframes scroll-cue {
+  0% {
+    transform: translateY(-100%);
+  }
+  65%,
+  100% {
+    transform: translateY(210%);
+  }
+}
+
+/* Users who ask for less motion get none of the decorative movement. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Printable property brochure (Print brochure button on listing pages) */
+@media print {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  @page {
+    margin: 14mm;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+  .print-hidden,
+  header[data-site-header],
+  footer[data-site-footer],
+  nav,
+  form,
+  iframe,
+  video,
+  dialog {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-break-avoid {
+    break-inside: avoid;
+  }
+  a[href^="http"]::after {
+    content: "";
+  }
+}
+.print-only {
+  display: none;
+}

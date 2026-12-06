@@ -1,0 +1,114 @@
+{
+  "stair-dining": {
+    "src": "/media/stock/stair-dining.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Open-plan dining room with a floating staircase and full-height glazing",
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJYwC7AYvNE6dTfUAAOIGRrpnnCSYUn5w2sV9MZAAyWJR+TeKYeEA+E9J8/iUmGTz/kvAPkdvEdItwytOa7nD7Jc5dnTf/bF7xj+VQoWttCzgAAA=",
+    "sourceUrl": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d"
+  },
+  "modern-home-dusk": {
+    "src": "/media/stock/modern-home-dusk.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Contemporary house with lit windows at dusk",
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAsAA4BaJQBOgMXh2+VavK2HsAD+S4E3msUxO6AL/rz2RRnFpOmOeoF6L19og50xoGjh5IO2Y4UxUh9NPzRiIxfxoHMSxexL4XHH8eqaa2XDAESgAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+  },
+  "modern-home-dusk-2": {
+    "src": "/media/stock/modern-home-dusk-2.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Modern two-storey home and lawn at twilight",
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoQAAsAA4BaJYgCdAEMW28ZIAAA/gE9C8VjcjrDaeqAFuqTediTaf1oGlJPs3rLRUYQBcVqRNJAPyrIiAVmBxQMJOAFENaeS3qGwcf4iJiW2x4mQS0H7upAPZVI6MGiLkAAAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1600585153490-76fb20a32601"
+  },
+  "modern-home-evening": {
+    "src": "/media/stock/modern-home-evening.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Architect-designed house lit up in the evening",
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAsAA4BaJbACdAEINOT6gAD+8XEkjr3dC6B3UznURSfXXP0tWYvCGqzC5mT+lurmXMF2DVj0uK17qIoE0c0S0Q+glf2G7r1BVGl24WDm15a1wqwAAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b"
+  },
+  "interior-open": {
+    "src": "/media/stock/interior-open.webp",
+    "width": 2400,
+    "height": 1800,
+    "alt": "Sunlit living room with gallery wall and leather sofa",
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAwAA4BaJQBOgMXhsx9jWwAA/mFe+BRiJbSuGQVfEwwPSxEIkjTQIbXUWeoVEivrntw4M+pz3R7BhZ6KG/n6mWxEtc5JA1mILIW0vr3JtwVTNXpDIuvgm0AAAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0"
+  },
+  "living-room-light": {
+    "src": "/media/stock/living-room-light.webp",
+    "width": 2400,
+    "height": 1632,
+    "alt": "Bright open-plan living room and kitchen",
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJQAB8OV461+zsUAA/P8Sqr615O7XS9J8ng4vhZ8yuhkxb1uEHMtH7oa+J9KqJnWVp2yFDWKFs4OASKjlrf1T+HZa9H3jyRmbzkBMx+FQhcocsAA=",
+    "sourceUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
+  },
+  "london-flat": {
+    "src": "/media/stock/london-flat.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Light-filled apartment living and dining area",
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJYgCdAYvMzPqagIAAPzQLt3B0tZ71vEtO6/8fAvXAU5SNCAIbuS2lmz4wgOVhAgD5qH9XY5hyXiOR4J1Kd8jREYoeCyxp54AAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+  },
+  "staircase": {
+    "src": "/media/stock/staircase.webp",
+    "width": 2400,
+    "height": 3600,
+    "alt": "Timber staircase rising through a bright stairwell",
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoLABAAA4BaJQBdgBkZ12bBgAD+4l86SjOb8pOCjuE8SFpwVJLislRf1EBE7RFPhVjGhUo8Wy2oqlBK2UX/JLE6thxOrCPkQ9omsVrDIUAAAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6"
+  },
+  "minimal-desk": {
+    "src": "/media/stock/minimal-desk.webp",
+    "width": 2400,
+    "height": 1599,
+    "alt": "Minimal desk and chair against a white wall",
+    "blurDataURL": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAAAwAQCdASoQAAsAA4BaJaQAA3AA/vE6jlzX2B/OyXkX0DG7k2KbjZbSAAA=",
+    "sourceUrl": "https://images.unsplash.com/photo-1449247709967-d4461a6a6103"
+  },
+  "london-aerial": {
+    "src": "/media/stock/london-aerial.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Aerial view of London and the River Thames",
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJYgC7AEOeIA//QAA/uAJvPEz/0HrCSAR2mg4MG7SAQSE6hs/88s28VAwmTBTVIe5qFGZzPNGUG6BW5AAAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad"
+  },
+  "london-dusk": {
+    "src": "/media/stock/london-dusk.webp",
+    "width": 2400,
+    "height": 1871,
+    "alt": "Tower Bridge and the Shard at dusk",
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJZACdGuAAoSwaqcAAN944FmWdAHi/nBZ4nf6cdc0WgH6UKTqMJvXz4z/dHFq16nplENzriOZCGf+pdPVvlhcui4IsFsGoAA=",
+    "sourceUrl": "https://images.unsplash.com/photo-1543832923-44667a44c804"
+  },
+  "phone-box": {
+    "src": "/media/stock/phone-box.webp",
+    "width": 2400,
+    "height": 1594,
+    "alt": "Red telephone box on a rainy London street",
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJZQAAgRF7O+syAD+3XYX4BcHipuuHRCDoqwoboEkc2DNdVUYuHQ9c8wAaxagtRBoDGf2ts15oAAA",
+    "sourceUrl": "https://images.unsplash.com/photo-1517394834181-95ed159986c7"
+  },
+  "dark-facade": {
+    "src": "/media/stock/dark-facade.webp",
+    "width": 2400,
+    "height": 3600,
+    "alt": "Dark timber-clad house facade at dusk",
+    "blurDataURL": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQAgCdASoLABAAA4BaJZgCdAEekuXyZhmAAP5+q++r70YOurPeERYZVyW0eNJpLIwfZcQrX7FXtlSZEU3VCJ62Qqm/F06OoTGSMF71tenBzew7jVcm2SETkW/UJLcLG8zBLVWZKJ/kpRLkYv8S/rJxnctkAA==",
+    "sourceUrl": "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
+  },
+  "kitchen-2": {
+    "src": "/media/stock/kitchen-2.webp",
+    "width": 2400,
+    "height": 1600,
+    "alt": "Kitchen island with pendant lights and bar stools",
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAsAA4BaJbACdADc9znaKz4AAP7f9S4ozN2UWPRm2E2bHlvoKSZpDAXY6kY0JrkHlUe/AUN8k2SWCip7NTTn9g8iXTfXYAA=",
+    "sourceUrl": "https://images.unsplash.com/photo-1600585152220-90363fe7e115"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "importedAt": "2026-12-06T13:15:33.931Z",
+  "source": "https://www.majorestate.com",
+  "totals": {
+    "listings": 76,
+    "sale": 31,
+    "rent": 45,
+    "photos": 667,
+    "floorplans": 29,
+    "epcImages": 36,
+    "epcExternalLinks": 29
+  },
+  "byStatusLabel": {
+    "rent: Let Agreed": 11,
+    "rent: To Let": 33,
+    "rent: Under Offer": 1,
+    "sale: For Sale": 13,
+    "sale: Reduced": 3,
+    "sale: Sold": 8,
+    "sale: Sold Subject to Contract": 2,
+    "sale: Under Offer": 5
+  },
+  "removedMediaFolders": [],
+  "warnings": []
+}

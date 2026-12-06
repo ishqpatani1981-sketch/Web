@@ -1,0 +1,19 @@
+{
+  "license": "Unsplash License (https://unsplash.com/license): free for commercial use, no permission or attribution required. Only images.unsplash.com/photo-* files are used (no Unsplash+ content).",
+  "photos": [
+    { "name": "stair-dining", "unsplashId": "1600607687920-4e2a09cf159d", "alt": "Open-plan dining room with a floating staircase and full-height glazing" },
+    { "name": "modern-home-dusk", "unsplashId": "1600585154340-be6161a56a0c", "alt": "Contemporary house with lit windows at dusk" },
+    { "name": "modern-home-dusk-2", "unsplashId": "1600585153490-76fb20a32601", "alt": "Modern two-storey home and lawn at twilight" },
+    { "name": "modern-home-evening", "unsplashId": "1600566753376-12c8ab7fb75b", "alt": "Architect-designed house lit up in the evening" },
+    { "name": "interior-open", "unsplashId": "1600210492486-724fe5c67fb0", "alt": "Sunlit living room with gallery wall and leather sofa" },
+    { "name": "living-room-light", "unsplashId": "1600607687939-ce8a6c25118c", "alt": "Bright open-plan living room and kitchen" },
+    { "name": "london-flat", "unsplashId": "1522708323590-d24dbb6b0267", "alt": "Light-filled apartment living and dining area" },
+    { "name": "staircase", "unsplashId": "1502005229762-cf1b2da7c5d6", "alt": "Timber staircase rising through a bright stairwell" },
+    { "name": "minimal-desk", "unsplashId": "1449247709967-d4461a6a6103", "alt": "Minimal desk and chair against a white wall" },
+    { "name": "london-aerial", "unsplashId": "1513635269975-59663e0ac1ad", "alt": "Aerial view of London and the River Thames" },
+    { "name": "london-dusk", "unsplashId": "1543832923-44667a44c804", "alt": "Tower Bridge and the Shard at dusk" },
+    { "name": "phone-box", "unsplashId": "1517394834181-95ed159986c7", "alt": "Red telephone box on a rainy London street" },
+    { "name": "dark-facade", "unsplashId": "1600585154526-990dced4db0d", "alt": "Dark timber-clad house facade at dusk" },
+    { "name": "kitchen-2", "unsplashId": "1600585152220-90363fe7e115", "alt": "Kitchen island with pendant lights and bar stools" }
+  ]
+}
