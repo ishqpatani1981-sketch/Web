@@ -18,6 +18,14 @@ const bySlug = new Map(properties.map((p) => [p.slug, p]));
 
 export const listingsImportedAt: string = importReport.importedAt;
 
+/** e.g. "6 December 2026", for "listings last updated" notes. */
+export const listingsUpdatedLabel: string = new Date(listingsImportedAt).toLocaleDateString("en-GB", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "Europe/London",
+});
+
 export function getAllProperties(): readonly Property[] {
   return properties;
 }

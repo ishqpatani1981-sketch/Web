@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { listingsImportedAt } from "@/data/properties";
+import { listingsImportedAt, listingsUpdatedLabel } from "@/data/properties";
 import { addressLines, company, contact, documents, memberships, site, socials } from "@/lib/site";
 
 const columns: Array<{ heading: string; links: Array<{ label: string; href: string }> }> = [
@@ -34,13 +34,6 @@ const columns: Array<{ heading: string; links: Array<{ label: string; href: stri
     ],
   },
 ];
-
-const updated = new Date(listingsImportedAt).toLocaleDateString("en-GB", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-  timeZone: "Europe/London",
-});
 
 export function SiteFooter() {
   return (
@@ -149,7 +142,7 @@ export function SiteFooter() {
           <a href={documents.cmpCertificate} className="underline decoration-white/30 underline-offset-2 hover:text-white">
             certificate
           </a>
-          ). Property listings last updated {updated}.
+          ). Property listings last updated {listingsUpdatedLabel}.
         </p>
         <p className="text-white/35">
           © {new Date(listingsImportedAt).getFullYear()} {site.name}

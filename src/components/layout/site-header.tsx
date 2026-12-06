@@ -191,7 +191,7 @@ export function SiteHeader() {
             <Link
               href="/valuation"
               className={cn(
-                buttonClasses({ variant: onDark ? "light" : "primary", className: "hidden h-10! px-5! sm:inline-flex" }),
+                buttonClasses({ variant: onDark ? "light" : "primary", className: "h-10! px-5! max-sm:hidden!" }),
               )}
             >
               Book a valuation

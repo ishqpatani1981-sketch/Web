@@ -60,20 +60,27 @@ export function Stagger({
   itemClassName,
   stagger = 0.09,
   y = 32,
+  as = "div",
+  itemAs = "div",
 }: {
   children: ReactNode;
   className?: string;
   itemClassName?: string;
   stagger?: number;
   y?: number;
+  /** Render as a list (each child becomes an <li>) instead of nested <div>s. */
+  as?: "div" | "ul" | "ol";
+  itemAs?: "div" | "li";
 }) {
   const reduceMotion = useReducedMotion();
   const item: Variants = {
     hidden: { opacity: 0, y },
     shown: { opacity: 1, y: 0, transition: { duration: 0.8, ease: LUXE } },
   };
+  const Container = as === "ul" ? motion.ul : as === "ol" ? motion.ol : motion.div;
+  const Item = itemAs === "li" ? motion.li : motion.div;
   return (
-    <motion.div
+    <Container
       className={className}
       initial={reduceMotion ? false : "hidden"}
       whileInView="shown"
@@ -81,11 +88,11 @@ export function Stagger({
       variants={{ hidden: {}, shown: { transition: { staggerChildren: stagger } } }}
     >
       {Children.map(children, (child) => (
-        <motion.div data-reveal="" variants={item} className={itemClassName}>
+        <Item data-reveal="" variants={item} className={itemClassName}>
           {child}
-        </motion.div>
+        </Item>
       ))}
-    </motion.div>
+    </Container>
   );
 }
 

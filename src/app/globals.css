@@ -337,6 +337,45 @@
   }
 }
 
+/* Above-the-fold headings rise from behind a mask in CSS, so they start at first paint
+   instead of waiting for JavaScript (see components/motion/rise-text.tsx). */
+@keyframes rise-in {
+  from {
+    transform: translateY(112%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes settle {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+/* "backwards" so hover zooms still apply once the entrance has finished */
+@utility animate-settle {
+  animation: settle 1.8s var(--ease-luxe) backwards;
+}
+@utility animate-rise {
+  animation: rise-in 1.15s var(--ease-luxe) both;
+}
+@utility animate-fade-up {
+  animation: fade-up 0.9s var(--ease-luxe) both;
+}
+
 @keyframes scroll-cue {
   0% {
     transform: translateY(-100%);
