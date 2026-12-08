@@ -149,3 +149,23 @@ http://www.skylarkhill.co.uk/ | no fault | 2026-12-06
 http://www.bird-lovibond.co.uk/ | no fault | 2026-12-06
 http://www.drivinggenius.co.uk/ | c2017 but no email | 2026-12-06
 https://360degreecleaningltd.co.uk/ | no fault | 2026-12-06
+https://salontiara.co.uk/ | no fault | 2026-12-08
+https://www.astonbrooke.co.uk/ | no fault | 2026-12-08
+http://www.harrowonthehillclinic.co.uk/ | no email | 2026-12-08
+http://www.beautybyasha.com/ | c2015 but yahoo email, no Ltd - skip | 2026-12-08
+http://www.npdental.co.uk/ | no fault | 2026-12-08
+https://tonysbarbers.co.uk/ | form error text, no email | 2026-12-08
+http://www.alamirabeautysalon.com/ | spacing glitch only, no Ltd | 2026-12-08
+http://www.barberzone.co.uk/ | no email | 2026-12-08
+https://iconichairbeauty.co.uk/ | no fault | 2026-12-08
+https://www.lightrockremovals.co.uk/ | HOLD: "Oops, there was an error sending your message." likely hidden form template, unverified | 2026-12-08
+https://www.kirtisbeauty.com/ | no email | 2026-12-08
+https://www.dentistromanlondra.co.uk/ | form error template, no Ltd | 2026-12-08
+http://illyrianflowers.com/ | typo "Illyrain", no email | 2026-12-08
+https://rincsroadside.com/ | no email | 2026-12-08
+http://www.spfinancial.co.uk/ | c2021, Ltd, but no email | 2026-12-08
+https://shahshalalfood.co.uk/site/ | 404 on subpage only, chain - skip | 2026-12-08
+http://www.mortgagesandlife.com/ | "Mortgage Broker in |" maybe text rotator, unverified | 2026-12-08
+https://www.anekadrivingschool.co.uk/ | no fault, hotmail | 2026-12-08
+http://www.zingafs.com/ | no email | 2026-12-08
+https://ajpizzas.co.uk/ | no email | 2026-12-08

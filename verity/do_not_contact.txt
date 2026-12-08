@@ -1,1 +1,2 @@
 # domains or emails never to contact again (opt-outs, bounces)
+nativefs.co.uk | info@nativefs.co.uk | bounced (address not found) | 2026-12-08
