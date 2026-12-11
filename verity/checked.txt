@@ -189,3 +189,23 @@ http://www.eightysixrestaurant.co.uk/ | no fault, no Ltd | 2026-12-09
 https://jarrettsdrivingschool.com/ | no fault | 2026-12-09
 http://www.secretofmari.co.uk/ | odd "This box is light" text, no Ltd, platform site - skip | 2026-12-09
 https://elitespotlesssolutions.com/ | no fault | 2026-12-09
+http://www.topnourish.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://kothurestaurant.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://www.crispiesuk.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://dentalbeautyharrow.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://dollshouseonthehill.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+http://www.empirechase.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+http://www.headstonelanedental.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://dentistharrow.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://claypotharrow.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://www.vsdentalcarecentre.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://shobhasrasoi.com/ | no qualifying fault/email/Ltd | 2026-12-11
+http://www.fullstopaesthetics.com/ | no qualifying fault/email/Ltd | 2026-12-11
+https://currysdosaharrow.com/ | no qualifying fault/email/Ltd | 2026-12-11
+http://kentonlanecafe.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+http://afrikanakitchen.com/ | no qualifying fault/email/Ltd | 2026-12-11
+https://dellibites.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+http://www.imperialdentalcare.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://neemdentalclinic.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
+https://lawyerslondon.uk/ | web design agency (competitor) - skip | 2026-12-11
+https://www.freelancerfinancials.co.uk/ | "Loading form..." only, no email | 2026-12-11
