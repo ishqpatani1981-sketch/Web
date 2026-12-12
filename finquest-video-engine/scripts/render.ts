@@ -6,6 +6,7 @@
  *   npx tsx scripts/render.ts v01 --only B   variant only
  *   npx tsx scripts/render.ts v02 v03 v04    several videos, one bundle (main cuts)
  *   npx tsx scripts/render.ts all            every registered video (main cut)
+ *   npx tsx scripts/render.ts all B C        every video + whichever of B/C it defines
  *   RENDER_CONCURRENCY=3 …                   leave a core free (default 4)
  *   add --frames 0-120 for a quick partial test render (to out/)
  *
@@ -66,7 +67,12 @@ const main = async () => {
     const num = String(s.number).padStart(2, '0');
     const dir = path.join(root, 'renders', `video-${num}`);
     fs.mkdirSync(path.join(dir, 'qc'), {recursive: true});
-    const wanted = only ? [only] : ['A', ...variantList];
+    // skip variants this video doesn't define, so `all B C` works across the batch
+    const has = (v: string) => v === 'A' || (s.variants ?? []).some((x: {id: string}) => x.id === v);
+    const wanted = (only ? [only] : ['A', ...variantList]).filter((v) => {
+      if (!has(v)) console.log(`${id}: no variant ${v}, skipped`);
+      return has(v);
+    });
     for (const variant of wanted) {
       const compId = variant === 'A' ? id : `${id}-${variant}`;
       const comp = await selectComposition({serveUrl, id: compId, inputProps: {}, browserExecutable});

@@ -10,23 +10,25 @@ The engine handles voice, timing, subtitles, music, mixing, loudness, QC and exp
 
 ## Batch 1
 
-| # | Video | Visual concept | Length |
-|---|---|---|---|
-| 01 | Compound interest (benchmark) | Snowball of coins rolling up a 44-year graph | 60.9 s |
-| 02 | Why your first £1,000 matters | Quest HUD: padlocked jar fills week by week, then a VHS "rewind" compares with and without | 48.4 s |
-| 03 | The cost of small spending | 260 coffee cups tile the screen; a receipt totals £1,680 | 56.2 s |
-| 04 | What is inflation | The same £20 note buys a shrinking basket on a conveyor | 55.4 s |
-| 05 | Pay yourself first | Twins, two pipes: leftovers vs a valve that saves first | 51.7 s |
-| 06 | How banks make money | 1600s goldsmith workshop becomes a modern bank; loans create deposits | 57.3 s |
-| 07 | Needs vs wants | Swipe-card game show with a £50 budget meter | 52.3 s |
-| 08 | Assets vs liabilities | Giant balance scale: OWN vs OWE, Leo's net worth | 61.6 s |
-| 09 | Why time matters when investing | Two-lane race: Ella and Noah push snowballs to 65 | 61.2 s |
-| 10 | Emergency fund | Storm, broken boiler, a gold umbrella | 50.2 s |
+| # | Video | Visual concept | Main cut | B variant |
+|---|---|---|---|---|
+| 01 | Compound interest (benchmark) | Snowball of coins rolling up a 44-year graph | 60.9 s | 61.0 s (C: 56.5 s) |
+| 02 | Why your first £1,000 matters | Quest HUD: padlocked jar fills week by week, then a VHS "rewind" compares with and without | 48.4 s | 48.4 s |
+| 03 | The cost of small spending | 260 coffee cups tile the screen; a receipt totals £1,680 | 56.2 s | 54.3 s |
+| 04 | What is inflation | The same £20 note buys a shrinking basket on a conveyor | 55.4 s | 57.1 s |
+| 05 | Pay yourself first | Twins, two pipes: leftovers vs a valve that saves first | 51.7 s | 49.2 s |
+| 06 | How banks make money | 1600s goldsmith workshop becomes a modern bank; loans create deposits | 57.3 s | 55.7 s |
+| 07 | Needs vs wants | Swipe-card game show with a £50 budget meter | 52.3 s | 51.2 s |
+| 08 | Assets vs liabilities | Giant balance scale: OWN vs OWE, Leo's net worth | 61.6 s | 59.7 s |
+| 09 | Why time matters when investing | Two-lane race: Ella and Noah push snowballs to 65 | 61.2 s | 57.6 s |
+| 10 | Emergency fund | Storm, broken boiler, a gold umbrella | 50.2 s | 50.7 s |
 
 Rendered files go to `renders/video-XX/`:
 - `FINQUEST_XX_<slug>.mp4` is the main cut. `_B.mp4` (and `_C.mp4` for 01) are the A/B variants.
 - `cover.png`, `publish.md` (titles, caption, hashtags, hooks, fact log), `script.json`, `narration.txt` and `storyboard.md`.
-- `qc/`, holding the contact sheet and the loudness/format report.
+- `qc/`, holding the contact sheet and the loudness/format report for each cut.
+
+The MP4s are not in git: each is over GitHub's 100 MB file limit. Re-create them with `npx tsx scripts/render.ts all B C`; allow about 8–12 minutes per cut on 4 cores.
 
 ## Quick start
 
