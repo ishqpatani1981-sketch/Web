@@ -116,6 +116,7 @@ export const Hook: React.FC = () => {
 export const Assume: React.FC = () => {
   const {f, word} = useScene();
   const hyp = word('assume', 'hypothetical');
+  const both = word('assume', 'both');
   const hundred = word('assume', 'hundred');
   const seven = word('assume', 'seven');
   const real = word('assume', 'real');
@@ -131,6 +132,7 @@ export const Assume: React.FC = () => {
     <AbsoluteFill>
       <div style={{position: 'absolute', left: 150, top: 380, width: 780, height: 760, borderRadius: 40, border: `5px solid ${C.ink}`, background: 'rgba(12,12,12,0.9)', transform: `scale(${clamp(card, 0, 1.05)})`, transformOrigin: '540px 760px'}} />
       <Kicker x={540} y={440} text="Hypothetical" color={C.gold} size={30} at={hyp} />
+      <Kicker x={540} y={492} text="Ella  ·  Noah" color={C.inkSoft} size={24} at={both} />
       {/* drip of £100 coins */}
       {[0, 1, 2].map((i) => {
         const t = ((f - hundred) / 24 + i / 3) % 1;
@@ -346,7 +348,7 @@ export const Point: React.FC = () => {
       {rows.map((r) => (
         <React.Fragment key={r.name}>
           <Kicker x={150} y={r.y - 90} text={r.name} align="left" size={28} color={r.color} at={r.at - 10} />
-          <div style={{position: 'absolute', left: 150, top: r.y - 30, height: 60, width: 780 * (r.years / 37) * yr(r.at), borderRadius: 16, background: r.name === 'Ella' ? C.gold : 'transparent', border: r.name === 'Ella' ? 'none' : `6px solid ${C.ink}`}} />
+          <div style={{position: 'absolute', left: 150, top: r.y - 30, height: 60, width: 780 * (r.years / 37) * yr(r.at), borderRadius: 16, opacity: prog(f, r.at, 4), background: r.name === 'Ella' ? C.gold : 'transparent', border: r.name === 'Ella' ? 'none' : `6px solid ${C.ink}`}} />
           <Txt x={150 + 780 * (r.years / 37) * yr(r.at) + 20} y={r.y} text={`${r.years} years`} size={40} color={r.color} at={r.at + 6} align="left" num />
         </React.Fragment>
       ))}
