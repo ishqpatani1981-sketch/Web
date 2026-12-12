@@ -30,7 +30,7 @@ const pans = (tilt: number) => {
 /** tilt > 0: left (OWN) pan goes down. */
 const tiltFor = (own: number, owe: number) => (own + owe === 0 ? 0 : (14 * (own - owe)) / Math.max(own, owe));
 
-const Balance: React.FC<{tilt: number; o?: number; labels?: number; glowL?: number; glowR?: number}> = ({tilt, o = 1, labels = 1, glowL = 0, glowR = 0}) => {
+const Balance: React.FC<{tilt: number; o?: number; labels?: number; labelL?: number; labelR?: number; glowL?: number; glowR?: number}> = ({tilt, o = 1, labels = 1, labelL = 1, labelR = 1, glowL = 0, glowR = 0}) => {
   const p = pans(tilt);
   const a = (tilt * Math.PI) / 180;
   const ends = {lx: PIV.x - ARM * Math.cos(a), ly: PIV.y + ARM * Math.sin(a), rx: PIV.x + ARM * Math.cos(a), ry: PIV.y - ARM * Math.sin(a)};
@@ -52,8 +52,8 @@ const Balance: React.FC<{tilt: number; o?: number; labels?: number; glowL?: numb
         {pan(p.R.x, p.R.y, ends.rx, ends.ry, C.red, glowR)}
       </svg>
       <div style={{opacity: labels}}>
-        <Kicker x={p.L.x} y={p.L.y + 90} text="Own" color={C.gold} size={34} track={0.2} />
-        <Kicker x={p.R.x} y={p.R.y + 90} text="Owe" color={C.red} size={34} track={0.2} />
+        <Kicker x={p.L.x} y={p.L.y + 90} text="Own" color={C.gold} size={34} track={0.2} opacity={labelL} />
+        <Kicker x={p.R.x} y={p.R.y + 90} text="Owe" color={C.red} size={34} track={0.2} opacity={labelR} />
       </div>
     </div>
   );
@@ -161,7 +161,7 @@ export const Asset: React.FC = () => {
   return (
     <AbsoluteFill>
       <Camera x={lerp(540, 400, push)} y={900} zoom={lerp(1, 1.15, push)}>
-        <Balance tilt={4} glowL={prog(f, own, 8)} />
+        <Balance tilt={4} glowL={prog(f, own, 8)} labelR={1 - push} />
         <Jar x={p.L.x - 140} y={p.L.y - 260 + hover(0)} s={0.6} fill={0.6} o={prog(f, sav, 6)} />
         <Spark x={p.L.x + 20} y={p.L.y - 300 + hover(1)} s={0.75} o={prog(f, inv, 6)} />
         <Laptop x={p.L.x + 190} y={p.L.y - 230 + hover(2)} s={0.55} o={prog(f, sell - 10, 6)} />
@@ -195,14 +195,14 @@ export const Liability: React.FC = () => {
   return (
     <AbsoluteFill>
       <Camera x={lerp(540, 680, push)} y={900} zoom={lerp(1, 1.15, push)}>
-        <Balance tilt={-4} glowR={prog(f, owe, 8)} />
+        <Balance tilt={-4} glowR={prog(f, owe, 8)} labelL={1 - push} />
         {items.map(([at, t], i) => {
           const x = p.R.x - 200 + i * 140;
-          const y = p.R.y - 250 + hang(at);
+          const y = p.R.y - 330 + hang(at);
           return (
-            <div key={t} style={{position: 'absolute', inset: 0, transform: `rotate(${sway(at)}deg)`, transformOrigin: `${x}px ${y - 170}px`}}>
+            <div key={t} style={{position: 'absolute', inset: 0, transform: `rotate(${sway(at)}deg)`, transformOrigin: `${x}px ${y - 120}px`}}>
               <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: prog(f, at, 4)}}>
-                <line x1={x} y1={y - 170} x2={x} y2={y - 70} stroke={C.red} strokeWidth={4} strokeDasharray="10 8" />
+                <line x1={x} y1={y - 120} x2={x} y2={y - 62} stroke={C.red} strokeWidth={4} strokeDasharray="10 8" />
               </svg>
               <Weight x={x} y={y} s={0.7} text={t} o={prog(f, at, 4)} />
             </div>
