@@ -1,0 +1,208 @@
+{
+  "id": "v08",
+  "number": 8,
+  "slug": "assets-vs-liabilities",
+  "title": "Assets vs Liabilities",
+  "concept": "A giant balance scale is the stage. Everything Leo owns drops onto the left pan (gold), everything he owes hangs on the right pan (red weights). The beam settles to reveal net worth — then the car slowly shrinks while its debt weight doesn't.",
+  "mood": "curious",
+  "outro": 1.4,
+  "speed": 1.03,
+  "maxGap": 0.28,
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Leo's car is worth eight thousand pounds. But he only really owns two thousand of it.",
+      "show": "Leo's car is worth *£8,000.* / But he only really owns / *£2,000* of it.",
+      "pause": 0.2
+    },
+    {
+      "id": "idea",
+      "say": "To see why, you need two words. Assets and liabilities.",
+      "show": "To see why, you need two words. / *Assets* and ~liabilities.~"
+    },
+    {
+      "id": "asset",
+      "say": "An asset is something you own that has value. Savings, investments, things you could sell.",
+      "show": "An *asset* is something you own / that has value. / Savings, investments, / things you could sell."
+    },
+    {
+      "id": "liability",
+      "say": "A liability is money you owe. Loans, car finance, a credit card balance.",
+      "show": "A ~liability~ is money you owe. / Loans, car finance, / a credit card balance."
+    },
+    {
+      "id": "leoassets",
+      "say": "Leo's assets: two thousand in savings, a car worth eight thousand, and a laptop worth four hundred. Ten thousand four hundred pounds.",
+      "show": "Leo's assets: *£2,000* savings, / car *£8,000,* laptop *£400.* / Total: *£10,400.*"
+    },
+    {
+      "id": "leoliab",
+      "say": "His liabilities: six thousand of car finance, and five hundred on a credit card. Six thousand five hundred.",
+      "show": "His liabilities: ~£6,000~ car finance, / ~£500~ credit card. / Total: ~£6,500.~"
+    },
+    {
+      "id": "net",
+      "say": "Subtract what he owes from what he owns, and you get his net worth. Three thousand nine hundred pounds.",
+      "show": "Own minus owe = *net worth.* / *£3,900.*",
+      "pause": 0.3
+    },
+    {
+      "id": "car",
+      "say": "And there's a catch. The car usually loses value every year, but the finance still has to be paid.",
+      "show": "And there's a catch. / The car usually ~loses value~ every year, / but the finance / still has to be paid."
+    },
+    {
+      "id": "some",
+      "say": "Some assets can grow, like investments, though they can fall too. Others, like cars and phones, usually shrink.",
+      "show": "Some assets can +grow,+ like investments, / though they can ~fall~ too. / Cars and phones / usually ~shrink.~"
+    },
+    {
+      "id": "end",
+      "say": "So don't judge wealth by what someone owns. Check what they owe. Looking rich and being wealthy aren't the same thing.",
+      "show": "Don't judge wealth by what / someone owns. Check what they owe. / Looking rich and being wealthy / aren't the *same thing.*"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "from": "hook",
+      "board": "A shiny car outline with a gold £8,000 tag. A red chain drops onto it with a heavy weight labelled \"£6,000 FINANCE\". Only a small gold slice of the car remains highlighted: £2,000."
+    },
+    {
+      "id": "idea",
+      "from": "idea",
+      "transition": "zoom-out",
+      "board": "Pull back: a giant balance scale. Left pan labelled OWN (gold), right pan labelled OWE (red)."
+    },
+    {
+      "id": "asset",
+      "from": "asset",
+      "transition": "cut",
+      "board": "Left pan: a savings jar, a small chart (investments) and a laptop with a \"could sell\" tag hover in gold."
+    },
+    {
+      "id": "liability",
+      "from": "liability",
+      "transition": "cut",
+      "board": "Right pan: red weights with loan, car-finance and credit-card icons hang from chains."
+    },
+    {
+      "id": "leoassets",
+      "from": "leoassets",
+      "transition": "cut",
+      "board": "Leo appears beside the scale. Jar £2,000, car £8,000, laptop £400 drop onto the left pan one by one; counter adds to £10,400."
+    },
+    {
+      "id": "leoliab",
+      "from": "leoliab",
+      "transition": "cut",
+      "board": "Red weights £6,000 and £500 thunk onto the right pan; beam tilts back; counter £6,500."
+    },
+    {
+      "id": "net",
+      "from": "net",
+      "transition": "zoom-in",
+      "board": "Equation pops: £10,400 − £6,500 = £3,900. A gold net-worth bar rises from the pivot."
+    },
+    {
+      "id": "car",
+      "from": "car",
+      "transition": "cut",
+      "board": "Years tick on a calendar; the car tag shrinks £8,000 → £6,500 → £5,200 (illustrative) while the red finance weight drains much more slowly."
+    },
+    {
+      "id": "some",
+      "from": "some",
+      "transition": "wipe",
+      "board": "Two arrows: investments line wiggles up and down but trends up (green with red dips); phone and car icons slide down a red slope."
+    },
+    {
+      "id": "end",
+      "from": "end",
+      "transition": "iris",
+      "board": "Two silhouettes: one with a flashy car and a hidden chain of red weights, one with a plain jar glowing gold. Headline."
+    }
+  ],
+  "hooks": [
+    {
+      "id": "a",
+      "say": "Leo's car is worth eight thousand pounds. But he only really owns two thousand of it.",
+      "show": "Leo's car is worth £8,000. But he only really owns £2,000 of it.",
+      "why": "A surprising, concrete contradiction about something viewers aspire to (a car). It sets up net worth without jargon."
+    },
+    {
+      "id": "b",
+      "say": "Some things that make you look rich are actually making you poorer.",
+      "show": "Some things that make you look rich are making you poorer.",
+      "why": "Provocative and shareable, but vague and edges towards clickbait."
+    },
+    {
+      "id": "c",
+      "say": "Two words that explain why some people with big salaries still have nothing.",
+      "show": "Two words that explain why some big earners still have nothing.",
+      "why": "Intriguing, but it asserts something about \"people\" without data and delays the definition."
+    }
+  ],
+  "hookPick": "Hook A — specific, visual and honest; it creates the question \"how can he own only £2,000?\" that the scale answers.",
+  "variants": [
+    {
+      "id": "B",
+      "label": "Hook B (look rich) vs. Hook A (car maths) + alt opening",
+      "hook": "b",
+      "opening": "lookRich"
+    }
+  ],
+  "publish": {
+    "titles": [
+      "His £8,000 car is only £2,000 his",
+      "Assets vs liabilities in 45 seconds",
+      "Looking rich ≠ being wealthy"
+    ],
+    "caption": "Leo owns £10,400 of stuff (savings £2,000, car £8,000, laptop £400) and owes £6,500 (car finance £6,000, credit card £500). Net worth: £3,900.\n\nAssets can grow or shrink — investments can rise or fall; cars and phones usually lose value.\n\nHypothetical example. Educational, not financial advice.",
+    "hashtags": [
+      "#FinQuest",
+      "#NetWorth",
+      "#AssetsVsLiabilities",
+      "#PersonalFinance",
+      "#MoneyTips",
+      "#FinancialLiteracy",
+      "#UKFinance",
+      "#LearnOnTikTok"
+    ],
+    "cover": {
+      "lines": [
+        "£8,000 car.",
+        "Only *£2,000*",
+        "is his."
+      ],
+      "scene": "hook",
+      "at": 2.6
+    }
+  },
+  "facts": [
+    {
+      "claim": "Assets £2,000 + £8,000 + £400 = £10,400",
+      "check": "✓"
+    },
+    {
+      "claim": "Liabilities £6,000 + £500 = £6,500",
+      "check": "✓"
+    },
+    {
+      "claim": "Net worth £3,900",
+      "check": "10,400 − 6,500 = 3,900 ✓"
+    },
+    {
+      "claim": "He \"only really owns £2,000\" of the car",
+      "check": "£8,000 value − £6,000 finance = £2,000 equity ✓"
+    },
+    {
+      "claim": "Cars usually lose value",
+      "check": "General depreciation; shown values in the \"car\" scene are labelled illustrative."
+    },
+    {
+      "claim": "Investments can grow or fall",
+      "check": "Risk stated in narration ✓"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "v09",
+  "number": 9,
+  "slug": "time-in-the-market",
+  "title": "Why Time Matters When Investing",
+  "concept": "A two-lane running track laid out as a lifetime from 18 to 65. Ella sprints early then walks; Noah starts late and runs the whole way. Behind each runner, a growing snowball (their pot) rolls along. Ends with an honest \"it's close\" sensitivity check.",
+  "mood": "uplifting",
+  "outro": 1.6,
+  "speed": 1.04,
+  "maxGap": 0.27,
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Ella invested for ten years, then stopped. Noah invested for thirty-seven. In this example, Ella still ends up with more.",
+      "show": "Ella invested for *10 years,* / then stopped. / Noah invested for *37.* / Ella still ends up with more.",
+      "pause": 0.15
+    },
+    {
+      "id": "assume",
+      "say": "Hypothetical: both put in one hundred pounds a month, and both earn seven percent a year. Real returns go up and down.",
+      "show": "Hypothetical: both put in *£100* a month, / both earn +7%+ a year. / Real returns go ~up and down.~"
+    },
+    {
+      "id": "ella",
+      "say": "Ella starts at eighteen. At twenty-eight, she stops adding money. Total put in: twelve thousand pounds.",
+      "show": "Ella starts at 18. / At 28, she stops adding money. / Put in: *£12,000.*"
+    },
+    {
+      "id": "noah",
+      "say": "Noah starts at twenty-eight, and keeps going until sixty-five. Total put in: forty-four thousand four hundred.",
+      "show": "Noah starts at 28, / keeps going until 65. / Put in: *£44,400.*"
+    },
+    {
+      "id": "finish",
+      "say": "At sixty-five, Noah has about two hundred and ten thousand pounds.",
+      "show": "At 65, Noah has about / *£210,000.*",
+      "pause": 0.25
+    },
+    {
+      "id": "ellaend",
+      "say": "Ella has about two hundred and twenty-nine thousand. From barely a quarter of the money.",
+      "show": "Ella has about *£229,000.* / From barely a quarter / of the money.",
+      "pause": 0.3
+    },
+    {
+      "id": "why",
+      "say": "Her early money simply had ten extra years to compound.",
+      "show": "Her early money had / *10 extra years* to compound."
+    },
+    {
+      "id": "honest",
+      "say": "To be fair, it's close. At six percent instead of seven, Noah would edge ahead.",
+      "show": "To be fair, it's close. / At *6%* instead of 7%, / Noah would edge ahead."
+    },
+    {
+      "id": "point",
+      "say": "But either way, Ella's ten years did almost as much work as Noah's thirty-seven.",
+      "show": "Either way, Ella's *10 years* / did almost as much work / as Noah's 37."
+    },
+    {
+      "id": "best",
+      "say": "The strongest move? Start early, and keep going.",
+      "show": "The strongest move? / Start +early,+ and +keep going.+",
+      "pause": 0.2
+    },
+    {
+      "id": "end",
+      "say": "You can always earn more money later. You can't earn more time.",
+      "show": "You can always earn more money later. / You can’t earn more *time.*"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "from": "hook",
+      "board": "Two runners on a split track: Ella (top lane, gold shirt-stripe) sprints a short stretch then sits; Noah (bottom lane) runs a long way. Ella's finish pot is slightly bigger — a \"?!\" pill."
+    },
+    {
+      "id": "assume",
+      "from": "assume",
+      "transition": "cut",
+      "board": "Rules card: £100/month coin drip icon, +7% pill, \"HYPOTHETICAL\" and a little wiggly line showing real returns go up and down."
+    },
+    {
+      "id": "ella",
+      "from": "ella",
+      "transition": "slide-left",
+      "board": "Lifetime track ages 18→65 drawn left to right. Ella runs 18→28 dropping a coin every step; a gold snowball starts rolling. Counter \"Put in £12,000\"."
+    },
+    {
+      "id": "noah",
+      "from": "noah",
+      "transition": "cut",
+      "board": "Bottom lane: Noah starts at 28 and runs all the way to 65 dropping coins; his snowball grows. Counter \"Put in £44,400\"."
+    },
+    {
+      "id": "finish",
+      "from": "finish",
+      "transition": "zoom-out",
+      "board": "Both snowballs roll to the 65 finish line. Noah's lands first in view: £210,000."
+    },
+    {
+      "id": "ellaend",
+      "from": "ellaend",
+      "transition": "cut",
+      "board": "Ella's snowball rolls in slightly bigger: £229,000. Side-by-side \"put in\" bars: £12,000 vs £44,400 (27%)."
+    },
+    {
+      "id": "why",
+      "from": "why",
+      "transition": "blur",
+      "board": "Zoom into Ella's lane ages 18–28: a highlighted \"+10 years\" bracket where her snowball already rolls while Noah's lane is empty."
+    },
+    {
+      "id": "honest",
+      "from": "honest",
+      "transition": "cut",
+      "board": "A rate slider moves from 7% to 6%; the two pots re-balance live — Noah's £163,000 now edges Ella's £150,000."
+    },
+    {
+      "id": "point",
+      "from": "point",
+      "transition": "wipe",
+      "board": "Two \"effort\" bars: Ella's 10 years vs Noah's 37 years, with near-equal outcome bars beside them."
+    },
+    {
+      "id": "best",
+      "from": "best",
+      "transition": "cut",
+      "board": "A third runner (outline only) starts at 18 and never stops: the biggest snowball. \"Early + consistent\"."
+    },
+    {
+      "id": "end",
+      "from": "end",
+      "transition": "iris",
+      "board": "Hourglass beside a wallet; the wallet can refill, the hourglass cannot. Closing headline."
+    }
+  ],
+  "hooks": [
+    {
+      "id": "a",
+      "say": "Ella invested for ten years, then stopped. Noah invested for thirty-seven. In this example, Ella still ends up with more.",
+      "show": "Ella invested 10 years, then stopped. Noah invested 37. Ella still ends up with more.",
+      "why": "Counter-intuitive outcome with two named characters and clear numbers. \"In this example\" keeps it honest without killing the surprise."
+    },
+    {
+      "id": "b",
+      "say": "Starting ten years earlier can matter more than investing three times as much.",
+      "show": "Starting 10 years earlier can matter more than investing 3× as much.",
+      "why": "Strong principle, but abstract; no characters or visual race in the first second."
+    },
+    {
+      "id": "c",
+      "say": "Two people. Same monthly amount. One started at eighteen, one at twenty-eight.",
+      "show": "Two people. Same monthly amount. One started at 18, one at 28.",
+      "why": "Clean setup, but withholds the surprise so the hook has less pull."
+    }
+  ],
+  "hookPick": "Hook A. The surprising result is stated up-front and then earned with transparent maths, including the honest caveat that the result depends on the assumed return.",
+  "variants": [
+    {
+      "id": "B",
+      "label": "Hook B (principle) vs. Hook A (characters) + alt opening",
+      "hook": "b",
+      "opening": "tenEarlier"
+    }
+  ],
+  "publish": {
+    "titles": [
+      "10 years of investing beat 37 (in this example)",
+      "Why starting early matters more than you think",
+      "Ella vs Noah: the time race"
+    ],
+    "caption": "Hypothetical: £100 a month at a steady 7% a year (monthly compounding). Ella invests age 18–28 then stops (£12,000 in). Noah invests 28–65 (£44,400 in). At 65: Ella ≈ £229,000, Noah ≈ £210,000.\n\nHonest caveat: at 6% Noah edges ahead (≈£163k vs ≈£150k). Real returns vary, investments can fall, and you could get back less than you put in. Not financial advice.\n\nBest of both: start early AND keep going.",
+    "hashtags": [
+      "#FinQuest",
+      "#Investing",
+      "#CompoundInterest",
+      "#StartEarly",
+      "#PersonalFinance",
+      "#InvestingForBeginners",
+      "#UKFinance",
+      "#LearnOnTikTok"
+    ],
+    "cover": {
+      "lines": [
+        "10 years",
+        "beat *37.*",
+        "(Here’s how)"
+      ],
+      "scene": "ellaend",
+      "at": 2.4
+    }
+  },
+  "facts": [
+    {
+      "claim": "Ella: £100/month age 18–28 (120 months) then held to 65 at 7% → ≈ £229,000",
+      "check": "Monthly rate 7%/12. FV of annuity 120 months = £17,308; × (1+r)^444 → £228,988 ✓"
+    },
+    {
+      "claim": "Noah: £100/month age 28–65 (444 months) at 7% → ≈ £210,000",
+      "check": "FV = £209,654 ✓"
+    },
+    {
+      "claim": "Put in: £12,000 vs £44,400; \"barely a quarter\"",
+      "check": "12,000 ÷ 44,400 = 27% ✓"
+    },
+    {
+      "claim": "At 6%, Noah edges ahead",
+      "check": "Ella £150,057 vs Noah £163,131 ✓"
+    },
+    {
+      "claim": "Ella's 10 years did almost as much work as Noah's 37",
+      "check": "Holds at 6% (92%) and 7% (109%) ✓"
+    },
+    {
+      "claim": "On-screen only: £100/month from 18 to 65 non-stop at 7% → ≈ £439,000 (£56,400 in)",
+      "check": "FV of 564 monthly payments = £438,643 ✓ (shown as \"≈ £439k\", hypothetical)"
+    },
+    {
+      "claim": "7% a year",
+      "check": "Hypothetical constant return; narration says real returns go up and down. No promise."
+    }
+  ]
+}

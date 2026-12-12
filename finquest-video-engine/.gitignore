@@ -1,0 +1,9 @@
+node_modules/
+out/
+.cache/
+renders/**/frames/
+*.log
+# build outputs (regenerate with build_voice.py / render.ts)
+public/voice/*.wav
+public/music/
+renders/**/*.mp4

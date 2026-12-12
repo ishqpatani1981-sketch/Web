@@ -1,0 +1,167 @@
+[
+  {
+    "id": "v01-B",
+    "video": "v01",
+    "control": "renders/video-01/FINQUEST_01_compound-interest.mp4",
+    "treatment": "renders/video-01/FINQUEST_01_compound-interest_B.mp4",
+    "label": "Hook B + graph-first opening scene (tests curiosity-gap hook vs. concrete-number hook)",
+    "changes": [
+      "hook a → b: \"The last fourteen years of this graph made almost twice as much as the first thirty. Here is why.\"",
+      "opening scene → graphFirst"
+    ],
+    "hypothesis": "Hook B + graph-first opening scene (tests curiosity-gap hook vs. concrete-number hook): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v01-C",
+    "video": "v01",
+    "control": "renders/video-01/FINQUEST_01_compound-interest.mp4",
+    "treatment": "renders/video-01/FINQUEST_01_compound-interest_C.mp4",
+    "label": "Main hook, 8% faster narration and half-length pauses (tests pacing)",
+    "changes": [
+      "voice speed × 1.12",
+      "pauses × 0.5"
+    ],
+    "hypothesis": "Main hook, 8% faster narration and half-length pauses (tests pacing): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "completion_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v02-B",
+    "video": "v02",
+    "control": "renders/video-02/FINQUEST_02_first-1000.mp4",
+    "treatment": "renders/video-02/FINQUEST_02_first-1000_B.mp4",
+    "label": "Hook B (method-first) + count-up opening vs. Hook A (problem-first)",
+    "changes": [
+      "hook a → b: \"Twenty pounds a week. Fifty weeks. Here's what that thousand pounds actually buys you.\"",
+      "opening scene → countUp"
+    ],
+    "hypothesis": "Hook B (method-first) + count-up opening vs. Hook A (problem-first): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v03-B",
+    "video": "v03",
+    "control": "renders/video-03/FINQUEST_03_small-spending.mp4",
+    "treatment": "renders/video-03/FINQUEST_03_small-spending_B.mp4",
+    "label": "Hook B (direct \"you\") + £140 opening vs. Hook A (paradox)",
+    "changes": [
+      "hook a → b: \"You probably spend one hundred and forty pounds a month without noticing.\"",
+      "opening scene → monthly"
+    ],
+    "hypothesis": "Hook B (direct \"you\") + £140 opening vs. Hook A (paradox): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v04-B",
+    "video": "v04",
+    "control": "renders/video-04/FINQUEST_04_inflation.mp4",
+    "treatment": "renders/video-04/FINQUEST_04_inflation_B.mp4",
+    "label": "Hook B (basket price) + basket-first opening vs. Hook A (shrinking note)",
+    "changes": [
+      "hook a → b: \"This basket cost twenty pounds. Ten years later, the exact same basket costs almost twenty-seven.\"",
+      "opening scene → basketFirst"
+    ],
+    "hypothesis": "Hook B (basket price) + basket-first opening vs. Hook A (shrinking note): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v05-B",
+    "video": "v05",
+    "control": "renders/video-05/FINQUEST_05_pay-yourself-first.mp4",
+    "treatment": "renders/video-05/FINQUEST_05_pay-yourself-first_B.mp4",
+    "label": "Hook C (order on payday) + order-swap opening vs. Hook A (comparison)",
+    "changes": [
+      "hook a → c: \"The order you do two things on payday decides how much you save.\"",
+      "opening scene → orderFirst"
+    ],
+    "hypothesis": "Hook C (order on payday) + order-swap opening vs. Hook A (comparison): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v06-B",
+    "video": "v06",
+    "control": "renders/video-06/FINQUEST_06_how-banks-make-money.mp4",
+    "treatment": "renders/video-06/FINQUEST_06_how-banks-make-money_B.mp4",
+    "label": "Hook B (question) + free-account opening vs. Hook A (statement)",
+    "changes": [
+      "hook a → b: \"Your current account is free. So how does your bank actually make money?\"",
+      "opening scene → freeAccount"
+    ],
+    "hypothesis": "Hook B (question) + free-account opening vs. Hook A (statement): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v07-B",
+    "video": "v07",
+    "control": "renders/video-07/FINQUEST_07_needs-vs-wants.mp4",
+    "treatment": "renders/video-07/FINQUEST_07_needs-vs-wants_B.mp4",
+    "label": "Hook C (speed challenge) vs. Hook A (budget challenge) + alt opening",
+    "changes": [
+      "hook a → c: \"Need? Or want? You have one second for each.\"",
+      "opening scene → speedRound"
+    ],
+    "hypothesis": "Hook C (speed challenge) vs. Hook A (budget challenge) + alt opening: the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v08-B",
+    "video": "v08",
+    "control": "renders/video-08/FINQUEST_08_assets-vs-liabilities.mp4",
+    "treatment": "renders/video-08/FINQUEST_08_assets-vs-liabilities_B.mp4",
+    "label": "Hook B (look rich) vs. Hook A (car maths) + alt opening",
+    "changes": [
+      "hook a → b: \"Some things that make you look rich are actually making you poorer.\"",
+      "opening scene → lookRich"
+    ],
+    "hypothesis": "Hook B (look rich) vs. Hook A (car maths) + alt opening: the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v09-B",
+    "video": "v09",
+    "control": "renders/video-09/FINQUEST_09_time-in-the-market.mp4",
+    "treatment": "renders/video-09/FINQUEST_09_time-in-the-market_B.mp4",
+    "label": "Hook B (principle) vs. Hook A (characters) + alt opening",
+    "changes": [
+      "hook a → b: \"Starting ten years earlier can matter more than investing three times as much.\"",
+      "opening scene → tenEarlier"
+    ],
+    "hypothesis": "Hook B (principle) vs. Hook A (characters) + alt opening: the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  },
+  {
+    "id": "v10-B",
+    "video": "v10",
+    "control": "renders/video-10/FINQUEST_10_emergency-fund.mp4",
+    "treatment": "renders/video-10/FINQUEST_10_emergency-fund_B.mp4",
+    "label": "Hook B (direct scenario) vs. Hook A (metaphor) + alt opening",
+    "changes": [
+      "hook a → b: \"Your boiler breaks in January. Six hundred pounds. Now what?\"",
+      "opening scene → boilerFirst"
+    ],
+    "hypothesis": "Hook B (direct scenario) vs. Hook A (metaphor) + alt opening: the change improves the hook-hold (3-second) rate without lowering completion.",
+    "primaryMetric": "three_second_rate",
+    "status": "planned",
+    "notes": ""
+  }
+]

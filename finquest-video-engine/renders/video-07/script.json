@@ -1,0 +1,232 @@
+{
+  "id": "v07",
+  "number": 7,
+  "slug": "needs-vs-wants",
+  "title": "Needs vs Wants: The £50 Challenge",
+  "concept": "A fast swipe-card game show. Each item is a card that flies in, gets a price stamp and is swiped NEED (right, white) or WANT (left, gold). A £50 budget meter drains at the top. Ends with an interactive \"which would you cut?\" question.",
+  "mood": "playful",
+  "outro": 1.6,
+  "speed": 1.05,
+  "maxGap": 0.25,
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Fifty pounds. Six things. You can't afford them all. Ready?",
+      "show": "*£50.* Six things. / You can't afford them all. / Ready?",
+      "pause": 0.15
+    },
+    {
+      "id": "rules",
+      "say": "Need goes right. Want goes left.",
+      "show": "Need → right. / Want ← left."
+    },
+    {
+      "id": "c1",
+      "say": "Bus pass to get to college, fifteen pounds. Need.",
+      "show": "Bus pass to college, *£15.* / Need."
+    },
+    {
+      "id": "c2",
+      "say": "New trainers, seventy pounds. Want. Your current pair is fine.",
+      "show": "New trainers, *£70.* / Want. Your current pair is fine."
+    },
+    {
+      "id": "c3",
+      "say": "Lunch for the week, sixteen pounds. Need, though packed lunches cost less.",
+      "show": "Lunch for the week, *£16.* / Need, though packed lunches / cost less."
+    },
+    {
+      "id": "c4",
+      "say": "Phone top-up, ten pounds. Tricky. If you need it for work or staying safe, it counts as a need.",
+      "show": "Phone top-up, *£10.* Tricky. / Needed for work or safety? / Then it’s a need."
+    },
+    {
+      "id": "c5",
+      "say": "Cinema with friends, twelve pounds. Want. A good one, but still a want.",
+      "show": "Cinema with friends, *£12.* / Want. A good one, / but still a want."
+    },
+    {
+      "id": "c6",
+      "say": "A game skin, eight pounds. Want.",
+      "show": "A game skin, *£8.* / Want."
+    },
+    {
+      "id": "tally",
+      "say": "Needs come to forty-one pounds. That leaves nine.",
+      "show": "Needs: *£41.* / That leaves +£9.+",
+      "pause": 0.2
+    },
+    {
+      "id": "choice",
+      "say": "The cinema doesn't fit. The skin does. Or you keep the nine pounds for next week.",
+      "show": "The cinema ~doesn't fit.~ / The skin does. / Or you keep the *£9* for next week."
+    },
+    {
+      "id": "lesson",
+      "say": "Wants aren't bad. They just come after needs, and you get to pick which ones are worth it.",
+      "show": "Wants aren't bad. / They just come *after* needs. / You pick which ones / are worth it."
+    },
+    {
+      "id": "trick",
+      "say": "Not sure? Wait forty-eight hours. If you've forgotten about it, it was a want.",
+      "show": "Not sure? Wait *48 hours.* / If you've forgotten about it, / it was a want."
+    },
+    {
+      "id": "end",
+      "say": "So, which one would you have cut?",
+      "show": "So, which one / would *you* have cut?"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "from": "hook",
+      "board": "A £50 note snaps onto the top budget meter. Six face-down cards fan out underneath and flip one by one in a rapid shuffle. \"READY?\" pill pulses."
+    },
+    {
+      "id": "rules",
+      "from": "rules",
+      "transition": "cut",
+      "board": "Two big zones fade in: left WANT (gold outline), right NEED (white outline). A demo card wiggles between them."
+    },
+    {
+      "id": "c1",
+      "from": "c1",
+      "transition": "cut",
+      "board": "Bus card flies in, £15 stamp; swiped right to NEED. Budget meter drains £50 → £35."
+    },
+    {
+      "id": "c2",
+      "from": "c2",
+      "transition": "cut",
+      "board": "Trainer card, £70 stamp (bigger than the remaining budget — meter flashes red); swiped left to WANT."
+    },
+    {
+      "id": "c3",
+      "from": "c3",
+      "transition": "cut",
+      "board": "Lunch card (packed-lunch box icon), £16; swiped right; meter £35 → £19."
+    },
+    {
+      "id": "c4",
+      "from": "c4",
+      "transition": "cut",
+      "board": "Phone card hovers in the middle, wobbling; a \"?\" spins, then it slides right with a small \"work / safety\" pill; meter £19 → £9."
+    },
+    {
+      "id": "c5",
+      "from": "c5",
+      "transition": "cut",
+      "board": "Cinema card (ticket), £12; swiped left with a little heart — \"good want\"."
+    },
+    {
+      "id": "c6",
+      "from": "c6",
+      "transition": "cut",
+      "board": "Gamepad skin card, £8; swiped left."
+    },
+    {
+      "id": "tally",
+      "from": "tally",
+      "transition": "zoom-out",
+      "board": "Pull back: NEED stack totals £41 in white; meter shows £9 left in green."
+    },
+    {
+      "id": "choice",
+      "from": "choice",
+      "transition": "cut",
+      "board": "Cinema card tries to fit into the £9 slot and bounces off (red); the £8 skin card clicks in; or a jar labelled NEXT WEEK takes the £9."
+    },
+    {
+      "id": "lesson",
+      "from": "lesson",
+      "transition": "blur",
+      "board": "A figure carefully places a gold WANT card on top of a stable stack of white NEED cards."
+    },
+    {
+      "id": "trick",
+      "from": "trick",
+      "transition": "slide-up",
+      "board": "A 48-hour timer spins; the trainer card fades away to nothing as the clock runs."
+    },
+    {
+      "id": "end",
+      "from": "end",
+      "transition": "iris",
+      "board": "All six cards return face-up in a grid; question pill \"Which would YOU cut?\" — invites comments."
+    }
+  ],
+  "hooks": [
+    {
+      "id": "a",
+      "say": "Fifty pounds. Six things. You can't afford them all. Ready?",
+      "show": "£50. Six things. You can't afford them all. Ready?",
+      "why": "Turns the lesson into a game with a clear rule and stakes; the viewer plays along, which drives completion."
+    },
+    {
+      "id": "b",
+      "say": "Most people get at least one of these wrong.",
+      "show": "Most people get at least one of these wrong.",
+      "why": "Strong challenge, but \"most people\" implies a statistic we do not have — rejected for accuracy."
+    },
+    {
+      "id": "c",
+      "say": "Need or want? You have one second for each.",
+      "show": "Need or want? One second each.",
+      "why": "Fast and game-like, but the budget constraint (the real lesson) is missing."
+    }
+  ],
+  "hookPick": "Hook A. It sets the rules, the budget and the stakes in four seconds and invites participation. Hook B was rejected because it implies an unsupported statistic.",
+  "variants": [
+    {
+      "id": "B",
+      "label": "Hook C (speed challenge) vs. Hook A (budget challenge)",
+      "hook": "c"
+    }
+  ],
+  "publish": {
+    "titles": [
+      "£50. Six things. Can you afford them?",
+      "Needs vs wants: the £50 challenge",
+      "Swipe: need or want?"
+    ],
+    "caption": "£50 for the week. Bus pass £15, lunches £16, phone top-up £10 = £41 of needs, leaving £9. Trainers £70, cinema £12, game skin £8 are wants.\n\nWants aren’t bad — they just come after needs. Not sure? Wait 48 hours.\n\nWhich one would YOU have cut? 👇",
+    "hashtags": [
+      "#FinQuest",
+      "#NeedsVsWants",
+      "#Budgeting",
+      "#TeenMoney",
+      "#MoneyChallenge",
+      "#PersonalFinance",
+      "#UKFinance",
+      "#LearnOnTikTok"
+    ],
+    "cover": {
+      "lines": [
+        "*£50.*",
+        "Six things.",
+        "Need or want?"
+      ],
+      "scene": "rules",
+      "at": 0.8
+    }
+  },
+  "facts": [
+    {
+      "claim": "Needs = £15 + £16 + £10 = £41; £50 − £41 = £9",
+      "check": "✓"
+    },
+    {
+      "claim": "Cinema £12 does not fit in £9; skin £8 does",
+      "check": "✓"
+    },
+    {
+      "claim": "Prices (bus pass £15, trainers £70, lunches £16, top-up £10, cinema £12, skin £8)",
+      "check": "Illustrative weekly UK teenager budget; not statistics."
+    },
+    {
+      "claim": "48-hour rule",
+      "check": "Presented as a personal rule of thumb, not research."
+    }
+  ]
+}

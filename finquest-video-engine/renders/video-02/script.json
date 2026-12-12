@@ -1,0 +1,217 @@
+{
+  "id": "v02",
+  "number": 2,
+  "slug": "first-1000",
+  "title": "Why Your First £1,000 Matters",
+  "concept": "Saving as a game quest: a HUD-style quest bar fills week by week until \"QUEST COMPLETE\", then a VHS-style rewind replays the same smashed-phone moment in two timelines — with and without the £1,000.",
+  "mood": "playful",
+  "outro": 1.4,
+  "speed": 1.03,
+  "maxGap": 0.28,
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your phone smashes. The repair is one hundred and fifty pounds. Do you have it, right now?",
+      "show": "Your phone ~smashes.~ / The repair is *£150.* / Do you have it, / right now?",
+      "pause": 0.2
+    },
+    {
+      "id": "meet",
+      "say": "Meet Maya. Seventeen, weekend job, and one quest: save her first thousand pounds.",
+      "show": "Meet Maya. 17. Weekend job. / One quest: save her / first *£1,000.*"
+    },
+    {
+      "id": "plan",
+      "say": "Twenty pounds a week goes into a separate savings account, before she can spend it.",
+      "show": "*£20* a week goes into / a separate savings account, / before she can spend it."
+    },
+    {
+      "id": "progress",
+      "say": "Week ten: two hundred. Week twenty-five: five hundred. Week fifty: one thousand pounds.",
+      "show": "Week 10: *£200.* / Week 25: *£500.* / Week 50: *£1,000.*"
+    },
+    {
+      "id": "complete",
+      "say": "Quest complete.",
+      "show": "+Quest complete.+",
+      "pause": 0.35
+    },
+    {
+      "id": "rewind",
+      "say": "Now rewind. Same smashed phone. Two versions of Maya.",
+      "show": "Now rewind. / Same smashed phone. / Two versions of Maya."
+    },
+    {
+      "id": "without",
+      "say": "Without savings: borrowing, stress, maybe a debt that costs extra every month.",
+      "show": "Without savings: ~borrowing,~ / ~stress,~ maybe a ~debt~ / that costs extra every month."
+    },
+    {
+      "id": "with",
+      "say": "With savings: she just pays it. The bar drops to eight hundred and fifty.",
+      "show": "With savings: she just pays it. / The bar drops to *£850.*"
+    },
+    {
+      "id": "refill",
+      "say": "Eight weeks later, it's full again.",
+      "show": "8 weeks later, / it's +full+ again.",
+      "pause": 0.2
+    },
+    {
+      "id": "point",
+      "say": "That's the real power of your first thousand. It's not for stuff. It's options.",
+      "show": "That's the real power / of your first *£1,000.* / It's not for stuff. / It's +options.+",
+      "pause": 0.25
+    },
+    {
+      "id": "end",
+      "say": "It turns emergencies into inconveniences. What would yours protect you from?",
+      "show": "It turns ~emergencies~ / into inconveniences. / What would yours / protect you from?"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "from": "hook",
+      "board": "A phone drops from the top and hits the floor — crack lines race across the screen. A red £150 repair tag swings in. Question pill: \"Do you have it?\""
+    },
+    {
+      "id": "meet",
+      "from": "meet",
+      "transition": "wipe",
+      "board": "Maya walks on, apron over her shoulder. A game HUD slides down: \"QUEST: FIRST £1,000\" with an empty bar at £0."
+    },
+    {
+      "id": "plan",
+      "from": "plan",
+      "transition": "cut",
+      "board": "A £20 note leaves Maya's wallet and slides along a dashed arrow into a padlocked SAVINGS jar before she can grab it. \"AUTO · WEEKLY\" pill."
+    },
+    {
+      "id": "progress",
+      "from": "progress",
+      "transition": "slide-up",
+      "board": "The quest bar fills with chunky segments; a week counter ticks 1→50 and the bar snaps to £200, £500, £1,000 on the spoken numbers."
+    },
+    {
+      "id": "complete",
+      "from": "complete",
+      "transition": "cut",
+      "board": "Level-up moment: the bar flashes gold, \"QUEST COMPLETE\" stamp, Maya cheers, gold particles."
+    },
+    {
+      "id": "rewind",
+      "from": "rewind",
+      "transition": "flash",
+      "board": "VHS-style rewind: scanlines, everything scrubs backwards; the screen splits into two lanes, top \"NO SAVINGS\" and bottom \"£1,000 SAVED\", each with a smashed phone."
+    },
+    {
+      "id": "without",
+      "from": "without",
+      "transition": "cut",
+      "board": "Top lane lights up red: Maya slumps, a card swipes, a red interest meter ticks upward each month. Bottom lane dims."
+    },
+    {
+      "id": "with",
+      "from": "with",
+      "transition": "cut",
+      "board": "Bottom lane lights: Maya taps her phone to pay; her quest bar drops from £1,000 to £850 (gold → partial)."
+    },
+    {
+      "id": "refill",
+      "from": "refill",
+      "transition": "zoom-in",
+      "board": "Fast-forward: calendar pages flip 8 weeks, the bar refills to £1,000 with a soft chime."
+    },
+    {
+      "id": "point",
+      "from": "point",
+      "transition": "blur",
+      "board": "Shopping items (trainers, gamepad) fade out; three glowing doors/arrows fan out labelled REPAIR · TRAVEL · TIME — \"options\"."
+    },
+    {
+      "id": "end",
+      "from": "end",
+      "transition": "iris",
+      "board": "A big red ⚠ emergency icon shrinks into a small grey \"hassle\" tag. Closing question."
+    }
+  ],
+  "hooks": [
+    {
+      "id": "a",
+      "say": "Your phone smashes. The repair is one hundred and fifty pounds. Do you have it, right now?",
+      "show": "Your phone smashes. The repair is £150. Do you have it, right now?",
+      "why": "Second-person, instantly relatable to a teenager, and it ends with a direct question the viewer silently answers — which creates the reason to keep watching."
+    },
+    {
+      "id": "b",
+      "say": "Twenty pounds a week. Fifty weeks. Here's what that thousand pounds actually buys you.",
+      "show": "£20 a week. 50 weeks. Here’s what that £1,000 actually buys you.",
+      "why": "Clear numbers and a promise, but it leads with the method instead of the problem, so the emotional stake arrives later."
+    },
+    {
+      "id": "c",
+      "say": "Your first thousand pounds is the hardest to save. It's also the most important.",
+      "show": "Your first £1,000 is the hardest to save. It’s also the most important.",
+      "why": "Bold claim with a twist, but abstract; no image to hold attention for the first second."
+    }
+  ],
+  "hookPick": "Hook A. A smashed phone is a concrete, visual, very common teenage disaster; the £150 makes it specific and the question makes it personal. The rest of the video answers it twice (with and without savings).",
+  "variants": [
+    {
+      "id": "B",
+      "label": "Hook B (method-first) + count-up opening vs. Hook A (problem-first)",
+      "hook": "b",
+      "opening": "countUp"
+    }
+  ],
+  "publish": {
+    "titles": [
+      "Your phone smashes. Do you have £150?",
+      "Why your first £1,000 changes everything",
+      "£20 a week → £1,000. Here’s why it matters"
+    ],
+    "caption": "Maya saves £20 a week into a separate savings account. 50 weeks later: £1,000. Then her phone smashes — and it’s an annoying day instead of a debt.\n\nYour first £1,000 isn’t for stuff. It’s options.\n\nEducational example, not financial advice. What would yours protect you from? 👇",
+    "hashtags": [
+      "#FinQuest",
+      "#SavingMoney",
+      "#MoneyTips",
+      "#TeenMoney",
+      "#PersonalFinance",
+      "#EmergencyFund",
+      "#UKFinance",
+      "#LearnOnTikTok"
+    ],
+    "cover": {
+      "lines": [
+        "Your phone",
+        "~smashes.~",
+        "Got *£150?*"
+      ],
+      "scene": "hook",
+      "at": 2.4
+    }
+  },
+  "facts": [
+    {
+      "claim": "£20 a week: week 10 = £200, week 25 = £500, week 50 = £1,000",
+      "check": "20 × 10 = 200; 20 × 25 = 500; 20 × 50 = 1,000 ✓ (interest ignored for simplicity)"
+    },
+    {
+      "claim": "£1,000 − £150 = £850",
+      "check": "✓"
+    },
+    {
+      "claim": "Refilled in about 8 weeks",
+      "check": "£150 ÷ £20 = 7.5 weeks → full by week 8 ✓"
+    },
+    {
+      "claim": "£150 phone repair",
+      "check": "Illustrative figure; screen repairs commonly cost roughly £100–£300 depending on model. Presented as an example, not a statistic."
+    },
+    {
+      "claim": "Debt can cost extra every month",
+      "check": "General statement: borrowing usually carries interest or fees. No rate stated."
+    }
+  ]
+}

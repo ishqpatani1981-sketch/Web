@@ -1,0 +1,2094 @@
+{
+ "id": "v01",
+ "variant": "B",
+ "duration": 60.959,
+ "voice": "voice/v01-B.wav",
+ "music": "music/v01-B.wav",
+ "beats": [
+  {
+   "id": "hook",
+   "s": 0.2,
+   "e": 5.563,
+   "words": [
+    {
+     "t": "The",
+     "s": 0.2,
+     "e": 0.2
+    },
+    {
+     "t": "last",
+     "s": 0.2,
+     "e": 0.585
+    },
+    {
+     "t": "fourteen",
+     "s": 0.585,
+     "e": 1.065
+    },
+    {
+     "t": "years",
+     "s": 1.065,
+     "e": 1.354
+    },
+    {
+     "t": "of",
+     "s": 1.354,
+     "e": 1.45
+    },
+    {
+     "t": "this",
+     "s": 1.45,
+     "e": 1.642
+    },
+    {
+     "t": "graph",
+     "s": 1.642,
+     "e": 2.123
+    },
+    {
+     "t": "made",
+     "s": 2.123,
+     "e": 2.412
+    },
+    {
+     "t": "almost",
+     "s": 2.412,
+     "e": 2.796
+    },
+    {
+     "t": "twice",
+     "s": 2.796,
+     "e": 3.277
+    },
+    {
+     "t": "as",
+     "s": 3.277,
+     "e": 3.373
+    },
+    {
+     "t": "much",
+     "s": 3.373,
+     "e": 3.758
+    },
+    {
+     "t": "as",
+     "s": 3.758,
+     "e": 3.854
+    },
+    {
+     "t": "the",
+     "s": 3.854,
+     "e": 3.95
+    },
+    {
+     "t": "first",
+     "s": 3.95,
+     "e": 4.238
+    },
+    {
+     "t": "thirty.",
+     "s": 4.238,
+     "e": 4.719
+    },
+    {
+     "t": "Here",
+     "s": 4.986,
+     "e": 5.178
+    },
+    {
+     "t": "is",
+     "s": 5.178,
+     "e": 5.275
+    },
+    {
+     "t": "why.",
+     "s": 5.275,
+     "e": 5.563
+    }
+   ]
+  },
+  {
+   "id": "meet",
+   "s": 6.002,
+   "e": 10.04,
+   "words": [
+    {
+     "t": "Meet",
+     "s": 6.002,
+     "e": 6.29
+    },
+    {
+     "t": "Sam.",
+     "s": 6.29,
+     "e": 6.579
+    },
+    {
+     "t": "Sixteen.",
+     "s": 6.867,
+     "e": 7.444
+    },
+    {
+     "t": "Invests",
+     "s": 7.925,
+     "e": 8.309
+    },
+    {
+     "t": "one",
+     "s": 8.309,
+     "e": 8.726
+    },
+    {
+     "t": "thousand",
+     "s": 8.726,
+     "e": 9.143
+    },
+    {
+     "t": "pounds,",
+     "s": 9.143,
+     "e": 9.559
+    },
+    {
+     "t": "once.",
+     "s": 9.559,
+     "e": 10.04
+    }
+   ]
+  },
+  {
+   "id": "assume",
+   "s": 10.257,
+   "e": 14.155,
+   "words": [
+    {
+     "t": "Let's",
+     "s": 10.257,
+     "e": 10.449
+    },
+    {
+     "t": "say",
+     "s": 10.449,
+     "e": 10.545
+    },
+    {
+     "t": "it",
+     "s": 10.545,
+     "e": 10.642
+    },
+    {
+     "t": "grows",
+     "s": 10.642,
+     "e": 11.026
+    },
+    {
+     "t": "seven",
+     "s": 11.026,
+     "e": 11.411
+    },
+    {
+     "t": "percent",
+     "s": 11.411,
+     "e": 11.795
+    },
+    {
+     "t": "a",
+     "s": 11.795,
+     "e": 11.892
+    },
+    {
+     "t": "year.",
+     "s": 11.892,
+     "e": 12.276
+    },
+    {
+     "t": "Hypothetical,",
+     "s": 12.425,
+     "e": 13.29
+    },
+    {
+     "t": "not",
+     "s": 13.386,
+     "e": 13.578
+    },
+    {
+     "t": "guaranteed.",
+     "s": 13.578,
+     "e": 14.155
+    }
+   ]
+  },
+  {
+   "id": "year1",
+   "s": 14.489,
+   "e": 16.508,
+   "words": [
+    {
+     "t": "Year",
+     "s": 14.489,
+     "e": 14.681
+    },
+    {
+     "t": "one:",
+     "s": 14.681,
+     "e": 15.065
+    },
+    {
+     "t": "seventy",
+     "s": 15.162,
+     "e": 15.498
+    },
+    {
+     "t": "pounds",
+     "s": 15.498,
+     "e": 15.835
+    },
+    {
+     "t": "of",
+     "s": 15.835,
+     "e": 16.123
+    },
+    {
+     "t": "growth.",
+     "s": 16.123,
+     "e": 16.508
+    }
+   ]
+  },
+  {
+   "id": "year2",
+   "s": 16.895,
+   "e": 21.893,
+   "words": [
+    {
+     "t": "Year",
+     "s": 16.895,
+     "e": 17.087
+    },
+    {
+     "t": "two:",
+     "s": 17.087,
+     "e": 17.472
+    },
+    {
+     "t": "seventy-four",
+     "s": 17.792,
+     "e": 18.113
+    },
+    {
+     "t": "pounds",
+     "s": 18.433,
+     "e": 18.866
+    },
+    {
+     "t": "ninety.",
+     "s": 18.866,
+     "e": 19.299
+    },
+    {
+     "t": "More,",
+     "s": 19.489,
+     "e": 19.874
+    },
+    {
+     "t": "because",
+     "s": 19.97,
+     "e": 20.258
+    },
+    {
+     "t": "last",
+     "s": 20.258,
+     "e": 20.547
+    },
+    {
+     "t": "year's",
+     "s": 20.547,
+     "e": 20.739
+    },
+    {
+     "t": "growth",
+     "s": 20.739,
+     "e": 21.124
+    },
+    {
+     "t": "is",
+     "s": 21.124,
+     "e": 21.316
+    },
+    {
+     "t": "growing",
+     "s": 21.316,
+     "e": 21.605
+    },
+    {
+     "t": "too.",
+     "s": 21.605,
+     "e": 21.893
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "s": 22.266,
+   "e": 24.258,
+   "words": [
+    {
+     "t": "That's",
+     "s": 22.266,
+     "e": 22.459
+    },
+    {
+     "t": "compounding.",
+     "s": 22.459,
+     "e": 23.132
+    },
+    {
+     "t": "Growth",
+     "s": 23.392,
+     "e": 23.681
+    },
+    {
+     "t": "on",
+     "s": 23.681,
+     "e": 23.873
+    },
+    {
+     "t": "growth.",
+     "s": 23.873,
+     "e": 24.258
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "s": 24.771,
+   "e": 32.584,
+   "words": [
+    {
+     "t": "Now",
+     "s": 24.771,
+     "e": 24.867
+    },
+    {
+     "t": "Sam",
+     "s": 24.867,
+     "e": 25.155
+    },
+    {
+     "t": "just",
+     "s": 25.155,
+     "e": 25.444
+    },
+    {
+     "t": "waits.",
+     "s": 25.444,
+     "e": 25.925
+    },
+    {
+     "t": "Twenty-six:",
+     "s": 26.277,
+     "e": 26.63
+    },
+    {
+     "t": "almost",
+     "s": 26.982,
+     "e": 27.367
+    },
+    {
+     "t": "two",
+     "s": 27.367,
+     "e": 27.752
+    },
+    {
+     "t": "thousand.",
+     "s": 27.752,
+     "e": 28.136
+    },
+    {
+     "t": "Thirty-six:",
+     "s": 28.405,
+     "e": 28.854
+    },
+    {
+     "t": "nearly",
+     "s": 29.302,
+     "e": 29.591
+    },
+    {
+     "t": "four.",
+     "s": 29.591,
+     "e": 29.975
+    },
+    {
+     "t": "Forty-six:",
+     "s": 30.244,
+     "e": 30.693
+    },
+    {
+     "t": "seven",
+     "s": 31.142,
+     "e": 31.502
+    },
+    {
+     "t": "thousand",
+     "s": 31.502,
+     "e": 31.863
+    },
+    {
+     "t": "six",
+     "s": 31.863,
+     "e": 32.223
+    },
+    {
+     "t": "hundred.",
+     "s": 32.223,
+     "e": 32.584
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "s": 33.367,
+   "e": 37.412,
+   "words": [
+    {
+     "t": "And",
+     "s": 33.367,
+     "e": 33.463
+    },
+    {
+     "t": "at",
+     "s": 33.463,
+     "e": 33.559
+    },
+    {
+     "t": "sixty?",
+     "s": 33.559,
+     "e": 34.04
+    },
+    {
+     "t": "Nineteen",
+     "s": 34.335,
+     "e": 34.751
+    },
+    {
+     "t": "thousand,",
+     "s": 34.751,
+     "e": 35.168
+    },
+    {
+     "t": "six",
+     "s": 35.168,
+     "e": 35.585
+    },
+    {
+     "t": "hundred",
+     "s": 35.585,
+     "e": 36.001
+    },
+    {
+     "t": "and",
+     "s": 36.21,
+     "e": 36.418
+    },
+    {
+     "t": "twenty-eight",
+     "s": 36.418,
+     "e": 36.626
+    },
+    {
+     "t": "pounds.",
+     "s": 36.835,
+     "e": 37.412
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "s": 38.022,
+   "e": 42.616,
+   "words": [
+    {
+     "t": "Here's",
+     "s": 38.022,
+     "e": 38.215
+    },
+    {
+     "t": "the",
+     "s": 38.215,
+     "e": 38.311
+    },
+    {
+     "t": "weird",
+     "s": 38.311,
+     "e": 38.599
+    },
+    {
+     "t": "part.",
+     "s": 38.599,
+     "e": 38.984
+    },
+    {
+     "t": "The",
+     "s": 39.251,
+     "e": 39.251
+    },
+    {
+     "t": "last",
+     "s": 39.251,
+     "e": 39.539
+    },
+    {
+     "t": "fourteen",
+     "s": 39.539,
+     "e": 40.02
+    },
+    {
+     "t": "years",
+     "s": 40.02,
+     "e": 40.308
+    },
+    {
+     "t": "made",
+     "s": 40.308,
+     "e": 40.597
+    },
+    {
+     "t": "almost",
+     "s": 40.597,
+     "e": 40.885
+    },
+    {
+     "t": "twice",
+     "s": 40.885,
+     "e": 41.27
+    },
+    {
+     "t": "as",
+     "s": 41.27,
+     "e": 41.366
+    },
+    {
+     "t": "much",
+     "s": 41.366,
+     "e": 41.655
+    },
+    {
+     "t": "as",
+     "s": 41.655,
+     "e": 41.751
+    },
+    {
+     "t": "the",
+     "s": 41.751,
+     "e": 41.847
+    },
+    {
+     "t": "first",
+     "s": 41.847,
+     "e": 42.232
+    },
+    {
+     "t": "thirty.",
+     "s": 42.232,
+     "e": 42.616
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "s": 43.123,
+   "e": 45.623,
+   "words": [
+    {
+     "t": "Because",
+     "s": 43.123,
+     "e": 43.315
+    },
+    {
+     "t": "the",
+     "s": 43.315,
+     "e": 43.412
+    },
+    {
+     "t": "bigger",
+     "s": 43.412,
+     "e": 43.604
+    },
+    {
+     "t": "the",
+     "s": 43.604,
+     "e": 43.796
+    },
+    {
+     "t": "pile,",
+     "s": 43.796,
+     "e": 44.277
+    },
+    {
+     "t": "the",
+     "s": 44.277,
+     "e": 44.373
+    },
+    {
+     "t": "more",
+     "s": 44.373,
+     "e": 44.662
+    },
+    {
+     "t": "each",
+     "s": 44.662,
+     "e": 44.95
+    },
+    {
+     "t": "year",
+     "s": 44.95,
+     "e": 45.238
+    },
+    {
+     "t": "adds.",
+     "s": 45.238,
+     "e": 45.623
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "s": 45.974,
+   "e": 51.725,
+   "words": [
+    {
+     "t": "But",
+     "s": 45.974,
+     "e": 46.07
+    },
+    {
+     "t": "real",
+     "s": 46.07,
+     "e": 46.358
+    },
+    {
+     "t": "investments",
+     "s": 46.358,
+     "e": 46.935
+    },
+    {
+     "t": "don't",
+     "s": 46.935,
+     "e": 47.224
+    },
+    {
+     "t": "rise",
+     "s": 47.224,
+     "e": 47.608
+    },
+    {
+     "t": "in",
+     "s": 47.608,
+     "e": 47.705
+    },
+    {
+     "t": "a",
+     "s": 47.705,
+     "e": 47.705
+    },
+    {
+     "t": "smooth",
+     "s": 47.705,
+     "e": 48.185
+    },
+    {
+     "t": "line.",
+     "s": 48.185,
+     "e": 48.57
+    },
+    {
+     "t": "Some",
+     "s": 48.841,
+     "e": 49.033
+    },
+    {
+     "t": "years",
+     "s": 49.033,
+     "e": 49.322
+    },
+    {
+     "t": "they",
+     "s": 49.322,
+     "e": 49.418
+    },
+    {
+     "t": "fall,",
+     "s": 49.418,
+     "e": 49.898
+    },
+    {
+     "t": "and",
+     "s": 49.995,
+     "e": 50.091
+    },
+    {
+     "t": "you",
+     "s": 50.091,
+     "e": 50.187
+    },
+    {
+     "t": "could",
+     "s": 50.187,
+     "e": 50.283
+    },
+    {
+     "t": "get",
+     "s": 50.283,
+     "e": 50.379
+    },
+    {
+     "t": "back",
+     "s": 50.379,
+     "e": 50.668
+    },
+    {
+     "t": "less",
+     "s": 50.668,
+     "e": 51.052
+    },
+    {
+     "t": "than",
+     "s": 51.052,
+     "e": 51.148
+    },
+    {
+     "t": "you",
+     "s": 51.148,
+     "e": 51.245
+    },
+    {
+     "t": "put",
+     "s": 51.245,
+     "e": 51.533
+    },
+    {
+     "t": "in.",
+     "s": 51.533,
+     "e": 51.725
+    }
+   ]
+  },
+  {
+   "id": "secret",
+   "s": 52.31,
+   "e": 55.273,
+   "words": [
+    {
+     "t": "So",
+     "s": 52.31,
+     "e": 52.406
+    },
+    {
+     "t": "the",
+     "s": 52.406,
+     "e": 52.502
+    },
+    {
+     "t": "secret",
+     "s": 52.502,
+     "e": 52.887
+    },
+    {
+     "t": "ingredient",
+     "s": 52.887,
+     "e": 53.464
+    },
+    {
+     "t": "isn't",
+     "s": 53.464,
+     "e": 53.752
+    },
+    {
+     "t": "a",
+     "s": 53.752,
+     "e": 53.849
+    },
+    {
+     "t": "big",
+     "s": 53.849,
+     "e": 54.041
+    },
+    {
+     "t": "amount.",
+     "s": 54.041,
+     "e": 54.425
+    },
+    {
+     "t": "It's",
+     "s": 54.792,
+     "e": 54.889
+    },
+    {
+     "t": "time.",
+     "s": 54.889,
+     "e": 55.273
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "s": 55.904,
+   "e": 59.109,
+   "words": [
+    {
+     "t": "Start",
+     "s": 55.904,
+     "e": 56.192
+    },
+    {
+     "t": "small.",
+     "s": 56.192,
+     "e": 56.673
+    },
+    {
+     "t": "Start",
+     "s": 56.769,
+     "e": 57.154
+    },
+    {
+     "t": "early.",
+     "s": 57.154,
+     "e": 57.538
+    },
+    {
+     "t": "Let",
+     "s": 57.763,
+     "e": 57.955
+    },
+    {
+     "t": "time",
+     "s": 57.955,
+     "e": 58.244
+    },
+    {
+     "t": "do",
+     "s": 58.244,
+     "e": 58.436
+    },
+    {
+     "t": "the",
+     "s": 58.436,
+     "e": 58.532
+    },
+    {
+     "t": "heavy",
+     "s": 58.532,
+     "e": 58.725
+    },
+    {
+     "t": "lifting.",
+     "s": 58.725,
+     "e": 59.109
+    }
+   ]
+  }
+ ],
+ "subs": [
+  {
+   "t": "The",
+   "s": 0.2,
+   "e": 0.242,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "last",
+   "s": 0.242,
+   "e": 0.646,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "14",
+   "s": 0.646,
+   "e": 0.783,
+   "style": "gold",
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "years",
+   "s": 0.783,
+   "e": 1.124,
+   "style": "gold",
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "of",
+   "s": 1.124,
+   "e": 1.257,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "this",
+   "s": 1.257,
+   "e": 1.493,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "graph",
+   "s": 1.493,
+   "e": 1.894,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "made",
+   "s": 1.894,
+   "e": 2.282,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "almost",
+   "s": 2.282,
+   "e": 2.737,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "twice",
+   "s": 2.737,
+   "e": 3.257,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "as",
+   "s": 3.257,
+   "e": 3.381,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "much",
+   "s": 3.381,
+   "e": 3.79,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "as",
+   "s": 3.79,
+   "e": 3.885,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "the",
+   "s": 3.885,
+   "e": 4.03,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "first",
+   "s": 4.03,
+   "e": 4.383,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "30.",
+   "s": 4.383,
+   "e": 4.619,
+   "style": "gold",
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "Here\u2019s",
+   "s": 4.619,
+   "e": 5.247,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "why.",
+   "s": 5.247,
+   "e": 5.563,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "Meet",
+   "s": 6.002,
+   "e": 6.381,
+   "style": null,
+   "brk": false,
+   "beat": "meet"
+  },
+  {
+   "t": "Sam.",
+   "s": 6.381,
+   "e": 7.048,
+   "style": null,
+   "brk": false,
+   "beat": "meet"
+  },
+  {
+   "t": "Sixteen.",
+   "s": 7.048,
+   "e": 8.201,
+   "style": null,
+   "brk": false,
+   "beat": "meet"
+  },
+  {
+   "t": "Invests",
+   "s": 8.201,
+   "e": 8.946,
+   "style": null,
+   "brk": true,
+   "beat": "meet"
+  },
+  {
+   "t": "\u00a31,000,",
+   "s": 8.946,
+   "e": 9.466,
+   "style": "gold",
+   "brk": false,
+   "beat": "meet"
+  },
+  {
+   "t": "once.",
+   "s": 9.466,
+   "e": 10.04,
+   "style": null,
+   "brk": false,
+   "beat": "meet"
+  },
+  {
+   "t": "Let's",
+   "s": 10.257,
+   "e": 10.481,
+   "style": null,
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "say",
+   "s": 10.481,
+   "e": 10.623,
+   "style": null,
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "it",
+   "s": 10.623,
+   "e": 10.796,
+   "style": null,
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "grows",
+   "s": 10.796,
+   "e": 11.257,
+   "style": null,
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "7%",
+   "s": 11.257,
+   "e": 11.433,
+   "style": "green",
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "a",
+   "s": 11.433,
+   "e": 11.499,
+   "style": null,
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "year.",
+   "s": 11.499,
+   "e": 11.853,
+   "style": null,
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "Hypothetical,",
+   "s": 11.853,
+   "e": 13.104,
+   "style": null,
+   "brk": true,
+   "beat": "assume"
+  },
+  {
+   "t": "not",
+   "s": 13.104,
+   "e": 13.437,
+   "style": null,
+   "brk": true,
+   "beat": "assume"
+  },
+  {
+   "t": "guaranteed.",
+   "s": 13.437,
+   "e": 14.155,
+   "style": null,
+   "brk": false,
+   "beat": "assume"
+  },
+  {
+   "t": "Year",
+   "s": 14.489,
+   "e": 14.873,
+   "style": null,
+   "brk": false,
+   "beat": "year1"
+  },
+  {
+   "t": "one:",
+   "s": 14.873,
+   "e": 15.354,
+   "style": null,
+   "brk": false,
+   "beat": "year1"
+  },
+  {
+   "t": "\u00a370",
+   "s": 15.354,
+   "e": 15.582,
+   "style": "gold",
+   "brk": false,
+   "beat": "year1"
+  },
+  {
+   "t": "of",
+   "s": 15.582,
+   "e": 15.751,
+   "style": null,
+   "brk": false,
+   "beat": "year1"
+  },
+  {
+   "t": "growth.",
+   "s": 15.751,
+   "e": 16.508,
+   "style": null,
+   "brk": false,
+   "beat": "year1"
+  },
+  {
+   "t": "Year",
+   "s": 16.895,
+   "e": 17.211,
+   "style": null,
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "two:",
+   "s": 17.211,
+   "e": 17.861,
+   "style": null,
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "\u00a374.90.",
+   "s": 17.861,
+   "e": 18.108,
+   "style": "gold",
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "More,",
+   "s": 18.108,
+   "e": 18.893,
+   "style": null,
+   "brk": true,
+   "beat": "year2"
+  },
+  {
+   "t": "because",
+   "s": 18.893,
+   "e": 19.695,
+   "style": null,
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "last",
+   "s": 19.695,
+   "e": 20.092,
+   "style": null,
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "year's",
+   "s": 20.092,
+   "e": 20.539,
+   "style": null,
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "growth",
+   "s": 20.539,
+   "e": 20.856,
+   "style": null,
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "is",
+   "s": 20.856,
+   "e": 21.025,
+   "style": null,
+   "brk": true,
+   "beat": "year2"
+  },
+  {
+   "t": "growing",
+   "s": 21.025,
+   "e": 21.552,
+   "style": "green",
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "too.",
+   "s": 21.552,
+   "e": 21.893,
+   "style": null,
+   "brk": false,
+   "beat": "year2"
+  },
+  {
+   "t": "That's",
+   "s": 22.266,
+   "e": 22.459,
+   "style": null,
+   "brk": false,
+   "beat": "name"
+  },
+  {
+   "t": "compounding.",
+   "s": 22.459,
+   "e": 23.132,
+   "style": "green",
+   "brk": false,
+   "beat": "name"
+  },
+  {
+   "t": "Growth",
+   "s": 23.392,
+   "e": 23.681,
+   "style": null,
+   "brk": true,
+   "beat": "name"
+  },
+  {
+   "t": "on",
+   "s": 23.681,
+   "e": 23.873,
+   "style": null,
+   "brk": false,
+   "beat": "name"
+  },
+  {
+   "t": "growth.",
+   "s": 23.873,
+   "e": 24.258,
+   "style": null,
+   "brk": false,
+   "beat": "name"
+  },
+  {
+   "t": "Now",
+   "s": 24.771,
+   "e": 25.081,
+   "style": null,
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "Sam",
+   "s": 25.081,
+   "e": 25.48,
+   "style": null,
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "just",
+   "s": 25.48,
+   "e": 26.322,
+   "style": null,
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "waits.",
+   "s": 26.322,
+   "e": 27.037,
+   "style": null,
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "26:",
+   "s": 27.037,
+   "e": 27.378,
+   "style": null,
+   "brk": true,
+   "beat": "wait"
+  },
+  {
+   "t": "almost",
+   "s": 27.378,
+   "e": 28.073,
+   "style": null,
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "\u00a32,000.",
+   "s": 28.073,
+   "e": 28.843,
+   "style": "gold",
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "36:",
+   "s": 28.843,
+   "e": 29.54,
+   "style": null,
+   "brk": true,
+   "beat": "wait"
+  },
+  {
+   "t": "nearly",
+   "s": 29.54,
+   "e": 30.441,
+   "style": null,
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "\u00a34,000.",
+   "s": 30.441,
+   "e": 31.574,
+   "style": "gold",
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "46:",
+   "s": 31.574,
+   "e": 31.809,
+   "style": null,
+   "brk": true,
+   "beat": "wait"
+  },
+  {
+   "t": "\u00a37,600.",
+   "s": 31.809,
+   "e": 32.584,
+   "style": "gold",
+   "brk": false,
+   "beat": "wait"
+  },
+  {
+   "t": "And",
+   "s": 33.367,
+   "e": 34.348,
+   "style": null,
+   "brk": false,
+   "beat": "reveal"
+  },
+  {
+   "t": "at",
+   "s": 34.348,
+   "e": 34.738,
+   "style": null,
+   "brk": false,
+   "beat": "reveal"
+  },
+  {
+   "t": "60?",
+   "s": 34.738,
+   "e": 35.446,
+   "style": null,
+   "brk": false,
+   "beat": "reveal"
+  },
+  {
+   "t": "\u00a319,628.",
+   "s": 35.446,
+   "e": 37.412,
+   "style": "gold",
+   "brk": true,
+   "beat": "reveal"
+  },
+  {
+   "t": "Here's",
+   "s": 38.022,
+   "e": 38.215,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "the",
+   "s": 38.215,
+   "e": 38.311,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "weird",
+   "s": 38.311,
+   "e": 38.599,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "part.",
+   "s": 38.599,
+   "e": 38.984,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "The",
+   "s": 39.251,
+   "e": 39.251,
+   "style": null,
+   "brk": true,
+   "beat": "twist"
+  },
+  {
+   "t": "last",
+   "s": 39.251,
+   "e": 39.539,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "14",
+   "s": 39.539,
+   "e": 40.02,
+   "style": "gold",
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "years",
+   "s": 40.02,
+   "e": 40.308,
+   "style": "gold",
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "made",
+   "s": 40.308,
+   "e": 40.597,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "almost",
+   "s": 40.597,
+   "e": 40.885,
+   "style": null,
+   "brk": true,
+   "beat": "twist"
+  },
+  {
+   "t": "twice",
+   "s": 40.885,
+   "e": 41.27,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "as",
+   "s": 41.27,
+   "e": 41.366,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "much",
+   "s": 41.366,
+   "e": 41.655,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "as",
+   "s": 41.655,
+   "e": 41.751,
+   "style": null,
+   "brk": true,
+   "beat": "twist"
+  },
+  {
+   "t": "the",
+   "s": 41.751,
+   "e": 41.847,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "first",
+   "s": 41.847,
+   "e": 42.232,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "30.",
+   "s": 42.232,
+   "e": 42.616,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "The",
+   "s": 43.123,
+   "e": 43.221,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "bigger",
+   "s": 43.221,
+   "e": 43.434,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "the",
+   "s": 43.434,
+   "e": 43.549,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "pile,",
+   "s": 43.549,
+   "e": 43.913,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "the",
+   "s": 43.913,
+   "e": 44.256,
+   "style": null,
+   "brk": true,
+   "beat": "why"
+  },
+  {
+   "t": "more",
+   "s": 44.256,
+   "e": 44.484,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "each",
+   "s": 44.484,
+   "e": 44.827,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "year",
+   "s": 44.827,
+   "e": 45.17,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "adds.",
+   "s": 45.17,
+   "e": 45.623,
+   "style": null,
+   "brk": false,
+   "beat": "why"
+  },
+  {
+   "t": "But",
+   "s": 45.974,
+   "e": 46.07,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "real",
+   "s": 46.07,
+   "e": 46.358,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "investments",
+   "s": 46.358,
+   "e": 46.935,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "don't",
+   "s": 46.935,
+   "e": 47.224,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "rise",
+   "s": 47.224,
+   "e": 47.608,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "in",
+   "s": 47.608,
+   "e": 47.705,
+   "style": null,
+   "brk": true,
+   "beat": "risk"
+  },
+  {
+   "t": "a",
+   "s": 47.705,
+   "e": 47.705,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "smooth",
+   "s": 47.705,
+   "e": 48.185,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "line.",
+   "s": 48.185,
+   "e": 48.57,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "Some",
+   "s": 48.841,
+   "e": 49.033,
+   "style": null,
+   "brk": true,
+   "beat": "risk"
+  },
+  {
+   "t": "years",
+   "s": 49.033,
+   "e": 49.322,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "they",
+   "s": 49.322,
+   "e": 49.418,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "fall,",
+   "s": 49.418,
+   "e": 49.898,
+   "style": "red",
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "and",
+   "s": 49.995,
+   "e": 50.091,
+   "style": null,
+   "brk": true,
+   "beat": "risk"
+  },
+  {
+   "t": "you",
+   "s": 50.091,
+   "e": 50.187,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "could",
+   "s": 50.187,
+   "e": 50.283,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "get",
+   "s": 50.283,
+   "e": 50.379,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "back",
+   "s": 50.379,
+   "e": 50.668,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "less",
+   "s": 50.668,
+   "e": 51.052,
+   "style": "red",
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "than",
+   "s": 51.052,
+   "e": 51.148,
+   "style": null,
+   "brk": true,
+   "beat": "risk"
+  },
+  {
+   "t": "you",
+   "s": 51.148,
+   "e": 51.245,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "put",
+   "s": 51.245,
+   "e": 51.533,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "in.",
+   "s": 51.533,
+   "e": 51.725,
+   "style": null,
+   "brk": false,
+   "beat": "risk"
+  },
+  {
+   "t": "So",
+   "s": 52.31,
+   "e": 52.406,
+   "style": null,
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "the",
+   "s": 52.406,
+   "e": 52.502,
+   "style": null,
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "secret",
+   "s": 52.502,
+   "e": 52.887,
+   "style": null,
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "ingredient",
+   "s": 52.887,
+   "e": 53.464,
+   "style": null,
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "isn't",
+   "s": 53.464,
+   "e": 53.752,
+   "style": null,
+   "brk": true,
+   "beat": "secret"
+  },
+  {
+   "t": "a",
+   "s": 53.752,
+   "e": 53.849,
+   "style": null,
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "big",
+   "s": 53.849,
+   "e": 54.041,
+   "style": null,
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "amount.",
+   "s": 54.041,
+   "e": 54.425,
+   "style": null,
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "It's",
+   "s": 54.792,
+   "e": 54.889,
+   "style": null,
+   "brk": true,
+   "beat": "secret"
+  },
+  {
+   "t": "time.",
+   "s": 54.889,
+   "e": 55.273,
+   "style": "gold",
+   "brk": false,
+   "beat": "secret"
+  },
+  {
+   "t": "Start",
+   "s": 55.904,
+   "e": 56.192,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "small.",
+   "s": 56.192,
+   "e": 56.673,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "Start",
+   "s": 56.769,
+   "e": 57.154,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "early.",
+   "s": 57.154,
+   "e": 57.538,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "Let",
+   "s": 57.763,
+   "e": 57.955,
+   "style": null,
+   "brk": true,
+   "beat": "end"
+  },
+  {
+   "t": "time",
+   "s": 57.955,
+   "e": 58.244,
+   "style": "gold",
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "do",
+   "s": 58.244,
+   "e": 58.436,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "the",
+   "s": 58.436,
+   "e": 58.532,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "heavy",
+   "s": 58.532,
+   "e": 58.725,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "lifting.",
+   "s": 58.725,
+   "e": 59.109,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  }
+ ],
+ "speech": [
+  [
+   0.2,
+   5.563
+  ],
+  [
+   6.002,
+   7.444
+  ],
+  [
+   7.925,
+   14.155
+  ],
+  [
+   14.489,
+   16.508
+  ],
+  [
+   16.895,
+   17.472
+  ],
+  [
+   17.792,
+   18.113
+  ],
+  [
+   18.433,
+   21.893
+  ],
+  [
+   22.266,
+   24.258
+  ],
+  [
+   24.771,
+   25.925
+  ],
+  [
+   26.277,
+   26.63
+  ],
+  [
+   26.982,
+   28.854
+  ],
+  [
+   29.302,
+   30.693
+  ],
+  [
+   31.142,
+   32.584
+  ],
+  [
+   33.367,
+   37.412
+  ],
+  [
+   38.022,
+   42.616
+  ],
+  [
+   43.123,
+   45.623
+  ],
+  [
+   45.974,
+   51.725
+  ],
+  [
+   52.31,
+   54.425
+  ],
+  [
+   54.792,
+   55.273
+  ],
+  [
+   55.904,
+   59.109
+  ]
+ ]
+}

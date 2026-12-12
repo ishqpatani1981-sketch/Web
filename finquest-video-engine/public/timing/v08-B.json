@@ -1,0 +1,2030 @@
+{
+ "id": "v08",
+ "variant": "B",
+ "duration": 59.63,
+ "voice": "voice/v08-B.wav",
+ "music": "music/v08-B.wav",
+ "beats": [
+  {
+   "id": "hook",
+   "s": 0.12,
+   "e": 3.44,
+   "words": [
+    {
+     "t": "Some",
+     "s": 0.12,
+     "e": 0.363
+    },
+    {
+     "t": "things",
+     "s": 0.363,
+     "e": 0.683
+    },
+    {
+     "t": "that",
+     "s": 0.683,
+     "e": 0.77
+    },
+    {
+     "t": "make",
+     "s": 0.77,
+     "e": 1.003
+    },
+    {
+     "t": "you",
+     "s": 1.003,
+     "e": 1.13
+    },
+    {
+     "t": "look",
+     "s": 1.13,
+     "e": 1.314
+    },
+    {
+     "t": "rich",
+     "s": 1.314,
+     "e": 1.79
+    },
+    {
+     "t": "are",
+     "s": 1.79,
+     "e": 2.033
+    },
+    {
+     "t": "actually",
+     "s": 2.033,
+     "e": 2.499
+    },
+    {
+     "t": "making",
+     "s": 2.499,
+     "e": 2.848
+    },
+    {
+     "t": "you",
+     "s": 2.848,
+     "e": 2.984
+    },
+    {
+     "t": "poorer.",
+     "s": 2.984,
+     "e": 3.44
+    }
+   ]
+  },
+  {
+   "id": "idea",
+   "s": 4.029,
+   "e": 7.773,
+   "words": [
+    {
+     "t": "To",
+     "s": 4.029,
+     "e": 4.126
+    },
+    {
+     "t": "see",
+     "s": 4.126,
+     "e": 4.32
+    },
+    {
+     "t": "why,",
+     "s": 4.32,
+     "e": 4.65
+    },
+    {
+     "t": "you",
+     "s": 4.65,
+     "e": 4.942
+    },
+    {
+     "t": "need",
+     "s": 4.942,
+     "e": 5.243
+    },
+    {
+     "t": "two",
+     "s": 5.243,
+     "e": 5.553
+    },
+    {
+     "t": "words.",
+     "s": 5.553,
+     "e": 6.107
+    },
+    {
+     "t": "Assets",
+     "s": 6.297,
+     "e": 6.822
+    },
+    {
+     "t": "and",
+     "s": 6.822,
+     "e": 6.948
+    },
+    {
+     "t": "liabilities.",
+     "s": 6.948,
+     "e": 7.773
+    }
+   ]
+  },
+  {
+   "id": "asset",
+   "s": 8.2,
+   "e": 13.111,
+   "words": [
+    {
+     "t": "An",
+     "s": 8.2,
+     "e": 8.317
+    },
+    {
+     "t": "asset",
+     "s": 8.317,
+     "e": 8.647
+    },
+    {
+     "t": "is",
+     "s": 8.647,
+     "e": 8.734
+    },
+    {
+     "t": "something",
+     "s": 8.734,
+     "e": 9.084
+    },
+    {
+     "t": "you",
+     "s": 9.084,
+     "e": 9.365
+    },
+    {
+     "t": "own",
+     "s": 9.365,
+     "e": 9.676
+    },
+    {
+     "t": "that",
+     "s": 9.676,
+     "e": 9.773
+    },
+    {
+     "t": "has",
+     "s": 9.773,
+     "e": 9.987
+    },
+    {
+     "t": "value.",
+     "s": 9.987,
+     "e": 10.482
+    },
+    {
+     "t": "Savings,",
+     "s": 10.732,
+     "e": 11.451
+    },
+    {
+     "t": "investments,",
+     "s": 11.451,
+     "e": 12.276
+    },
+    {
+     "t": "things",
+     "s": 12.276,
+     "e": 12.548
+    },
+    {
+     "t": "you",
+     "s": 12.548,
+     "e": 12.626
+    },
+    {
+     "t": "could",
+     "s": 12.626,
+     "e": 12.752
+    },
+    {
+     "t": "sell.",
+     "s": 12.752,
+     "e": 13.111
+    }
+   ]
+  },
+  {
+   "id": "liability",
+   "s": 13.703,
+   "e": 18.241,
+   "words": [
+    {
+     "t": "A",
+     "s": 13.703,
+     "e": 13.752
+    },
+    {
+     "t": "liability",
+     "s": 13.752,
+     "e": 14.422
+    },
+    {
+     "t": "is",
+     "s": 14.422,
+     "e": 14.538
+    },
+    {
+     "t": "money",
+     "s": 14.538,
+     "e": 14.81
+    },
+    {
+     "t": "you",
+     "s": 14.81,
+     "e": 15.033
+    },
+    {
+     "t": "owe.",
+     "s": 15.033,
+     "e": 15.237
+    },
+    {
+     "t": "Loans,",
+     "s": 15.571,
+     "e": 16.115
+    },
+    {
+     "t": "car",
+     "s": 16.115,
+     "e": 16.377
+    },
+    {
+     "t": "finance,",
+     "s": 16.377,
+     "e": 17.085
+    },
+    {
+     "t": "a",
+     "s": 17.085,
+     "e": 17.173
+    },
+    {
+     "t": "credit",
+     "s": 17.173,
+     "e": 17.503
+    },
+    {
+     "t": "card",
+     "s": 17.503,
+     "e": 17.736
+    },
+    {
+     "t": "balance.",
+     "s": 17.736,
+     "e": 18.241
+    }
+   ]
+  },
+  {
+   "id": "leoassets",
+   "s": 18.678,
+   "e": 26.599,
+   "words": [
+    {
+     "t": "Leo's",
+     "s": 18.678,
+     "e": 18.998
+    },
+    {
+     "t": "assets:",
+     "s": 18.998,
+     "e": 19.551
+    },
+    {
+     "t": "two",
+     "s": 19.551,
+     "e": 19.775
+    },
+    {
+     "t": "thousand",
+     "s": 19.775,
+     "e": 20.183
+    },
+    {
+     "t": "in",
+     "s": 20.183,
+     "e": 20.27
+    },
+    {
+     "t": "savings,",
+     "s": 20.27,
+     "e": 20.93
+    },
+    {
+     "t": "a",
+     "s": 21.183,
+     "e": 21.221
+    },
+    {
+     "t": "car",
+     "s": 21.221,
+     "e": 21.493
+    },
+    {
+     "t": "worth",
+     "s": 21.493,
+     "e": 21.814
+    },
+    {
+     "t": "eight",
+     "s": 21.814,
+     "e": 22.027
+    },
+    {
+     "t": "thousand,",
+     "s": 22.027,
+     "e": 22.619
+    },
+    {
+     "t": "and",
+     "s": 22.95,
+     "e": 23.056
+    },
+    {
+     "t": "a",
+     "s": 23.056,
+     "e": 23.095
+    },
+    {
+     "t": "laptop",
+     "s": 23.095,
+     "e": 23.542
+    },
+    {
+     "t": "worth",
+     "s": 23.542,
+     "e": 23.717
+    },
+    {
+     "t": "four",
+     "s": 23.717,
+     "e": 24.124
+    },
+    {
+     "t": "hundred.",
+     "s": 24.124,
+     "e": 24.551
+    },
+    {
+     "t": "Ten",
+     "s": 25.007,
+     "e": 25.23
+    },
+    {
+     "t": "thousand",
+     "s": 25.23,
+     "e": 25.589
+    },
+    {
+     "t": "four",
+     "s": 25.589,
+     "e": 25.861
+    },
+    {
+     "t": "hundred",
+     "s": 25.861,
+     "e": 26.104
+    },
+    {
+     "t": "pounds.",
+     "s": 26.104,
+     "e": 26.599
+    }
+   ]
+  },
+  {
+   "id": "leoliab",
+   "s": 26.856,
+   "e": 33.01,
+   "words": [
+    {
+     "t": "His",
+     "s": 26.856,
+     "e": 26.982
+    },
+    {
+     "t": "liabilities:",
+     "s": 26.982,
+     "e": 27.662
+    },
+    {
+     "t": "six",
+     "s": 27.662,
+     "e": 28.031
+    },
+    {
+     "t": "thousand",
+     "s": 28.031,
+     "e": 28.409
+    },
+    {
+     "t": "of",
+     "s": 28.409,
+     "e": 28.487
+    },
+    {
+     "t": "car",
+     "s": 28.487,
+     "e": 28.71
+    },
+    {
+     "t": "finance,",
+     "s": 28.71,
+     "e": 29.341
+    },
+    {
+     "t": "and",
+     "s": 29.584,
+     "e": 29.71
+    },
+    {
+     "t": "five",
+     "s": 29.71,
+     "e": 30.108
+    },
+    {
+     "t": "hundred",
+     "s": 30.108,
+     "e": 30.439
+    },
+    {
+     "t": "on",
+     "s": 30.439,
+     "e": 30.545
+    },
+    {
+     "t": "a",
+     "s": 30.545,
+     "e": 30.574
+    },
+    {
+     "t": "credit",
+     "s": 30.574,
+     "e": 30.914
+    },
+    {
+     "t": "card.",
+     "s": 30.914,
+     "e": 31.264
+    },
+    {
+     "t": "Six",
+     "s": 31.68,
+     "e": 31.971
+    },
+    {
+     "t": "thousand",
+     "s": 31.971,
+     "e": 32.301
+    },
+    {
+     "t": "five",
+     "s": 32.301,
+     "e": 32.621
+    },
+    {
+     "t": "hundred.",
+     "s": 32.621,
+     "e": 33.01
+    }
+   ]
+  },
+  {
+   "id": "net",
+   "s": 33.464,
+   "e": 38.72,
+   "words": [
+    {
+     "t": "Subtract",
+     "s": 33.464,
+     "e": 33.968
+    },
+    {
+     "t": "what",
+     "s": 33.968,
+     "e": 34.104
+    },
+    {
+     "t": "he",
+     "s": 34.104,
+     "e": 34.231
+    },
+    {
+     "t": "owes",
+     "s": 34.231,
+     "e": 34.541
+    },
+    {
+     "t": "from",
+     "s": 34.541,
+     "e": 34.697
+    },
+    {
+     "t": "what",
+     "s": 34.697,
+     "e": 34.823
+    },
+    {
+     "t": "he",
+     "s": 34.823,
+     "e": 34.949
+    },
+    {
+     "t": "owns,",
+     "s": 34.949,
+     "e": 35.454
+    },
+    {
+     "t": "and",
+     "s": 35.648,
+     "e": 35.765
+    },
+    {
+     "t": "you",
+     "s": 35.765,
+     "e": 35.862
+    },
+    {
+     "t": "get",
+     "s": 35.862,
+     "e": 35.998
+    },
+    {
+     "t": "his",
+     "s": 35.998,
+     "e": 36.172
+    },
+    {
+     "t": "net",
+     "s": 36.172,
+     "e": 36.347
+    },
+    {
+     "t": "worth.",
+     "s": 36.347,
+     "e": 36.784
+    },
+    {
+     "t": "Three",
+     "s": 37.021,
+     "e": 37.293
+    },
+    {
+     "t": "thousand",
+     "s": 37.293,
+     "e": 37.701
+    },
+    {
+     "t": "nine",
+     "s": 37.701,
+     "e": 37.944
+    },
+    {
+     "t": "hundred",
+     "s": 37.944,
+     "e": 38.216
+    },
+    {
+     "t": "pounds.",
+     "s": 38.216,
+     "e": 38.72
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "s": 39.379,
+   "e": 44.864,
+   "words": [
+    {
+     "t": "And",
+     "s": 39.379,
+     "e": 39.495
+    },
+    {
+     "t": "there's",
+     "s": 39.495,
+     "e": 39.641
+    },
+    {
+     "t": "a",
+     "s": 39.641,
+     "e": 39.67
+    },
+    {
+     "t": "catch.",
+     "s": 39.67,
+     "e": 40.204
+    },
+    {
+     "t": "The",
+     "s": 40.631,
+     "e": 40.699
+    },
+    {
+     "t": "car",
+     "s": 40.699,
+     "e": 40.942
+    },
+    {
+     "t": "usually",
+     "s": 40.942,
+     "e": 41.418
+    },
+    {
+     "t": "loses",
+     "s": 41.418,
+     "e": 41.738
+    },
+    {
+     "t": "value",
+     "s": 41.738,
+     "e": 42.088
+    },
+    {
+     "t": "every",
+     "s": 42.136,
+     "e": 42.457
+    },
+    {
+     "t": "year,",
+     "s": 42.457,
+     "e": 42.796
+    },
+    {
+     "t": "but",
+     "s": 43.058,
+     "e": 43.165
+    },
+    {
+     "t": "the",
+     "s": 43.165,
+     "e": 43.224
+    },
+    {
+     "t": "finance",
+     "s": 43.224,
+     "e": 43.816
+    },
+    {
+     "t": "still",
+     "s": 43.816,
+     "e": 44.078
+    },
+    {
+     "t": "has",
+     "s": 44.078,
+     "e": 44.282
+    },
+    {
+     "t": "to",
+     "s": 44.282,
+     "e": 44.35
+    },
+    {
+     "t": "be",
+     "s": 44.35,
+     "e": 44.447
+    },
+    {
+     "t": "paid.",
+     "s": 44.447,
+     "e": 44.864
+    }
+   ]
+  },
+  {
+   "id": "some",
+   "s": 45.349,
+   "e": 51.766,
+   "words": [
+    {
+     "t": "Some",
+     "s": 45.349,
+     "e": 45.572
+    },
+    {
+     "t": "assets",
+     "s": 45.572,
+     "e": 45.912
+    },
+    {
+     "t": "can",
+     "s": 45.912,
+     "e": 46.087
+    },
+    {
+     "t": "grow,",
+     "s": 46.087,
+     "e": 46.495
+    },
+    {
+     "t": "like",
+     "s": 46.495,
+     "e": 46.689
+    },
+    {
+     "t": "investments,",
+     "s": 46.689,
+     "e": 47.417
+    },
+    {
+     "t": "though",
+     "s": 47.417,
+     "e": 47.66
+    },
+    {
+     "t": "they",
+     "s": 47.66,
+     "e": 47.776
+    },
+    {
+     "t": "can",
+     "s": 47.776,
+     "e": 47.922
+    },
+    {
+     "t": "fall",
+     "s": 47.922,
+     "e": 48.291
+    },
+    {
+     "t": "too.",
+     "s": 48.291,
+     "e": 48.621
+    },
+    {
+     "t": "Others,",
+     "s": 49.145,
+     "e": 49.533
+    },
+    {
+     "t": "like",
+     "s": 49.533,
+     "e": 49.727
+    },
+    {
+     "t": "cars",
+     "s": 49.727,
+     "e": 50.106
+    },
+    {
+     "t": "and",
+     "s": 50.106,
+     "e": 50.193
+    },
+    {
+     "t": "phones,",
+     "s": 50.193,
+     "e": 50.737
+    },
+    {
+     "t": "usually",
+     "s": 50.737,
+     "e": 51.261
+    },
+    {
+     "t": "shrink.",
+     "s": 51.261,
+     "e": 51.766
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "s": 52.241,
+   "e": 57.98,
+   "words": [
+    {
+     "t": "So",
+     "s": 52.241,
+     "e": 52.328
+    },
+    {
+     "t": "don't",
+     "s": 52.328,
+     "e": 52.571
+    },
+    {
+     "t": "judge",
+     "s": 52.571,
+     "e": 52.823
+    },
+    {
+     "t": "wealth",
+     "s": 52.823,
+     "e": 53.202
+    },
+    {
+     "t": "by",
+     "s": 53.202,
+     "e": 53.309
+    },
+    {
+     "t": "what",
+     "s": 53.309,
+     "e": 53.483
+    },
+    {
+     "t": "someone",
+     "s": 53.483,
+     "e": 53.775
+    },
+    {
+     "t": "owns.",
+     "s": 53.775,
+     "e": 54.211
+    },
+    {
+     "t": "Check",
+     "s": 54.442,
+     "e": 54.704
+    },
+    {
+     "t": "what",
+     "s": 54.704,
+     "e": 54.83
+    },
+    {
+     "t": "they",
+     "s": 54.83,
+     "e": 54.995
+    },
+    {
+     "t": "owe.",
+     "s": 54.995,
+     "e": 55.219
+    },
+    {
+     "t": "Looking",
+     "s": 55.524,
+     "e": 55.844
+    },
+    {
+     "t": "rich",
+     "s": 55.844,
+     "e": 56.194
+    },
+    {
+     "t": "and",
+     "s": 56.194,
+     "e": 56.291
+    },
+    {
+     "t": "being",
+     "s": 56.291,
+     "e": 56.505
+    },
+    {
+     "t": "wealthy",
+     "s": 56.505,
+     "e": 57.029
+    },
+    {
+     "t": "aren't",
+     "s": 57.068,
+     "e": 57.31
+    },
+    {
+     "t": "the",
+     "s": 57.31,
+     "e": 57.369
+    },
+    {
+     "t": "same",
+     "s": 57.369,
+     "e": 57.66
+    },
+    {
+     "t": "thing.",
+     "s": 57.66,
+     "e": 57.98
+    }
+   ]
+  }
+ ],
+ "subs": [
+  {
+   "t": "Some",
+   "s": 0.12,
+   "e": 0.399,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "things",
+   "s": 0.399,
+   "e": 0.719,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "that",
+   "s": 0.719,
+   "e": 0.906,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "make",
+   "s": 0.906,
+   "e": 1.13,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "you",
+   "s": 1.13,
+   "e": 1.291,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "look",
+   "s": 1.291,
+   "e": 1.803,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "rich",
+   "s": 1.804,
+   "e": 2.14,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "are",
+   "s": 2.14,
+   "e": 2.344,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "making",
+   "s": 2.344,
+   "e": 2.751,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "you",
+   "s": 2.751,
+   "e": 2.931,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "poorer.",
+   "s": 2.931,
+   "e": 3.44,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "To",
+   "s": 4.029,
+   "e": 4.126,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "see",
+   "s": 4.126,
+   "e": 4.32,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "why,",
+   "s": 4.32,
+   "e": 4.65,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "you",
+   "s": 4.65,
+   "e": 4.942,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "need",
+   "s": 4.942,
+   "e": 5.243,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "two",
+   "s": 5.243,
+   "e": 5.553,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "words.",
+   "s": 5.553,
+   "e": 6.107,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "Assets",
+   "s": 6.297,
+   "e": 6.822,
+   "style": "gold",
+   "brk": true,
+   "beat": "idea"
+  },
+  {
+   "t": "and",
+   "s": 6.822,
+   "e": 6.948,
+   "style": null,
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "liabilities.",
+   "s": 6.948,
+   "e": 7.773,
+   "style": "red",
+   "brk": false,
+   "beat": "idea"
+  },
+  {
+   "t": "An",
+   "s": 8.2,
+   "e": 8.317,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "asset",
+   "s": 8.317,
+   "e": 8.647,
+   "style": "gold",
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "is",
+   "s": 8.647,
+   "e": 8.734,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "something",
+   "s": 8.734,
+   "e": 9.084,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "you",
+   "s": 9.084,
+   "e": 9.365,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "own",
+   "s": 9.365,
+   "e": 9.676,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "that",
+   "s": 9.676,
+   "e": 9.773,
+   "style": null,
+   "brk": true,
+   "beat": "asset"
+  },
+  {
+   "t": "has",
+   "s": 9.773,
+   "e": 9.987,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "value.",
+   "s": 9.987,
+   "e": 10.482,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "Savings,",
+   "s": 10.732,
+   "e": 11.451,
+   "style": null,
+   "brk": true,
+   "beat": "asset"
+  },
+  {
+   "t": "investments,",
+   "s": 11.451,
+   "e": 12.276,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "things",
+   "s": 12.276,
+   "e": 12.548,
+   "style": null,
+   "brk": true,
+   "beat": "asset"
+  },
+  {
+   "t": "you",
+   "s": 12.548,
+   "e": 12.626,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "could",
+   "s": 12.626,
+   "e": 12.752,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "sell.",
+   "s": 12.752,
+   "e": 13.111,
+   "style": null,
+   "brk": false,
+   "beat": "asset"
+  },
+  {
+   "t": "A",
+   "s": 13.703,
+   "e": 13.752,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "liability",
+   "s": 13.752,
+   "e": 14.422,
+   "style": "red",
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "is",
+   "s": 14.422,
+   "e": 14.538,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "money",
+   "s": 14.538,
+   "e": 14.81,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "you",
+   "s": 14.81,
+   "e": 15.033,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "owe.",
+   "s": 15.033,
+   "e": 15.237,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "Loans,",
+   "s": 15.571,
+   "e": 16.115,
+   "style": null,
+   "brk": true,
+   "beat": "liability"
+  },
+  {
+   "t": "car",
+   "s": 16.115,
+   "e": 16.377,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "finance,",
+   "s": 16.377,
+   "e": 17.085,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "a",
+   "s": 17.085,
+   "e": 17.173,
+   "style": null,
+   "brk": true,
+   "beat": "liability"
+  },
+  {
+   "t": "credit",
+   "s": 17.173,
+   "e": 17.503,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "card",
+   "s": 17.503,
+   "e": 17.736,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "balance.",
+   "s": 17.736,
+   "e": 18.241,
+   "style": null,
+   "brk": false,
+   "beat": "liability"
+  },
+  {
+   "t": "Leo's",
+   "s": 18.678,
+   "e": 19.328,
+   "style": null,
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "assets:",
+   "s": 19.328,
+   "e": 20.134,
+   "style": null,
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "\u00a32,000",
+   "s": 20.134,
+   "e": 21.185,
+   "style": "gold",
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "savings,",
+   "s": 21.185,
+   "e": 22.076,
+   "style": null,
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "car",
+   "s": 22.076,
+   "e": 22.438,
+   "style": null,
+   "brk": true,
+   "beat": "leoassets"
+  },
+  {
+   "t": "\u00a38,000,",
+   "s": 22.438,
+   "e": 23.545,
+   "style": "gold",
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "laptop",
+   "s": 23.545,
+   "e": 24.237,
+   "style": null,
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "\u00a3400.",
+   "s": 24.237,
+   "e": 25.243,
+   "style": "gold",
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "Total:",
+   "s": 25.243,
+   "e": 25.814,
+   "style": null,
+   "brk": true,
+   "beat": "leoassets"
+  },
+  {
+   "t": "\u00a310,400.",
+   "s": 25.814,
+   "e": 26.599,
+   "style": "gold",
+   "brk": false,
+   "beat": "leoassets"
+  },
+  {
+   "t": "His",
+   "s": 26.856,
+   "e": 27.067,
+   "style": null,
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "liabilities:",
+   "s": 27.067,
+   "e": 28.244,
+   "style": null,
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "\u00a36,000",
+   "s": 28.244,
+   "e": 28.749,
+   "style": "red",
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "car",
+   "s": 28.749,
+   "e": 29.104,
+   "style": null,
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "finance,",
+   "s": 29.104,
+   "e": 30.203,
+   "style": null,
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "\u00a3500",
+   "s": 30.203,
+   "e": 30.492,
+   "style": "red",
+   "brk": true,
+   "beat": "leoliab"
+  },
+  {
+   "t": "credit",
+   "s": 30.492,
+   "e": 30.984,
+   "style": null,
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "card.",
+   "s": 30.984,
+   "e": 31.992,
+   "style": null,
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "Total:",
+   "s": 31.992,
+   "e": 32.421,
+   "style": null,
+   "brk": true,
+   "beat": "leoliab"
+  },
+  {
+   "t": "\u00a36,500.",
+   "s": 32.421,
+   "e": 33.01,
+   "style": "red",
+   "brk": false,
+   "beat": "leoliab"
+  },
+  {
+   "t": "Own",
+   "s": 33.464,
+   "e": 34.006,
+   "style": null,
+   "brk": false,
+   "beat": "net"
+  },
+  {
+   "t": "minus",
+   "s": 34.006,
+   "e": 34.769,
+   "style": null,
+   "brk": false,
+   "beat": "net"
+  },
+  {
+   "t": "owe",
+   "s": 34.769,
+   "e": 35.663,
+   "style": null,
+   "brk": false,
+   "beat": "net"
+  },
+  {
+   "t": "=",
+   "s": 35.663,
+   "e": 35.779,
+   "style": null,
+   "brk": false,
+   "beat": "net"
+  },
+  {
+   "t": "net",
+   "s": 35.779,
+   "e": 36.203,
+   "style": "gold",
+   "brk": false,
+   "beat": "net"
+  },
+  {
+   "t": "worth.",
+   "s": 36.203,
+   "e": 37.535,
+   "style": "gold",
+   "brk": false,
+   "beat": "net"
+  },
+  {
+   "t": "\u00a33,900.",
+   "s": 37.535,
+   "e": 38.72,
+   "style": "gold",
+   "brk": true,
+   "beat": "net"
+  },
+  {
+   "t": "And",
+   "s": 39.379,
+   "e": 39.495,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "there's",
+   "s": 39.495,
+   "e": 39.641,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "a",
+   "s": 39.641,
+   "e": 39.67,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "catch.",
+   "s": 39.67,
+   "e": 40.204,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "The",
+   "s": 40.631,
+   "e": 40.699,
+   "style": null,
+   "brk": true,
+   "beat": "car"
+  },
+  {
+   "t": "car",
+   "s": 40.699,
+   "e": 40.942,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "usually",
+   "s": 40.942,
+   "e": 41.418,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "loses",
+   "s": 41.418,
+   "e": 41.738,
+   "style": "red",
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "value",
+   "s": 41.738,
+   "e": 42.088,
+   "style": "red",
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "every",
+   "s": 42.136,
+   "e": 42.457,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "year,",
+   "s": 42.457,
+   "e": 42.796,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "but",
+   "s": 43.058,
+   "e": 43.165,
+   "style": null,
+   "brk": true,
+   "beat": "car"
+  },
+  {
+   "t": "the",
+   "s": 43.165,
+   "e": 43.224,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "finance",
+   "s": 43.224,
+   "e": 43.816,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "still",
+   "s": 43.816,
+   "e": 44.078,
+   "style": null,
+   "brk": true,
+   "beat": "car"
+  },
+  {
+   "t": "has",
+   "s": 44.078,
+   "e": 44.282,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "to",
+   "s": 44.282,
+   "e": 44.35,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "be",
+   "s": 44.35,
+   "e": 44.447,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "paid.",
+   "s": 44.447,
+   "e": 44.864,
+   "style": null,
+   "brk": false,
+   "beat": "car"
+  },
+  {
+   "t": "Some",
+   "s": 45.349,
+   "e": 45.605,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "assets",
+   "s": 45.605,
+   "e": 45.997,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "can",
+   "s": 45.997,
+   "e": 46.242,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "grow,",
+   "s": 46.242,
+   "e": 46.623,
+   "style": "green",
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "like",
+   "s": 46.623,
+   "e": 46.884,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "investments,",
+   "s": 46.884,
+   "e": 47.619,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "though",
+   "s": 47.619,
+   "e": 47.866,
+   "style": null,
+   "brk": true,
+   "beat": "some"
+  },
+  {
+   "t": "they",
+   "s": 47.866,
+   "e": 48.239,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "can",
+   "s": 48.239,
+   "e": 48.528,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "fall",
+   "s": 48.528,
+   "e": 49.337,
+   "style": "red",
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "too.",
+   "s": 49.337,
+   "e": 49.584,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "Cars",
+   "s": 49.584,
+   "e": 49.882,
+   "style": null,
+   "brk": true,
+   "beat": "some"
+  },
+  {
+   "t": "and",
+   "s": 49.882,
+   "e": 50.137,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "phones",
+   "s": 50.137,
+   "e": 50.578,
+   "style": null,
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "usually",
+   "s": 50.578,
+   "e": 51.184,
+   "style": null,
+   "brk": true,
+   "beat": "some"
+  },
+  {
+   "t": "shrink.",
+   "s": 51.184,
+   "e": 51.766,
+   "style": "red",
+   "brk": false,
+   "beat": "some"
+  },
+  {
+   "t": "Don't",
+   "s": 52.241,
+   "e": 52.479,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "judge",
+   "s": 52.479,
+   "e": 52.733,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "wealth",
+   "s": 52.733,
+   "e": 53.097,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "by",
+   "s": 53.097,
+   "e": 53.222,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "what",
+   "s": 53.222,
+   "e": 53.416,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "someone",
+   "s": 53.416,
+   "e": 53.717,
+   "style": null,
+   "brk": true,
+   "beat": "end"
+  },
+  {
+   "t": "owns.",
+   "s": 53.717,
+   "e": 54.098,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "Check",
+   "s": 54.098,
+   "e": 54.642,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "what",
+   "s": 54.642,
+   "e": 54.795,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "they",
+   "s": 54.795,
+   "e": 54.953,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "owe.",
+   "s": 54.953,
+   "e": 55.166,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "Looking",
+   "s": 55.166,
+   "e": 55.808,
+   "style": null,
+   "brk": true,
+   "beat": "end"
+  },
+  {
+   "t": "rich",
+   "s": 55.808,
+   "e": 56.132,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "and",
+   "s": 56.132,
+   "e": 56.27,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "being",
+   "s": 56.27,
+   "e": 56.482,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "wealthy",
+   "s": 56.482,
+   "e": 56.999,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "aren't",
+   "s": 56.999,
+   "e": 57.299,
+   "style": null,
+   "brk": true,
+   "beat": "end"
+  },
+  {
+   "t": "the",
+   "s": 57.299,
+   "e": 57.365,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "same",
+   "s": 57.365,
+   "e": 57.651,
+   "style": "gold",
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "thing.",
+   "s": 57.651,
+   "e": 57.98,
+   "style": "gold",
+   "brk": false,
+   "beat": "end"
+  }
+ ],
+ "speech": [
+  [
+   0.12,
+   3.44
+  ],
+  [
+   4.029,
+   7.773
+  ],
+  [
+   8.2,
+   13.111
+  ],
+  [
+   13.703,
+   15.237
+  ],
+  [
+   15.571,
+   18.241
+  ],
+  [
+   18.678,
+   22.619
+  ],
+  [
+   22.95,
+   24.551
+  ],
+  [
+   25.007,
+   31.264
+  ],
+  [
+   31.68,
+   33.01
+  ],
+  [
+   33.464,
+   38.72
+  ],
+  [
+   39.379,
+   40.204
+  ],
+  [
+   40.631,
+   44.864
+  ],
+  [
+   45.349,
+   48.621
+  ],
+  [
+   49.145,
+   51.766
+  ],
+  [
+   52.241,
+   55.219
+  ],
+  [
+   55.524,
+   57.98
+  ]
+ ]
+}

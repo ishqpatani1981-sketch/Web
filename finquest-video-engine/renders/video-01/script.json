@@ -1,0 +1,251 @@
+{
+  "id": "v01",
+  "number": 1,
+  "slug": "compound-interest",
+  "title": "The Power of Compound Growth",
+  "concept": "One gold coin that grows its own coins: year-one growth sprouts a small coin, which then sprouts its own — a coin family tree that becomes a 44-year tower of bars, then a reality check on risk.",
+  "mood": "curious",
+  "outro": 1.6,
+  "speed": 1.04,
+  "maxGap": 0.26,
+  "beats": [
+    {
+      "id": "hook",
+      "say": "This one thousand pounds could grow to nearly twenty thousand. And nobody adds another penny.",
+      "show": "This *£1,000* could grow to / nearly *£20,000.* / And nobody adds / another penny.",
+      "pause": 0.15
+    },
+    {
+      "id": "meet",
+      "say": "Meet Sam. Sixteen. Invests one thousand pounds, once.",
+      "show": "Meet Sam. Sixteen. / Invests *£1,000,* once."
+    },
+    {
+      "id": "assume",
+      "say": "Let's say it grows seven percent a year. Hypothetical, not guaranteed.",
+      "show": "Let's say it grows +7%+ a year. / Hypothetical, / not guaranteed."
+    },
+    {
+      "id": "year1",
+      "say": "Year one: seventy pounds of growth.",
+      "show": "Year one: *£70* of growth."
+    },
+    {
+      "id": "year2",
+      "say": "Year two: seventy-four pounds ninety. More, because last year's growth is growing too.",
+      "show": "Year two: *£74.90.* / More, because last year's growth / is +growing+ too."
+    },
+    {
+      "id": "name",
+      "say": "That's compounding. Growth on growth.",
+      "show": "That's +compounding.+ / Growth on growth.",
+      "pause": 0.2
+    },
+    {
+      "id": "wait",
+      "say": "Now Sam just waits. Twenty-six: almost two thousand. Thirty-six: nearly four. Forty-six: seven thousand six hundred.",
+      "show": "Now Sam just waits. / 26: almost *£2,000.* / 36: nearly *£4,000.* / 46: *£7,600.*",
+      "pause": 0.45
+    },
+    {
+      "id": "reveal",
+      "say": "And at sixty? Nineteen thousand, six hundred and twenty-eight pounds.",
+      "show": "And at 60? / *£19,628.*",
+      "pause": 0.35
+    },
+    {
+      "id": "twist",
+      "say": "Here's the weird part. The last fourteen years made almost twice as much as the first thirty.",
+      "show": "Here's the weird part. / The last *14 years* made / almost twice as much / as the first 30."
+    },
+    {
+      "id": "why",
+      "say": "Because the bigger the pile, the more each year adds.",
+      "show": "The bigger the pile, / the more each year adds."
+    },
+    {
+      "id": "risk",
+      "say": "But real investments don't rise in a smooth line. Some years they fall, and you could get back less than you put in.",
+      "show": "But real investments don't rise / in a smooth line. / Some years they ~fall,~ / and you could get back ~less~ / than you put in.",
+      "pause": 0.2
+    },
+    {
+      "id": "secret",
+      "say": "So the secret ingredient isn't a big amount. It's time.",
+      "show": "So the secret ingredient / isn't a big amount. / It's *time.*",
+      "pause": 0.3
+    },
+    {
+      "id": "end",
+      "say": "Start small. Start early. Let time do the heavy lifting.",
+      "show": "Start small. Start early. / Let *time* do the heavy lifting."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "from": "hook",
+      "board": "A single gold coin drops into darkness and lands with a thud; £1,000 counter above. The counter races to £19,628 as a ghost tower flickers, then a red \"+£0 added\" pill."
+    },
+    {
+      "id": "meet",
+      "from": "meet",
+      "transition": "slide-left",
+      "board": "Sam walks in from the left on a dashed floor, coin in hand, \"AGE 16\" kicker. Drops the coin into a glass jar labelled INVESTED."
+    },
+    {
+      "id": "assume",
+      "from": "assume",
+      "transition": "cut",
+      "board": "A green \"+7% A YEAR\" pill pops above the jar; a % badge spins in; small grey \"HYPOTHETICAL · NOT GUARANTEED\" kicker."
+    },
+    {
+      "id": "year1",
+      "from": "year1",
+      "transition": "zoom-in",
+      "board": "Push in on the big £1,000 coin. Calendar flips to YEAR 1. A small £70 coin sprouts from it on a glowing stem. Counter £1,070."
+    },
+    {
+      "id": "year2",
+      "from": "year2",
+      "transition": "cut",
+      "board": "Calendar flips to YEAR 2. The big coin sprouts another £70 — and the small £70 coin sprouts its own tiny £4.90 coin (highlighted). Counter £1,144.90."
+    },
+    {
+      "id": "name",
+      "from": "name",
+      "transition": "blur",
+      "board": "The coin family tree explodes outward: every coin sprouts children, generation after generation. White pill \"COMPOUNDING\"."
+    },
+    {
+      "id": "wait",
+      "from": "wait",
+      "transition": "slide-up",
+      "board": "Sam sits on a bench beside a timeline; a clock spins; yearly gold bars rise from age 16. Counter snaps to £1,967 / £3,870 / £7,612 on the spoken ages."
+    },
+    {
+      "id": "reveal",
+      "from": "reveal",
+      "transition": "cut",
+      "board": "Riser, then the final bars shoot up; impact + sparkle burst as the counter lands on £19,628. Camera pulls back; tiny Sam looks up, surprised."
+    },
+    {
+      "id": "twist",
+      "from": "twist",
+      "transition": "iris",
+      "board": "Same bars split in two brackets: ages 16–46 dimmed (+£6,612), ages 46–60 glowing gold (+£12,016). \"≈ 2×\" pill."
+    },
+    {
+      "id": "why",
+      "from": "why",
+      "transition": "wipe",
+      "board": "Two piles side by side: 7% of £1,000 adds a small £70 coin; 7% of £15,000 adds a big £1,050 coin. Same rate, bigger pile, bigger step."
+    },
+    {
+      "id": "risk",
+      "from": "risk",
+      "transition": "zoom-out",
+      "board": "The smooth gold curve dims; a jagged real-world line draws over it with red dips below the start. Sam watches, worried. Pill \"NOT GUARANTEED\"."
+    },
+    {
+      "id": "secret",
+      "from": "secret",
+      "transition": "fade",
+      "board": "Everything clears to a single hourglass with gold sand. Headline \"It's *time.*\""
+    },
+    {
+      "id": "end",
+      "from": "end",
+      "transition": "slide-left",
+      "board": "Sam walks along a long timeline from 16 towards 60, tiny coins sprouting behind each step. Closing lesson card."
+    }
+  ],
+  "hooks": [
+    {
+      "id": "a",
+      "say": "This one thousand pounds could grow to nearly twenty thousand. And nobody adds another penny.",
+      "show": "This *£1,000* could grow to nearly *£20,000* — and nobody adds another penny.",
+      "why": "Concrete number + transformation + a constraint that sounds impossible (\"no more money\"). The viewer immediately asks \"how?\", and the coin visual makes it instantly legible with sound off."
+    },
+    {
+      "id": "b",
+      "say": "The last fourteen years of this graph made almost twice as much as the first thirty. Here is why.",
+      "show": "The last *14 years* of this graph made almost twice as much as the first *30.* Here’s why.",
+      "why": "Pure curiosity gap with a strong visual (a curve that explodes at the end). Slightly more abstract — it needs the graph on screen to land."
+    },
+    {
+      "id": "c",
+      "say": "Einstein probably never called compound interest the eighth wonder of the world. But the maths behind that myth is real.",
+      "show": "Einstein probably never called compound interest “the eighth wonder of the world”. But the maths is real.",
+      "why": "Myth-busting pattern interrupt with a famous name. Accurate (no evidence he said it), but it spends the first seconds on a quote instead of on money, so the payoff arrives later."
+    }
+  ],
+  "hookPick": "Hook A. It promises a specific, verifiable payoff (£1,000 → £19,628) that the video delivers on screen, works without sound, and sets up the \"no extra money\" constraint that makes compounding feel surprising. Hook B is the challenger in the A/B variant because its curiosity gap is strong and pairs with a graph-first opening.",
+  "variants": [
+    {
+      "id": "B",
+      "label": "Hook B + graph-first opening scene (tests curiosity-gap hook vs. concrete-number hook)",
+      "hook": "b",
+      "opening": "graphFirst"
+    },
+    {
+      "id": "C",
+      "label": "Main hook, 8% faster narration and half-length pauses (tests pacing)",
+      "speed": 1.12,
+      "pauseScale": 0.5
+    }
+  ],
+  "publish": {
+    "titles": [
+      "£1,000 at 16. Never add another penny.",
+      "Why the last 14 years matter most",
+      "Compounding explained with one coin"
+    ],
+    "caption": "One £1,000 investment, left alone from 16 to 60, at a hypothetical 7% a year: £19,628. The strange part? The last 14 years add almost twice as much as the first 30. That’s compounding — growth on growth.\n\nExample maths only. Investments can fall as well as rise, and you could get back less than you put in. Not financial advice.\n\nWhat age did you (or will you) start? 👇",
+    "hashtags": [
+      "#FinQuest",
+      "#CompoundInterest",
+      "#PersonalFinance",
+      "#MoneyTips",
+      "#FinancialLiteracy",
+      "#InvestingForBeginners",
+      "#UKFinance",
+      "#LearnOnTikTok"
+    ],
+    "cover": {
+      "lines": [
+        "£1,000 at 16.",
+        "Never add",
+        "a *penny.*"
+      ],
+      "scene": "reveal",
+      "at": 2.2
+    }
+  },
+  "facts": [
+    {
+      "claim": "£1,000 at 7% for 1 year = £1,070; year 2 growth = £74.90",
+      "check": "1,000 × 0.07 = 70; 1,070 × 0.07 = 74.90 ✓"
+    },
+    {
+      "claim": "Age 26 ≈ £1,967; 36 ≈ £3,870; 46 ≈ £7,612; 60 = £19,628",
+      "check": "1,000 × 1.07^n for n = 10, 20, 30, 44 → 1,967.15; 3,869.68; 7,612.26; 19,628.46 ✓"
+    },
+    {
+      "claim": "Last 14 years made almost twice the first 30",
+      "check": "Ages 16–46: +£6,612.26; ages 46–60: +£12,016.20; ratio 1.82 ✓"
+    },
+    {
+      "claim": "7% of £15,000 ≈ £1,050",
+      "check": "Balance at age 56 = £14,974; 7% = £1,048 ✓ (shown as ≈)"
+    },
+    {
+      "claim": "7% a year is hypothetical",
+      "check": "Stated on screen and in narration; risk scene explains returns vary and losses are possible. No promise made."
+    },
+    {
+      "claim": "Hook C (not used in main cut): Einstein \"eighth wonder\" quote",
+      "check": "Widely attributed without a verified source (no evidence in his writings). Phrased as \"probably never\" — not presented as a real quote."
+    }
+  ]
+}

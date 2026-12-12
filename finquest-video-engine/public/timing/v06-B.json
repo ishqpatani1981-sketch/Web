@@ -1,0 +1,2235 @@
+{
+ "id": "v06",
+ "variant": "B",
+ "duration": 55.666,
+ "voice": "voice/v06-B.wav",
+ "music": "music/v06-B.wav",
+ "beats": [
+  {
+   "id": "hook",
+   "s": 0.12,
+   "e": 3.942,
+   "words": [
+    {
+     "t": "Your",
+     "s": 0.12,
+     "e": 0.251
+    },
+    {
+     "t": "current",
+     "s": 0.251,
+     "e": 0.587
+    },
+    {
+     "t": "account",
+     "s": 0.587,
+     "e": 0.942
+    },
+    {
+     "t": "is",
+     "s": 0.942,
+     "e": 1.101
+    },
+    {
+     "t": "free.",
+     "s": 1.101,
+     "e": 1.559
+    },
+    {
+     "t": "So",
+     "s": 1.896,
+     "e": 2.027
+    },
+    {
+     "t": "how",
+     "s": 2.027,
+     "e": 2.26
+    },
+    {
+     "t": "does",
+     "s": 2.26,
+     "e": 2.391
+    },
+    {
+     "t": "your",
+     "s": 2.391,
+     "e": 2.494
+    },
+    {
+     "t": "bank",
+     "s": 2.494,
+     "e": 2.821
+    },
+    {
+     "t": "actually",
+     "s": 2.933,
+     "e": 3.354
+    },
+    {
+     "t": "make",
+     "s": 3.354,
+     "e": 3.587
+    },
+    {
+     "t": "money?",
+     "s": 3.587,
+     "e": 3.942
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "s": 4.383,
+   "e": 9.477,
+   "words": [
+    {
+     "t": "In",
+     "s": 4.383,
+     "e": 4.467
+    },
+    {
+     "t": "the",
+     "s": 4.467,
+     "e": 4.524
+    },
+    {
+     "t": "sixteen",
+     "s": 4.524,
+     "e": 4.963
+    },
+    {
+     "t": "hundreds,",
+     "s": 4.963,
+     "e": 5.608
+    },
+    {
+     "t": "London",
+     "s": 5.608,
+     "e": 6.01
+    },
+    {
+     "t": "goldsmiths",
+     "s": 6.01,
+     "e": 6.552
+    },
+    {
+     "t": "stored",
+     "s": 6.552,
+     "e": 6.963
+    },
+    {
+     "t": "people's",
+     "s": 6.963,
+     "e": 7.337
+    },
+    {
+     "t": "gold,",
+     "s": 7.337,
+     "e": 7.72
+    },
+    {
+     "t": "and",
+     "s": 8.056,
+     "e": 8.178
+    },
+    {
+     "t": "gave",
+     "s": 8.178,
+     "e": 8.402
+    },
+    {
+     "t": "them",
+     "s": 8.402,
+     "e": 8.542
+    },
+    {
+     "t": "paper",
+     "s": 8.542,
+     "e": 8.869
+    },
+    {
+     "t": "receipts.",
+     "s": 8.869,
+     "e": 9.477
+    }
+   ]
+  },
+  {
+   "id": "notice",
+   "s": 9.711,
+   "e": 13.81,
+   "words": [
+    {
+     "t": "Not",
+     "s": 9.711,
+     "e": 9.851
+    },
+    {
+     "t": "everyone",
+     "s": 9.851,
+     "e": 10.216
+    },
+    {
+     "t": "came",
+     "s": 10.216,
+     "e": 10.44
+    },
+    {
+     "t": "back",
+     "s": 10.44,
+     "e": 10.655
+    },
+    {
+     "t": "for",
+     "s": 10.655,
+     "e": 10.748
+    },
+    {
+     "t": "their",
+     "s": 10.748,
+     "e": 10.86
+    },
+    {
+     "t": "gold",
+     "s": 10.86,
+     "e": 11.113
+    },
+    {
+     "t": "at",
+     "s": 11.113,
+     "e": 11.178
+    },
+    {
+     "t": "once.",
+     "s": 11.178,
+     "e": 11.673
+    },
+    {
+     "t": "So",
+     "s": 11.885,
+     "e": 11.997
+    },
+    {
+     "t": "they",
+     "s": 11.997,
+     "e": 12.109
+    },
+    {
+     "t": "lent",
+     "s": 12.109,
+     "e": 12.361
+    },
+    {
+     "t": "some",
+     "s": 12.361,
+     "e": 12.548
+    },
+    {
+     "t": "of",
+     "s": 12.548,
+     "e": 12.632
+    },
+    {
+     "t": "it",
+     "s": 12.632,
+     "e": 12.735
+    },
+    {
+     "t": "out,",
+     "s": 12.735,
+     "e": 13.109
+    },
+    {
+     "t": "for",
+     "s": 13.109,
+     "e": 13.277
+    },
+    {
+     "t": "interest.",
+     "s": 13.277,
+     "e": 13.81
+    }
+   ]
+  },
+  {
+   "id": "spread",
+   "s": 14.023,
+   "e": 18.988,
+   "words": [
+    {
+     "t": "Banks",
+     "s": 14.023,
+     "e": 14.256
+    },
+    {
+     "t": "today",
+     "s": 14.256,
+     "e": 14.611
+    },
+    {
+     "t": "run",
+     "s": 14.611,
+     "e": 14.882
+    },
+    {
+     "t": "on",
+     "s": 14.882,
+     "e": 15.004
+    },
+    {
+     "t": "a",
+     "s": 15.004,
+     "e": 15.051
+    },
+    {
+     "t": "bigger",
+     "s": 15.051,
+     "e": 15.35
+    },
+    {
+     "t": "version.",
+     "s": 15.35,
+     "e": 15.808
+    },
+    {
+     "t": "Say",
+     "s": 16.047,
+     "e": 16.234
+    },
+    {
+     "t": "savers",
+     "s": 16.234,
+     "e": 16.626
+    },
+    {
+     "t": "get",
+     "s": 16.626,
+     "e": 16.767
+    },
+    {
+     "t": "three",
+     "s": 16.767,
+     "e": 17.066
+    },
+    {
+     "t": "percent,",
+     "s": 17.066,
+     "e": 17.496
+    },
+    {
+     "t": "and",
+     "s": 17.735,
+     "e": 17.866
+    },
+    {
+     "t": "borrowers",
+     "s": 17.866,
+     "e": 18.296
+    },
+    {
+     "t": "pay",
+     "s": 18.296,
+     "e": 18.474
+    },
+    {
+     "t": "seven.",
+     "s": 18.474,
+     "e": 18.988
+    }
+   ]
+  },
+  {
+   "id": "example",
+   "s": 19.195,
+   "e": 23.435,
+   "words": [
+    {
+     "t": "On",
+     "s": 19.195,
+     "e": 19.307
+    },
+    {
+     "t": "ten",
+     "s": 19.307,
+     "e": 19.56
+    },
+    {
+     "t": "thousand",
+     "s": 19.56,
+     "e": 19.924
+    },
+    {
+     "t": "pounds,",
+     "s": 19.924,
+     "e": 20.382
+    },
+    {
+     "t": "the",
+     "s": 20.382,
+     "e": 20.457
+    },
+    {
+     "t": "bank",
+     "s": 20.457,
+     "e": 20.728
+    },
+    {
+     "t": "pays",
+     "s": 20.728,
+     "e": 20.999
+    },
+    {
+     "t": "out",
+     "s": 20.999,
+     "e": 21.167
+    },
+    {
+     "t": "three",
+     "s": 21.167,
+     "e": 21.475
+    },
+    {
+     "t": "hundred,",
+     "s": 21.475,
+     "e": 21.915
+    },
+    {
+     "t": "but",
+     "s": 22.154,
+     "e": 22.285
+    },
+    {
+     "t": "collects",
+     "s": 22.285,
+     "e": 22.612
+    },
+    {
+     "t": "seven",
+     "s": 22.612,
+     "e": 22.996
+    },
+    {
+     "t": "hundred.",
+     "s": 22.996,
+     "e": 23.435
+    }
+   ]
+  },
+  {
+   "id": "gap",
+   "s": 23.643,
+   "e": 29.717,
+   "words": [
+    {
+     "t": "That",
+     "s": 23.643,
+     "e": 23.756
+    },
+    {
+     "t": "four",
+     "s": 23.756,
+     "e": 24.073
+    },
+    {
+     "t": "hundred",
+     "s": 24.073,
+     "e": 24.326
+    },
+    {
+     "t": "pound",
+     "s": 24.326,
+     "e": 24.587
+    },
+    {
+     "t": "gap",
+     "s": 24.587,
+     "e": 24.877
+    },
+    {
+     "t": "is",
+     "s": 24.877,
+     "e": 25.083
+    },
+    {
+     "t": "the",
+     "s": 25.083,
+     "e": 25.213
+    },
+    {
+     "t": "interest",
+     "s": 25.213,
+     "e": 25.578
+    },
+    {
+     "t": "margin,",
+     "s": 25.578,
+     "e": 26.045
+    },
+    {
+     "t": "before",
+     "s": 26.278,
+     "e": 26.549
+    },
+    {
+     "t": "staff,",
+     "s": 26.549,
+     "e": 27.101
+    },
+    {
+     "t": "systems,",
+     "s": 27.147,
+     "e": 27.867
+    },
+    {
+     "t": "and",
+     "s": 27.867,
+     "e": 28.007
+    },
+    {
+     "t": "loans",
+     "s": 28.007,
+     "e": 28.503
+    },
+    {
+     "t": "that",
+     "s": 28.503,
+     "e": 28.605
+    },
+    {
+     "t": "never",
+     "s": 28.605,
+     "e": 28.914
+    },
+    {
+     "t": "get",
+     "s": 28.914,
+     "e": 29.101
+    },
+    {
+     "t": "paid",
+     "s": 29.101,
+     "e": 29.353
+    },
+    {
+     "t": "back.",
+     "s": 29.353,
+     "e": 29.717
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "s": 30.063,
+   "e": 33.24,
+   "words": [
+    {
+     "t": "Banks",
+     "s": 30.063,
+     "e": 30.353
+    },
+    {
+     "t": "also",
+     "s": 30.353,
+     "e": 30.633
+    },
+    {
+     "t": "earn",
+     "s": 30.633,
+     "e": 30.82
+    },
+    {
+     "t": "fees,",
+     "s": 30.82,
+     "e": 31.343
+    },
+    {
+     "t": "like",
+     "s": 31.343,
+     "e": 31.586
+    },
+    {
+     "t": "card",
+     "s": 31.586,
+     "e": 31.885
+    },
+    {
+     "t": "payments",
+     "s": 31.885,
+     "e": 32.39
+    },
+    {
+     "t": "and",
+     "s": 32.39,
+     "e": 32.521
+    },
+    {
+     "t": "overdrafts.",
+     "s": 32.521,
+     "e": 33.24
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "s": 33.436,
+   "e": 39.123,
+   "words": [
+    {
+     "t": "The",
+     "s": 33.436,
+     "e": 33.502
+    },
+    {
+     "t": "surprising",
+     "s": 33.502,
+     "e": 34.025
+    },
+    {
+     "t": "part?",
+     "s": 34.025,
+     "e": 34.306
+    },
+    {
+     "t": "Banks",
+     "s": 34.54,
+     "e": 34.83
+    },
+    {
+     "t": "don't",
+     "s": 34.83,
+     "e": 35.026
+    },
+    {
+     "t": "simply",
+     "s": 35.026,
+     "e": 35.465
+    },
+    {
+     "t": "lend",
+     "s": 35.465,
+     "e": 35.699
+    },
+    {
+     "t": "out",
+     "s": 35.699,
+     "e": 35.849
+    },
+    {
+     "t": "savers'",
+     "s": 35.849,
+     "e": 36.241
+    },
+    {
+     "t": "money.",
+     "s": 36.241,
+     "e": 36.578
+    },
+    {
+     "t": "A",
+     "s": 36.777,
+     "e": 36.824
+    },
+    {
+     "t": "new",
+     "s": 36.824,
+     "e": 37.058
+    },
+    {
+     "t": "loan",
+     "s": 37.058,
+     "e": 37.376
+    },
+    {
+     "t": "usually",
+     "s": 37.376,
+     "e": 37.721
+    },
+    {
+     "t": "creates",
+     "s": 37.721,
+     "e": 38.095
+    },
+    {
+     "t": "a",
+     "s": 38.095,
+     "e": 38.133
+    },
+    {
+     "t": "brand",
+     "s": 38.133,
+     "e": 38.525
+    },
+    {
+     "t": "new",
+     "s": 38.525,
+     "e": 38.665
+    },
+    {
+     "t": "deposit.",
+     "s": 38.665,
+     "e": 39.123
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "s": 39.559,
+   "e": 43.821,
+   "words": [
+    {
+     "t": "Rules",
+     "s": 39.559,
+     "e": 39.923
+    },
+    {
+     "t": "limit",
+     "s": 39.923,
+     "e": 40.157
+    },
+    {
+     "t": "that",
+     "s": 40.157,
+     "e": 40.306
+    },
+    {
+     "t": "power.",
+     "s": 40.306,
+     "e": 40.689
+    },
+    {
+     "t": "Banks",
+     "s": 40.872,
+     "e": 41.134
+    },
+    {
+     "t": "must",
+     "s": 41.134,
+     "e": 41.321
+    },
+    {
+     "t": "hold",
+     "s": 41.321,
+     "e": 41.582
+    },
+    {
+     "t": "capital,",
+     "s": 41.582,
+     "e": 42.115
+    },
+    {
+     "t": "and",
+     "s": 42.326,
+     "e": 42.429
+    },
+    {
+     "t": "be",
+     "s": 42.429,
+     "e": 42.504
+    },
+    {
+     "t": "able",
+     "s": 42.504,
+     "e": 42.709
+    },
+    {
+     "t": "to",
+     "s": 42.709,
+     "e": 42.821
+    },
+    {
+     "t": "repay",
+     "s": 42.821,
+     "e": 43.139
+    },
+    {
+     "t": "depositors.",
+     "s": 43.139,
+     "e": 43.821
+    }
+   ]
+  },
+  {
+   "id": "safe",
+   "s": 44.041,
+   "e": 49.854,
+   "words": [
+    {
+     "t": "And",
+     "s": 44.041,
+     "e": 44.143
+    },
+    {
+     "t": "in",
+     "s": 44.143,
+     "e": 44.228
+    },
+    {
+     "t": "the",
+     "s": 44.228,
+     "e": 44.302
+    },
+    {
+     "t": "UK,",
+     "s": 44.302,
+     "e": 44.947
+    },
+    {
+     "t": "eligible",
+     "s": 44.947,
+     "e": 45.349
+    },
+    {
+     "t": "deposits",
+     "s": 45.349,
+     "e": 45.872
+    },
+    {
+     "t": "are",
+     "s": 45.872,
+     "e": 45.928
+    },
+    {
+     "t": "protected",
+     "s": 45.928,
+     "e": 46.396
+    },
+    {
+     "t": "up",
+     "s": 46.396,
+     "e": 46.536
+    },
+    {
+     "t": "to",
+     "s": 46.536,
+     "e": 46.667
+    },
+    {
+     "t": "one",
+     "s": 46.667,
+     "e": 46.975
+    },
+    {
+     "t": "hundred",
+     "s": 46.975,
+     "e": 47.377
+    },
+    {
+     "t": "and",
+     "s": 47.377,
+     "e": 47.499
+    },
+    {
+     "t": "twenty",
+     "s": 47.499,
+     "e": 47.844
+    },
+    {
+     "t": "thousand",
+     "s": 47.844,
+     "e": 48.199
+    },
+    {
+     "t": "pounds",
+     "s": 48.199,
+     "e": 48.657
+    },
+    {
+     "t": "if",
+     "s": 48.891,
+     "e": 49.013
+    },
+    {
+     "t": "a",
+     "s": 49.013,
+     "e": 49.05
+    },
+    {
+     "t": "bank",
+     "s": 49.05,
+     "e": 49.321
+    },
+    {
+     "t": "fails.",
+     "s": 49.321,
+     "e": 49.854
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "s": 50.06,
+   "e": 54.016,
+   "words": [
+    {
+     "t": "So",
+     "s": 50.06,
+     "e": 50.191
+    },
+    {
+     "t": "when",
+     "s": 50.191,
+     "e": 50.313
+    },
+    {
+     "t": "you",
+     "s": 50.313,
+     "e": 50.397
+    },
+    {
+     "t": "compare",
+     "s": 50.397,
+     "e": 50.714
+    },
+    {
+     "t": "savings",
+     "s": 50.714,
+     "e": 51.163
+    },
+    {
+     "t": "rates,",
+     "s": 51.163,
+     "e": 51.584
+    },
+    {
+     "t": "you're",
+     "s": 51.81,
+     "e": 51.904
+    },
+    {
+     "t": "choosing",
+     "s": 51.904,
+     "e": 52.249
+    },
+    {
+     "t": "how",
+     "s": 52.249,
+     "e": 52.511
+    },
+    {
+     "t": "much",
+     "s": 52.511,
+     "e": 52.763
+    },
+    {
+     "t": "of",
+     "s": 52.763,
+     "e": 52.838
+    },
+    {
+     "t": "that",
+     "s": 52.838,
+     "e": 53.034
+    },
+    {
+     "t": "gap",
+     "s": 53.034,
+     "e": 53.287
+    },
+    {
+     "t": "comes",
+     "s": 53.287,
+     "e": 53.558
+    },
+    {
+     "t": "back",
+     "s": 53.558,
+     "e": 53.773
+    },
+    {
+     "t": "to",
+     "s": 53.773,
+     "e": 53.885
+    },
+    {
+     "t": "you.",
+     "s": 53.885,
+     "e": 54.016
+    }
+   ]
+  }
+ ],
+ "subs": [
+  {
+   "t": "Your",
+   "s": 0.12,
+   "e": 0.251,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "current",
+   "s": 0.251,
+   "e": 0.587,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "account",
+   "s": 0.587,
+   "e": 0.942,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "is",
+   "s": 0.942,
+   "e": 1.101,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "free.",
+   "s": 1.101,
+   "e": 1.559,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "So",
+   "s": 1.896,
+   "e": 2.027,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "how",
+   "s": 2.027,
+   "e": 2.26,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "does",
+   "s": 2.26,
+   "e": 2.391,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "your",
+   "s": 2.391,
+   "e": 2.494,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "bank",
+   "s": 2.494,
+   "e": 2.821,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "actually",
+   "s": 2.933,
+   "e": 3.354,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "make",
+   "s": 3.354,
+   "e": 3.587,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "money?",
+   "s": 3.587,
+   "e": 3.942,
+   "style": null,
+   "brk": false,
+   "beat": "hook"
+  },
+  {
+   "t": "In",
+   "s": 4.383,
+   "e": 4.472,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "the",
+   "s": 4.472,
+   "e": 4.568,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "1600s,",
+   "s": 4.568,
+   "e": 5.002,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "London",
+   "s": 5.002,
+   "e": 5.493,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "goldsmiths",
+   "s": 5.493,
+   "e": 6.216,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "stored",
+   "s": 6.216,
+   "e": 6.596,
+   "style": null,
+   "brk": true,
+   "beat": "gold"
+  },
+  {
+   "t": "people\u2019s",
+   "s": 6.596,
+   "e": 7.139,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "gold,",
+   "s": 7.139,
+   "e": 7.45,
+   "style": "gold",
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "and",
+   "s": 7.45,
+   "e": 7.712,
+   "style": null,
+   "brk": true,
+   "beat": "gold"
+  },
+  {
+   "t": "gave",
+   "s": 7.712,
+   "e": 8.26,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "them",
+   "s": 8.26,
+   "e": 8.473,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "paper",
+   "s": 8.473,
+   "e": 8.786,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "receipts.",
+   "s": 8.786,
+   "e": 9.477,
+   "style": null,
+   "brk": false,
+   "beat": "gold"
+  },
+  {
+   "t": "Not",
+   "s": 9.711,
+   "e": 9.859,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "everyone",
+   "s": 9.859,
+   "e": 10.252,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "came",
+   "s": 10.252,
+   "e": 10.487,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "back",
+   "s": 10.487,
+   "e": 10.69,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "for",
+   "s": 10.69,
+   "e": 10.777,
+   "style": null,
+   "brk": true,
+   "beat": "notice"
+  },
+  {
+   "t": "their",
+   "s": 10.777,
+   "e": 10.96,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "gold",
+   "s": 10.96,
+   "e": 11.172,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "at",
+   "s": 11.172,
+   "e": 11.37,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "once.",
+   "s": 11.37,
+   "e": 12.004,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "So",
+   "s": 12.004,
+   "e": 12.063,
+   "style": null,
+   "brk": true,
+   "beat": "notice"
+  },
+  {
+   "t": "they",
+   "s": 12.063,
+   "e": 12.272,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "lent",
+   "s": 12.272,
+   "e": 12.493,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "some",
+   "s": 12.493,
+   "e": 12.687,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "out,",
+   "s": 12.687,
+   "e": 13.043,
+   "style": null,
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "for",
+   "s": 13.043,
+   "e": 13.247,
+   "style": null,
+   "brk": true,
+   "beat": "notice"
+  },
+  {
+   "t": "interest.",
+   "s": 13.247,
+   "e": 13.81,
+   "style": "gold",
+   "brk": false,
+   "beat": "notice"
+  },
+  {
+   "t": "Banks",
+   "s": 14.023,
+   "e": 14.329,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "today",
+   "s": 14.329,
+   "e": 14.797,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "run",
+   "s": 14.797,
+   "e": 15.036,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "on",
+   "s": 15.036,
+   "e": 15.155,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "a",
+   "s": 15.155,
+   "e": 15.216,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "bigger",
+   "s": 15.216,
+   "e": 15.61,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "version.",
+   "s": 15.61,
+   "e": 16.442,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "Say",
+   "s": 16.442,
+   "e": 16.664,
+   "style": null,
+   "brk": true,
+   "beat": "spread"
+  },
+  {
+   "t": "savers",
+   "s": 16.664,
+   "e": 17.069,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "get",
+   "s": 17.069,
+   "e": 17.263,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "3%,",
+   "s": 17.263,
+   "e": 17.458,
+   "style": "gold",
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "and",
+   "s": 17.458,
+   "e": 17.862,
+   "style": null,
+   "brk": true,
+   "beat": "spread"
+  },
+  {
+   "t": "borrowers",
+   "s": 17.862,
+   "e": 18.401,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "pay",
+   "s": 18.401,
+   "e": 18.678,
+   "style": null,
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "7%.",
+   "s": 18.678,
+   "e": 18.988,
+   "style": "red",
+   "brk": false,
+   "beat": "spread"
+  },
+  {
+   "t": "On",
+   "s": 19.195,
+   "e": 19.404,
+   "style": null,
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "\u00a310,000,",
+   "s": 19.404,
+   "e": 20.106,
+   "style": "gold",
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "the",
+   "s": 20.106,
+   "e": 20.395,
+   "style": null,
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "bank",
+   "s": 20.395,
+   "e": 20.716,
+   "style": null,
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "pays",
+   "s": 20.716,
+   "e": 21.118,
+   "style": null,
+   "brk": true,
+   "beat": "example"
+  },
+  {
+   "t": "out",
+   "s": 21.118,
+   "e": 21.405,
+   "style": null,
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "\u00a3300,",
+   "s": 21.405,
+   "e": 21.847,
+   "style": "gold",
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "but",
+   "s": 21.847,
+   "e": 22.305,
+   "style": null,
+   "brk": true,
+   "beat": "example"
+  },
+  {
+   "t": "collects",
+   "s": 22.305,
+   "e": 23.002,
+   "style": null,
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "\u00a3700.",
+   "s": 23.002,
+   "e": 23.435,
+   "style": "gold",
+   "brk": false,
+   "beat": "example"
+  },
+  {
+   "t": "That",
+   "s": 23.643,
+   "e": 23.804,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "\u00a3400",
+   "s": 23.804,
+   "e": 24.116,
+   "style": "gold",
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "gap",
+   "s": 24.116,
+   "e": 24.241,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "is",
+   "s": 24.241,
+   "e": 24.324,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "the",
+   "s": 24.324,
+   "e": 24.503,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "interest",
+   "s": 24.503,
+   "e": 25.196,
+   "style": "gold",
+   "brk": true,
+   "beat": "gap"
+  },
+  {
+   "t": "margin,",
+   "s": 25.196,
+   "e": 25.562,
+   "style": "gold",
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "before",
+   "s": 25.562,
+   "e": 26.015,
+   "style": null,
+   "brk": true,
+   "beat": "gap"
+  },
+  {
+   "t": "staff,",
+   "s": 26.015,
+   "e": 26.59,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "systems,",
+   "s": 26.59,
+   "e": 27.475,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "and",
+   "s": 27.476,
+   "e": 27.786,
+   "style": null,
+   "brk": true,
+   "beat": "gap"
+  },
+  {
+   "t": "loans",
+   "s": 27.786,
+   "e": 28.191,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "that",
+   "s": 28.191,
+   "e": 28.54,
+   "style": null,
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "never",
+   "s": 28.54,
+   "e": 28.803,
+   "style": "red",
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "get",
+   "s": 28.803,
+   "e": 29.017,
+   "style": "red",
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "paid",
+   "s": 29.017,
+   "e": 29.306,
+   "style": "red",
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "back.",
+   "s": 29.306,
+   "e": 29.717,
+   "style": "red",
+   "brk": false,
+   "beat": "gap"
+  },
+  {
+   "t": "Banks",
+   "s": 30.063,
+   "e": 30.353,
+   "style": null,
+   "brk": false,
+   "beat": "fees"
+  },
+  {
+   "t": "also",
+   "s": 30.353,
+   "e": 30.633,
+   "style": null,
+   "brk": false,
+   "beat": "fees"
+  },
+  {
+   "t": "earn",
+   "s": 30.633,
+   "e": 30.82,
+   "style": null,
+   "brk": false,
+   "beat": "fees"
+  },
+  {
+   "t": "fees,",
+   "s": 30.82,
+   "e": 31.343,
+   "style": "gold",
+   "brk": false,
+   "beat": "fees"
+  },
+  {
+   "t": "like",
+   "s": 31.343,
+   "e": 31.586,
+   "style": null,
+   "brk": true,
+   "beat": "fees"
+  },
+  {
+   "t": "card",
+   "s": 31.586,
+   "e": 31.885,
+   "style": null,
+   "brk": false,
+   "beat": "fees"
+  },
+  {
+   "t": "payments",
+   "s": 31.885,
+   "e": 32.39,
+   "style": null,
+   "brk": false,
+   "beat": "fees"
+  },
+  {
+   "t": "and",
+   "s": 32.39,
+   "e": 32.521,
+   "style": null,
+   "brk": true,
+   "beat": "fees"
+  },
+  {
+   "t": "overdrafts.",
+   "s": 32.521,
+   "e": 33.24,
+   "style": null,
+   "brk": false,
+   "beat": "fees"
+  },
+  {
+   "t": "The",
+   "s": 33.436,
+   "e": 33.502,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "surprising",
+   "s": 33.502,
+   "e": 34.025,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "part?",
+   "s": 34.025,
+   "e": 34.306,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "Banks",
+   "s": 34.54,
+   "e": 34.83,
+   "style": null,
+   "brk": true,
+   "beat": "twist"
+  },
+  {
+   "t": "don't",
+   "s": 34.83,
+   "e": 35.026,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "simply",
+   "s": 35.026,
+   "e": 35.465,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "lend",
+   "s": 35.465,
+   "e": 35.699,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "out",
+   "s": 35.699,
+   "e": 35.849,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "savers'",
+   "s": 35.849,
+   "e": 36.241,
+   "style": null,
+   "brk": true,
+   "beat": "twist"
+  },
+  {
+   "t": "money.",
+   "s": 36.241,
+   "e": 36.578,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "A",
+   "s": 36.777,
+   "e": 36.824,
+   "style": null,
+   "brk": true,
+   "beat": "twist"
+  },
+  {
+   "t": "new",
+   "s": 36.824,
+   "e": 37.058,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "loan",
+   "s": 37.058,
+   "e": 37.376,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "usually",
+   "s": 37.376,
+   "e": 37.721,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "creates",
+   "s": 37.721,
+   "e": 38.095,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "a",
+   "s": 38.095,
+   "e": 38.133,
+   "style": null,
+   "brk": true,
+   "beat": "twist"
+  },
+  {
+   "t": "brand",
+   "s": 38.133,
+   "e": 38.525,
+   "style": null,
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "new",
+   "s": 38.525,
+   "e": 38.665,
+   "style": "green",
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "deposit.",
+   "s": 38.665,
+   "e": 39.123,
+   "style": "green",
+   "brk": false,
+   "beat": "twist"
+  },
+  {
+   "t": "Rules",
+   "s": 39.559,
+   "e": 39.923,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "limit",
+   "s": 39.923,
+   "e": 40.157,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "that",
+   "s": 40.157,
+   "e": 40.306,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "power.",
+   "s": 40.306,
+   "e": 40.689,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "Banks",
+   "s": 40.872,
+   "e": 41.134,
+   "style": null,
+   "brk": true,
+   "beat": "limits"
+  },
+  {
+   "t": "must",
+   "s": 41.134,
+   "e": 41.321,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "hold",
+   "s": 41.321,
+   "e": 41.582,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "capital",
+   "s": 41.582,
+   "e": 42.115,
+   "style": "gold",
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "and",
+   "s": 42.326,
+   "e": 42.429,
+   "style": null,
+   "brk": true,
+   "beat": "limits"
+  },
+  {
+   "t": "be",
+   "s": 42.429,
+   "e": 42.504,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "able",
+   "s": 42.504,
+   "e": 42.709,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "to",
+   "s": 42.709,
+   "e": 42.821,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "repay",
+   "s": 42.821,
+   "e": 43.139,
+   "style": null,
+   "brk": true,
+   "beat": "limits"
+  },
+  {
+   "t": "depositors.",
+   "s": 43.139,
+   "e": 43.821,
+   "style": null,
+   "brk": false,
+   "beat": "limits"
+  },
+  {
+   "t": "In",
+   "s": 44.041,
+   "e": 44.14,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "the",
+   "s": 44.14,
+   "e": 44.285,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "UK,",
+   "s": 44.285,
+   "e": 44.981,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "eligible",
+   "s": 44.981,
+   "e": 45.633,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "deposits",
+   "s": 45.633,
+   "e": 46.189,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "are",
+   "s": 46.189,
+   "e": 46.424,
+   "style": null,
+   "brk": true,
+   "beat": "safe"
+  },
+  {
+   "t": "protected",
+   "s": 46.424,
+   "e": 47.35,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "up",
+   "s": 47.35,
+   "e": 47.476,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "to",
+   "s": 47.476,
+   "e": 47.635,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "\u00a3120,000",
+   "s": 47.635,
+   "e": 48.201,
+   "style": "gold",
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "if",
+   "s": 48.202,
+   "e": 48.424,
+   "style": null,
+   "brk": true,
+   "beat": "safe"
+  },
+  {
+   "t": "a",
+   "s": 48.424,
+   "e": 48.536,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "bank",
+   "s": 48.536,
+   "e": 49.134,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "fails.",
+   "s": 49.134,
+   "e": 49.854,
+   "style": null,
+   "brk": false,
+   "beat": "safe"
+  },
+  {
+   "t": "So",
+   "s": 50.06,
+   "e": 50.191,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "when",
+   "s": 50.191,
+   "e": 50.313,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "you",
+   "s": 50.313,
+   "e": 50.397,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "compare",
+   "s": 50.397,
+   "e": 50.714,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "savings",
+   "s": 50.714,
+   "e": 51.163,
+   "style": null,
+   "brk": true,
+   "beat": "end"
+  },
+  {
+   "t": "rates,",
+   "s": 51.163,
+   "e": 51.584,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "you're",
+   "s": 51.81,
+   "e": 51.904,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "choosing",
+   "s": 51.904,
+   "e": 52.249,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "how",
+   "s": 52.249,
+   "e": 52.511,
+   "style": null,
+   "brk": true,
+   "beat": "end"
+  },
+  {
+   "t": "much",
+   "s": 52.511,
+   "e": 52.763,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "of",
+   "s": 52.763,
+   "e": 52.838,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "that",
+   "s": 52.838,
+   "e": 53.034,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "gap",
+   "s": 53.034,
+   "e": 53.287,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "comes",
+   "s": 53.287,
+   "e": 53.558,
+   "style": null,
+   "brk": true,
+   "beat": "end"
+  },
+  {
+   "t": "back",
+   "s": 53.558,
+   "e": 53.773,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "to",
+   "s": 53.773,
+   "e": 53.885,
+   "style": null,
+   "brk": false,
+   "beat": "end"
+  },
+  {
+   "t": "you.",
+   "s": 53.885,
+   "e": 54.016,
+   "style": "gold",
+   "brk": false,
+   "beat": "end"
+  }
+ ],
+ "speech": [
+  [
+   0.12,
+   1.559
+  ],
+  [
+   1.896,
+   3.942
+  ],
+  [
+   4.383,
+   7.72
+  ],
+  [
+   8.056,
+   29.717
+  ],
+  [
+   30.063,
+   39.123
+  ],
+  [
+   39.559,
+   54.016
+  ]
+ ]
+}

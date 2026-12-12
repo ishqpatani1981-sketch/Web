@@ -1,0 +1,63 @@
+import type {VideoScript} from '../../engine/types';
+
+export const script: VideoScript = {
+  id: 'v03',
+  number: 3,
+  slug: 'small-spending',
+  title: 'The Real Cost of Small Spending',
+  concept:
+    'A till receipt that keeps printing: each tiny daily purchase multiplies into a long curling paper trail across the screen, until the yearly total lands like a stamp. Then "× 260" becomes a reusable mental tool.',
+  mood: 'tense',
+  outro: 1.4,
+  speed: 1.03,
+  maxGap: 0.28,
+  beats: [
+    {id: 'hook', say: 'This coffee costs three pounds fifty. Or nine hundred and ten pounds. Depends how you count.', show: 'This coffee costs *£3.50.* / Or ~£910.~ / Depends how you count.', pause: 0.2},
+    {id: 'meet', say: 'Meet Jay. Every weekday, a coffee on the way to work.', show: 'Meet Jay. / Every weekday, / a coffee on the way to work.'},
+    {id: 'coffee', say: 'Three fifty, five days a week, fifty-two weeks. Nine hundred and ten pounds a year.', show: '*£3.50* × 5 days × 52 weeks. / ~£910~ a year.'},
+    {id: 'snack', say: 'Add a two pound fifty snack each weekday. Another six hundred and fifty.', show: 'Add a *£2.50* snack each weekday. / Another ~£650.~'},
+    {id: 'sub', say: 'And a subscription Jay forgot about. Nine ninety-nine a month. One hundred and nineteen pounds eighty-eight a year.', show: 'And a subscription Jay forgot about. / *£9.99* a month. / ~£119.88~ a year.'},
+    {id: 'total', say: 'Total: about one thousand six hundred and eighty pounds a year. Roughly one hundred and forty pounds, every single month.', show: 'Total: about ~£1,680~ a year. / Roughly ~£140,~ / every single month.', pause: 0.3},
+    {id: 'feel', say: 'It never felt like much, because it never arrived as one big bill.', show: 'It never felt like much, / because it never arrived / as one big bill.'},
+    {id: 'rule', say: 'Quick trick: any weekday habit, times two hundred and sixty, is its cost for the year.', show: 'Quick trick: / any weekday habit × *260* / = its cost for the year.'},
+    {id: 'fair', say: "This isn't about never buying coffee. Spend on what you love. Just choose it on purpose.", show: "This isn't about / never buying coffee. / Spend on what you love. / Just choose it +on purpose.+"},
+    {id: 'cut', say: 'Drop the snack and the forgotten subscription, and that\'s almost seven hundred and seventy pounds a year back.', show: 'Drop the snack and the / forgotten subscription: / almost +£770+ a year back.', pause: 0.25},
+    {id: 'end', say: "Small spending isn't small. It's just spread out.", show: "Small spending isn't small. / It's just *spread out.*"},
+  ],
+  scenes: [
+    {id: 'hook', from: 'hook', board: 'A single takeaway cup with steam, price tag £3.50. On "£910" the tag flips and a long receipt shoots out of the cup lid, the number stamped in red.'},
+    {id: 'meet', from: 'meet', transition: 'slide-left', board: 'Jay walks along a street line past a coffee-shop doorway; a week strip of Mon–Fri dots lights up.'},
+    {id: 'coffee', from: 'coffee', transition: 'cut', board: 'Five cups line up (one per weekday), then the row multiplies into 52 rows — a grid of 260 tiny cups. Equation builds: £3.50 × 5 × 52 = £910.'},
+    {id: 'snack', from: 'snack', transition: 'cut', board: 'A receipt printer at the top prints line items: COFFEE £910, SNACK £650; paper curls down the screen.'},
+    {id: 'sub', from: 'sub', transition: 'cut', board: 'A phone with a forgotten app tile glows; a monthly calendar spits twelve £9.99 tickets that join the receipt: SUBSCRIPTION £119.88.'},
+    {id: 'total', from: 'total', transition: 'zoom-out', board: 'Pull back: the receipt is enormous. Red TOTAL £1,680 stamp; the figure divides into twelve monthly blocks of £140.'},
+    {id: 'feel', from: 'feel', transition: 'blur', board: 'Tiny coins trickle out of Jay\'s wallet one at a time, unnoticed, vs. a single giant bill envelope that would make him jump.'},
+    {id: 'rule', from: 'rule', transition: 'slide-up', board: 'Clean "calculator" card: HABIT × 260 = YEAR. Examples tick through: £1 → £260, £3.50 → £910.'},
+    {id: 'fair', from: 'fair', transition: 'cut', board: 'Jay holds the coffee, smiling; a gold "chosen" tick appears next to the cup while the snack and the subscription get grey question marks.'},
+    {id: 'cut', from: 'cut', transition: 'wipe', board: 'Scissors cut the SNACK and SUBSCRIPTION lines off the receipt; they fall away and turn into green coins dropping into a jar: +£770.'},
+    {id: 'end', from: 'end', transition: 'iris', board: 'The receipt folds back into one small strip; headline "Small spending isn\'t small. It\'s just spread out."'},
+  ],
+  hooks: [
+    {id: 'a', say: 'This coffee costs three pounds fifty. Or nine hundred and ten pounds. Depends how you count.', show: 'This coffee costs £3.50. Or £910. Depends how you count.', why: 'A familiar object, a contradiction (two prices for one coffee) and an unresolved "how?" in under four seconds.'},
+    {id: 'b', say: 'You probably spend one hundred and forty pounds a month without noticing.', show: 'You probably spend £140 a month without noticing.', why: 'Direct and personal, but it presumes the viewer\'s habits and can feel accusatory; also loses the visual surprise.'},
+    {id: 'c', say: 'Three small habits. One thousand six hundred and eighty pounds a year.', show: '3 small habits. £1,680 a year.', why: 'Tight and numeric, but gives away the payoff immediately so there is less reason to stay.'},
+  ],
+  hookPick: 'Hook A. The "two prices" paradox is a curiosity gap that the video resolves within ten seconds, and a coffee cup is readable with the sound off. Hook B is strong but riskier in tone.',
+  variants: [{id: 'B', label: 'Hook B (direct "you") + £140 opening vs. Hook A (paradox)', hook: 'b', opening: 'monthly'}],
+  publish: {
+    titles: ['This coffee costs £910', 'The £140 a month you don’t notice', 'The × 260 trick for any habit'],
+    caption:
+      '£3.50 a weekday is £910 a year. Add a £2.50 snack and a forgotten £9.99 subscription and it’s about £1,680 — roughly £140 a month.\n\nNot “never buy coffee”. Just choose it on purpose.\n\nTry it: weekday habit × 260 = yearly cost. What’s yours? 👇',
+    hashtags: ['#FinQuest', '#Budgeting', '#MoneyTips', '#SpendingHabits', '#PersonalFinance', '#SaveMoney', '#UKFinance', '#LearnOnTikTok'],
+    cover: {lines: ['This coffee', 'costs', '~£910.~'], scene: 'hook', at: 2.6},
+  },
+  facts: [
+    {claim: '£3.50 × 5 × 52 = £910', check: '3.5 × 260 = 910 ✓'},
+    {claim: '£2.50 × 5 × 52 = £650', check: '2.5 × 260 = 650 ✓'},
+    {claim: '£9.99 × 12 = £119.88', check: '✓'},
+    {claim: 'Total ≈ £1,680 a year, ≈ £140 a month', check: '910 + 650 + 119.88 = 1,679.88; ÷ 12 = 139.99 ✓'},
+    {claim: 'Weekday habit × 260 = yearly cost', check: '5 weekdays × 52 weeks = 260 ✓ (ignores holidays — slight overestimate, stated as a quick rule)'},
+    {claim: 'Dropping snack + subscription ≈ £770 a year', check: '650 + 119.88 = 769.88 ✓ ("almost £770")'},
+    {claim: 'Prices (£3.50 coffee, £2.50 snack, £9.99 subscription)', check: 'Illustrative, realistic UK prices; not presented as statistics.'},
+  ],
+};

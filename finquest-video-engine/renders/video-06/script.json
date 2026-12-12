@@ -1,0 +1,220 @@
+{
+  "id": "v06",
+  "number": 6,
+  "slug": "how-banks-make-money",
+  "title": "How Banks Actually Make Money",
+  "concept": "Starts in a candle-lit 1600s goldsmith workshop (gold bars, paper receipts), then the workshop morphs into a modern bank drawn as a machine: savers' money enters one pipe at 3%, loans leave another at 7%, and the gap drips into the bank's bucket.",
+  "mood": "curious",
+  "outro": 1.4,
+  "speed": 1.07,
+  "maxGap": 0.25,
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your bank pays you a little interest. Then charges someone else a lot more. That gap is the business.",
+      "show": "Your bank pays you / a little interest. / Then charges someone else / a lot more. / That *gap* is the business.",
+      "pause": 0.15
+    },
+    {
+      "id": "gold",
+      "say": "In the sixteen hundreds, London goldsmiths stored people's gold, and gave them paper receipts.",
+      "show": "In the 1600s, London goldsmiths / stored people’s *gold,* / and gave them paper receipts."
+    },
+    {
+      "id": "notice",
+      "say": "Not everyone came back for their gold at once. So they lent some of it out, for interest.",
+      "show": "Not everyone came back / for their gold at once. / So they lent some out, / for *interest.*"
+    },
+    {
+      "id": "spread",
+      "say": "Banks today run on a bigger version. Say savers get three percent, and borrowers pay seven.",
+      "show": "Banks today run on a bigger version. / Say savers get *3%,* / and borrowers pay ~7%.~"
+    },
+    {
+      "id": "example",
+      "say": "On ten thousand pounds, the bank pays out three hundred, but collects seven hundred.",
+      "show": "On *£10,000,* the bank / pays out *£300,* / but collects *£700.*"
+    },
+    {
+      "id": "gap",
+      "say": "That four hundred pound gap is the interest margin, before staff, systems, and loans that never get paid back.",
+      "show": "That *£400* gap is the / *interest margin,* / before staff, systems, / and loans that ~never get paid back.~",
+      "pause": 0.15
+    },
+    {
+      "id": "fees",
+      "say": "Banks also earn fees, like card payments and overdrafts.",
+      "show": "Banks also earn *fees,* / like card payments / and overdrafts."
+    },
+    {
+      "id": "twist",
+      "say": "The surprising part? Banks don't simply lend out savers' money. A new loan usually creates a brand new deposit.",
+      "show": "The surprising part? / Banks don't simply lend out / savers' money. / A new loan usually creates / a brand +new deposit.+",
+      "pause": 0.2
+    },
+    {
+      "id": "limits",
+      "say": "Rules limit that power. Banks must hold capital, and be able to repay depositors.",
+      "show": "Rules limit that power. / Banks must hold *capital* / and be able to / repay depositors."
+    },
+    {
+      "id": "safe",
+      "say": "And in the UK, eligible deposits are protected up to one hundred and twenty thousand pounds if a bank fails.",
+      "show": "In the UK, eligible deposits / are protected up to *£120,000* / if a bank fails."
+    },
+    {
+      "id": "end",
+      "say": "So when you compare savings rates, you're choosing how much of that gap comes back to you.",
+      "show": "So when you compare / savings rates, you're choosing / how much of that gap / comes back to *you.*"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "from": "hook",
+      "board": "Bank building centre. A thin gold coin stream flows out to a saver on the left (small), a thick stream flows in from a borrower on the right (large). A bracket labels the difference: GAP."
+    },
+    {
+      "id": "gold",
+      "from": "gold",
+      "transition": "fade",
+      "board": "Sepia-free, still line art: a goldsmith's counter with a scale, candle and gold bars; a customer hands over gold and receives a paper receipt. Kicker \"LONDON · 1600s\"."
+    },
+    {
+      "id": "notice",
+      "from": "notice",
+      "transition": "cut",
+      "board": "A strongbox full of gold bars; only one customer returns at a time (dots). The goldsmith slides a bar out to a borrower; a small \"+ interest\" coin comes back."
+    },
+    {
+      "id": "spread",
+      "from": "spread",
+      "transition": "zoom-out",
+      "board": "The goldsmith counter morphs into a modern bank drawn as a machine with two pipes: IN (savers, green 3% gauge) and OUT (borrowers, red 7% gauge)."
+    },
+    {
+      "id": "example",
+      "from": "example",
+      "transition": "cut",
+      "board": "£10,000 block in the middle; 3 small coins (£300) flow to the saver; 7 coins (£700) flow in from the borrower."
+    },
+    {
+      "id": "gap",
+      "from": "gap",
+      "transition": "zoom-in",
+      "board": "Four gold coins (£400) drop into a bucket labelled MARGIN; then cost icons (gear = systems, figure = staff, red ✕ = bad loans) take bites out of it."
+    },
+    {
+      "id": "fees",
+      "from": "fees",
+      "transition": "slide-left",
+      "board": "Two fee tokens slide in on a conveyor: card payments and overdraft (red minus)."
+    },
+    {
+      "id": "twist",
+      "from": "twist",
+      "transition": "flash",
+      "board": "Myth vs reality: a jar of savers' coins with an arrow to a borrower is crossed out; then a loan document appears and a NEW deposit card materialises from nothing with a gold shimmer. Kicker \"Bank of England, 2014\"."
+    },
+    {
+      "id": "limits",
+      "from": "limits",
+      "transition": "cut",
+      "board": "A padlocked rule book and a capital buffer (stack of blocks) prop up the bank like a foundation."
+    },
+    {
+      "id": "safe",
+      "from": "safe",
+      "transition": "wipe",
+      "board": "A shield labelled FSCS covers a deposit box; counter £120,000; on-screen kicker \"per person, per banking licence\" (the precise rule)."
+    },
+    {
+      "id": "end",
+      "from": "end",
+      "transition": "iris",
+      "board": "Back to the hook's two streams; a dial widens the saver's stream — \"how much comes back to you\"."
+    }
+  ],
+  "hooks": [
+    {
+      "id": "a",
+      "say": "Your bank pays you a little interest. Then charges someone else a lot more. That gap is the business.",
+      "show": "Your bank pays you a little interest. Then charges someone else a lot more. That gap is the business.",
+      "why": "Explains the whole model in three short sentences, and \"that gap\" is a visual the opening scene can draw immediately."
+    },
+    {
+      "id": "b",
+      "say": "Your current account is free. So how does your bank actually make money?",
+      "show": "Your current account is free. So how does your bank actually make money?",
+      "why": "Classic curiosity question; works, but questions in hooks are common and slightly weaker than a confident answer."
+    },
+    {
+      "id": "c",
+      "say": "Banks started with goldsmiths who noticed something about their customers.",
+      "show": "Banks started with goldsmiths who noticed something about their customers.",
+      "why": "Story hook with intrigue, but historical openings can feel slow for short-form."
+    }
+  ],
+  "hookPick": "Hook A. A confident, compressed explanation beats a question; the \"gap\" image carries through the whole video.",
+  "variants": [
+    {
+      "id": "B",
+      "label": "Hook B (question) + free-account opening vs. Hook A (statement)",
+      "hook": "b",
+      "opening": "freeAccount"
+    }
+  ],
+  "publish": {
+    "titles": [
+      "How banks actually make money",
+      "The gap your bank lives on",
+      "Banks don’t just lend your savings"
+    ],
+    "caption": "Banks earn from the gap between what they pay savers and what they charge borrowers, plus fees. Example: 3% to savers, 7% from borrowers on £10,000 = a £400 margin before costs and bad loans.\n\nAnd surprise: when a bank makes a loan, it usually creates a new deposit (Bank of England, 2014).\n\nUK eligible deposits are FSCS-protected up to £120,000 per person, per banking licence (from 1 Dec 2025).\n\nSimplified explainer, not financial advice.",
+    "hashtags": [
+      "#FinQuest",
+      "#Banking",
+      "#HowMoneyWorks",
+      "#PersonalFinance",
+      "#Economics",
+      "#MoneyTips",
+      "#UKFinance",
+      "#LearnOnTikTok"
+    ],
+    "cover": {
+      "lines": [
+        "How banks",
+        "actually make",
+        "*money.*"
+      ],
+      "scene": "example",
+      "at": 2.5
+    }
+  },
+  "facts": [
+    {
+      "claim": "3% and 7% rates",
+      "check": "Hypothetical round numbers (\"Say…\"). Not real quoted rates."
+    },
+    {
+      "claim": "£10,000 × 3% = £300; × 7% = £700; gap £400",
+      "check": "✓"
+    },
+    {
+      "claim": "1600s London goldsmiths stored gold, issued receipts and lent some out",
+      "check": "Standard monetary history of goldsmith-bankers in 17th-century London (e.g. Bank of England museum material). Phrased generally, no dates or names asserted beyond \"1600s\"."
+    },
+    {
+      "claim": "A new loan usually creates a new deposit",
+      "check": "Bank of England Quarterly Bulletin 2014 Q1, \"Money creation in the modern economy\". Narration does not claim all deposits are lent out."
+    },
+    {
+      "claim": "FSCS protects eligible deposits up to £120,000 per person, per banking licence",
+      "check": "FSCS / PRA: limit rose from £85,000 to £120,000 on 1 December 2025 ✓"
+    },
+    {
+      "claim": "Banks must hold capital and be able to repay depositors",
+      "check": "General description of prudential regulation (PRA capital and liquidity rules)."
+    }
+  ]
+}
