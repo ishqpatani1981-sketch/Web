@@ -165,23 +165,24 @@
     },
     {
       "id": "b",
-      "say": "Most people get at least one of these wrong.",
-      "show": "Most people get at least one of these wrong.",
-      "why": "Strong challenge, but \"most people\" implies a statistic we do not have — rejected for accuracy."
+      "say": "Think you can tell a need from a want? Try these six.",
+      "show": "Think you can tell a need from a want? Try these six.",
+      "why": "A direct challenge, but with no £50 limit nothing has to be cut, so the stakes are lower than A."
     },
     {
       "id": "c",
-      "say": "Need or want? You have one second for each.",
-      "show": "Need or want? One second each.",
+      "say": "Need? Or want? You have one second for each.",
+      "show": "Need? Or want? One second each.",
       "why": "Fast and game-like, but the budget constraint (the real lesson) is missing."
     }
   ],
-  "hookPick": "Hook A. It sets the rules, the budget and the stakes in four seconds and invites participation. Hook B was rejected because it implies an unsupported statistic.",
+  "hookPick": "Hook A. It sets the rules, the budget and the stakes in four seconds and invites participation. Hook B challenges the viewer too, but without a budget nothing is at stake.",
   "variants": [
     {
       "id": "B",
-      "label": "Hook C (speed challenge) vs. Hook A (budget challenge)",
-      "hook": "c"
+      "label": "Hook C (speed challenge) vs. Hook A (budget challenge) + alt opening",
+      "hook": "c",
+      "opening": "speedRound"
     }
   ],
   "publish": {
