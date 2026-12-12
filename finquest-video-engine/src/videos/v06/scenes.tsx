@@ -213,7 +213,11 @@ export const Fees: React.FC = () => {
   const {f, word} = useScene();
   const card = word('fees', 'card');
   const over = word('fees', 'overdrafts');
-  const slide = (at: number) => lerp(-200, 380, prog(f, at, 22, EASE.out)) + prog(f, at + 40, 30, EASE.in) * 300;
+  // each fee token slides in on the rail; the card moves on into the bank (its label fading)
+  // before the overdraft arrives, so the two labels never share the spot
+  const slideIn = (at: number) => lerp(-200, 380, prog(f, at, 22, EASE.out));
+  const cardGo = Math.min(card + 40, over - 8);
+  const cardX = slideIn(card) + prog(f, cardGo, 18, EASE.inOut) * 320;
   return (
     <AbsoluteFill>
       <Camera {...drift(f, 3, 6)}>
@@ -221,17 +225,17 @@ export const Fees: React.FC = () => {
         <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
           <rect x={0} y={1000} width={720} height={30} rx={15} fill={C.fill} stroke={C.ink} strokeWidth={5} />
         </svg>
-        <Card x={slide(card)} y={930} s={0.8} />
-        <Txt x={slide(card)} y={830} text="Card payments" size={30} color={C.ink} at={card} />
-        <Badge x={slide(over) - 60} y={930} r={56} accent={C.red} o={prog(f, over - 4, 6)}>
+        <Card x={cardX} y={930} s={0.8} />
+        <Txt x={cardX} y={830} text="Card payments" size={30} color={C.ink} at={card} o={1 - prog(f, cardGo, 10)} />
+        <Badge x={slideIn(over)} y={930} r={56} accent={C.red} o={prog(f, over - 4, 6)}>
           <line x1={-24} x2={24} y1={0} y2={0} stroke={C.red} strokeWidth={10} strokeLinecap="round" />
         </Badge>
-        <Txt x={slide(over) - 60} y={830} text="Overdrafts" size={30} color={C.red} at={over} />
+        <Txt x={slideIn(over)} y={830} text="Overdrafts" size={30} color={C.red} at={over} />
         <Pill x={540} y={360} text="+ Fees" at={0} size={40} accent="gold" />
       </Camera>
       <Sfx name="whoosh-soft" at={card} volume={0.3} />
       <Sfx name="whoosh-soft" at={over} volume={0.3} />
-      <Sfx name="register" at={card + 40} volume={0.3} />
+      <Sfx name="register" at={cardGo + 14} volume={0.3} />
     </AbsoluteFill>
   );
 };

@@ -22,7 +22,7 @@ Simplified explainer, not financial advice.
 ## Hooks (first line)
 
 1. **Your bank pays you a little interest. Then charges someone else a lot more. That gap is the business.** — Explains the whole model in three short sentences, and "that gap" is a visual the opening scene can draw immediately. _(used in main cut)_
-2. **Your current account is free. So how does your bank actually make money?** — Classic curiosity question; works, but questions in hooks are common and slightly weaker than a confident answer.
+2. **Your current account is free. So how does your bank actually make money?** — Classic curiosity question; works, but questions in hooks are common and slightly weaker than a confident answer. _(used in B)_
 3. **Banks started with goldsmiths who noticed something about their customers.** — Story hook with intrigue, but historical openings can feel slow for short-form.
 
 **Strongest:** Hook A. A confident, compressed explanation beats a question; the "gap" image carries through the whole video.
@@ -39,3 +39,9 @@ Simplified explainer, not financial advice.
 - **A new loan usually creates a new deposit** — Bank of England Quarterly Bulletin 2014 Q1, "Money creation in the modern economy". Narration does not claim all deposits are lent out.
 - **FSCS protects eligible deposits up to £120,000 per person, per banking licence** — FSCS / PRA: limit rose from £85,000 to £120,000 on 1 December 2025 ✓
 - **Banks must hold capital and be able to repay depositors** — General description of prudential regulation (PRA capital and liquidity rules).
+
+## Before you post
+
+- Turn on the platform's AI / synthetic-content label: the voiceover is AI-generated (Speko, Gradium voice).
+- Subtitles are burned in, so leave the platform's auto-captions off to avoid doubled text.
+- Upload the MP4 as it is: 1080×1920, 30 fps, H.264 + AAC, mixed to −14 LUFS. No logo or watermark is burned in.
