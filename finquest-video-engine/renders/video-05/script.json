@@ -133,9 +133,9 @@
     },
     {
       "id": "b",
-      "say": "If you save what's left at the end of the month, you'll probably save almost nothing.",
-      "show": "Save what's left at the end of the month? You'll probably save almost nothing.",
-      "why": "Calls out a common habit, but sounds preachy and lacks the comparison visual."
+      "say": "Nothing left to save at the end of the month? Try doing it the other way round.",
+      "show": "Nothing left to save at the end of the month? Try doing it the other way round.",
+      "why": "Relatable and hints at the fix, but there is no comparison to watch, so it lands slower than A."
     },
     {
       "id": "c",
