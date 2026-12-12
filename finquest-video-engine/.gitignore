@@ -7,3 +7,5 @@ renders/**/frames/
 public/voice/*.wav
 public/music/
 renders/**/*.mp4
+__pycache__/
+*.pyc
