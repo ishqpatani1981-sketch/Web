@@ -11,12 +11,12 @@
 - **Line art:**
   - White 6 px outlines with rounded joins over near-black fills.
   - Characters are a simple rigged figure with a round head, minimal face, thick limbs and a far-side limb tone for depth, in `components/characters/`.
-- **Glow:** controlled glow on line art only (`theme.glow`). **Text never glows.** This is a standing brand rule: crisp, high-quality type.
+- **Glow:** controlled glow on line art only (`theme.glow`). **Text never glows.** This is a standing brand rule: crisp, high-quality type. Props built on `Place` draw their glow as a separate halo from the line art, so any `<text>` inside a prop stays crisp; don't put a CSS `filter` on anything that contains text.
 - **Accents** are used only when they mean something:
   - Gold `#F5C451`: money and milestones.
   - Green `#4ADE80`: growth and good outcomes.
   - Red `#FF5C5C`: losses, mistakes and costs.
-- **Type:** Manrope for UI and numbers, with tabular figures for counters.
+- **Type:** Manrope for UI and numbers, with tabular figures for counters. Always use `FONT.ui` / `FONT.num`; a hard-coded family (e.g. Inter) is not loaded and falls back to a system font.
   - Kickers are small uppercase with wide tracking. Use `track={0}` for numbers.
   - Subtitle colour follows the script markup.
 - **Motion:**

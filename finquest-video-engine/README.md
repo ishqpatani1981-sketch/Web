@@ -39,6 +39,7 @@ npm run studio                               # live preview of every composition
 npx tsx scripts/render.ts v01                # render one video (main cut)
 npx tsx scripts/render.ts v01 v02 v03 B      # several videos + their B variants, one bundle
 npx tsx scripts/stills.ts v07 --every 60     # QC contact sheet of frames → out/stills/
+python3 scripts/audit.py                     # audit every render against the brief → renders/AUDIT.md
 ```
 
 `public/voice/*.wav` (processed narration) and `public/music/*.wav` are build outputs and are not committed. Recreate them before rendering a fresh checkout:
@@ -61,7 +62,7 @@ python3 scripts/build_voice.py v01 --variant B   # repeat for each variant you r
 src/engine/        theme (colours, type, safe areas), timing hooks, video shell, subtitles markup
 src/components/    characters (rig + poses), props, Kit (receipts, bars, swipe cards…), charts, camera, transitions, fx, audio
 src/videos/vXX/    script.ts (words + storyboard + metadata), scenes.tsx (animation), index.tsx (registration)
-scripts/           export, tts, align_words, build_voice, make_music, make_sfx, make_grain, render, stills, experiments
+scripts/           export, tts, align_words, build_voice, make_music, make_sfx, make_grain, render, stills, audit, experiments
 public/            fonts, grain, sfx, voice/raw (TTS takes + word timings), timing (built timelines)
 content/           exported scripts, narration text, storyboards, publishing metadata
 experiments/       A/B registry + analytics template (fill with real platform exports only)

@@ -96,6 +96,14 @@ script.ts ──export──▶ narration.txt ──TTS──▶ raw.wav ──a
    - Loudness −14 LUFS, true peak ≤ −1.5 dBTP.
    - 1080×1920, 30 fps.
 
+9. **Audit against the brief.**
+
+   ```bash
+   python3 scripts/audit.py v11
+   ```
+
+   It checks the delivery spec (codec, profile, frame rate, fast start, 35–65 s), loudness, that something moves in the first second, pauses and pace, empty or frozen stretches, content in the platform-UI margins, and the publish copy (hooks, hashtags, not-advice line, AI-voice note). Results go to `renders/AUDIT.md`. A "check margin" flag saves the frame to `out/audit/`: line art may cross a margin, text should not.
+
 ## Change a script after it is voiced
 
 - **Subtitles only** (`show`): edit, then re-run `export.ts` and `build_voice.py`. No new audio is needed.
