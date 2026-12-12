@@ -20,7 +20,7 @@ What age did you (or will you) start? 👇
 ## Hooks (first line)
 
 1. **This £1,000 could grow to nearly £20,000 — and nobody adds another penny.** — Concrete number + transformation + a constraint that sounds impossible ("no more money"). The viewer immediately asks "how?", and the coin visual makes it instantly legible with sound off. _(used in main cut)_
-2. **The last 14 years of this graph made almost twice as much as the first 30. Here’s why.** — Pure curiosity gap with a strong visual (a curve that explodes at the end). Slightly more abstract — it needs the graph on screen to land.
+2. **The last 14 years of this graph made almost twice as much as the first 30. Here’s why.** — Pure curiosity gap with a strong visual (a curve that explodes at the end). Slightly more abstract — it needs the graph on screen to land. _(used in B)_
 3. **Einstein probably never called compound interest “the eighth wonder of the world”. But the maths is real.** — Myth-busting pattern interrupt with a famous name. Accurate (no evidence he said it), but it spends the first seconds on a quote instead of on money, so the payoff arrives later.
 
 **Strongest:** Hook A. It promises a specific, verifiable payoff (£1,000 → £19,628) that the video delivers on screen, works without sound, and sets up the "no extra money" constraint that makes compounding feel surprising. Hook B is the challenger in the A/B variant because its curiosity gap is strong and pairs with a graph-first opening.
@@ -38,3 +38,9 @@ What age did you (or will you) start? 👇
 - **7% of £15,000 ≈ £1,050** — Balance at age 56 = £14,974; 7% = £1,048 ✓ (shown as ≈)
 - **7% a year is hypothetical** — Stated on screen and in narration; risk scene explains returns vary and losses are possible. No promise made.
 - **Hook C (not used in main cut): Einstein "eighth wonder" quote** — Widely attributed without a verified source (no evidence in his writings). Phrased as "probably never" — not presented as a real quote.
+
+## Before you post
+
+- Turn on the platform's AI / synthetic-content label: the voiceover is AI-generated (Speko, Gradium voice).
+- Subtitles are burned in, so leave the platform's auto-captions off to avoid doubled text.
+- Upload the MP4 as it is: 1080×1920, 30 fps, H.264 + AAC, mixed to −14 LUFS. No logo or watermark is burned in.

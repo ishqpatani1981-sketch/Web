@@ -38,8 +38,8 @@
     },
     {
       "id": "ellaend",
-      "say": "Ella has about two hundred and twenty-nine thousand. From barely a quarter of the money.",
-      "show": "Ella has about *£229,000.* / From barely a quarter / of the money.",
+      "say": "Ella has about two hundred and twenty-nine thousand. From just over a quarter of the money.",
+      "show": "Ella has about *£229,000.* / From just over a quarter / of the money.",
       "pause": 0.3
     },
     {
@@ -202,7 +202,7 @@
       "check": "FV = £209,654 ✓"
     },
     {
-      "claim": "Put in: £12,000 vs £44,400; \"barely a quarter\"",
+      "claim": "Put in: £12,000 vs £44,400; \"just over a quarter\"",
       "check": "12,000 ÷ 44,400 = 27% ✓"
     },
     {

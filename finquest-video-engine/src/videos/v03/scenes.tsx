@@ -406,7 +406,7 @@ export const End: React.FC = () => {
 // ---------------------------------------------------------------- ALT OPENING (variant B: "you" hook)
 export const Monthly: React.FC = () => {
   const {f, word} = useScene();
-  const notice = word('hook', 'noticing');
+  const notice = word('hook', 'month');
   return (
     <AbsoluteFill>
       <Camera {...drift(f, 3, 11)}>

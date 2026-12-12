@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {useScene} from '../../engine/scene';
-import {C, LAYOUT} from '../../engine/theme';
+import {C, FONT, LAYOUT} from '../../engine/theme';
 import {EASE, clamp, lerp, pop, prog} from '../../engine/anim';
 import {Figure} from '../../components/characters/Figure';
 import {blend, idle, pose} from '../../components/characters/rig';
@@ -64,11 +64,11 @@ const Weight: React.FC<{x: number; y: number; s?: number; o?: number; text: stri
   <Place x={x} y={y} s={s} o={o} w={240} h={190} tint="red">
     <circle cx={0} cy={-62} r={18} stroke={C.red} strokeWidth={6} fill="none" />
     <path d="M-60,-44 L60,-44 L92,70 L-92,70 Z" stroke={C.red} strokeWidth={6} fill={C.fill} strokeLinejoin="round" />
-    <text x={0} y={sub ? 6 : 22} textAnchor="middle" fill={C.red} fontSize={34} fontWeight={800} fontFamily="Inter, sans-serif">
+    <text x={0} y={sub ? 6 : 22} textAnchor="middle" fill={C.red} fontSize={34} fontWeight={800} fontFamily={FONT.ui}>
       {text}
     </text>
     {sub ? (
-      <text x={0} y={46} textAnchor="middle" fill={C.red} fontSize={22} fontWeight={700} fontFamily="Inter, sans-serif" letterSpacing={2}>
+      <text x={0} y={46} textAnchor="middle" fill={C.red} fontSize={22} fontWeight={700} fontFamily={FONT.ui} letterSpacing={2}>
         {sub}
       </text>
     ) : null}

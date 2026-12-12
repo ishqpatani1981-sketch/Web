@@ -37,11 +37,11 @@ export const script: VideoScript = {
   ],
   hooks: [
     {id: 'a', say: "Storms don't send calendar invites. Neither does a broken boiler.", show: "Storms don't send calendar invites. Neither does a broken boiler.", why: 'A memorable metaphor with a twist into a very real UK problem; it is short, rhythmic and sets up the umbrella visual system.'},
-    {id: 'b', say: 'Your boiler breaks in January. Six hundred pounds. Now what?', show: 'Your boiler breaks in January. £600. Now what?', why: 'Concrete and second-person, but less distinctive; many money videos open with a "bill" scenario.'},
-    {id: 'c', say: 'The most boring account you own might be the one that saves you.', show: 'The most boring account you own might be the one that saves you.', why: 'Intriguing contrast, but abstract and slower to visualise.'},
+    {id: 'b', say: 'Your boiler breaks in January. Six hundred pounds. Now what?', show: 'Your boiler breaks in January. £600. Now what?', why: 'Concrete and second-person, but it repeats the story\'s first beat (Priya\'s boiler breaks in January, £600), so the opening would say the same thing twice.'},
+    {id: 'c', say: 'The most boring account you own might be the one that saves you.', show: 'The most boring account you own might be the one that saves you.', why: 'Reframes the dullest account as the hero: a curiosity gap that the story answers. More abstract, so its opening shows it (flashy spending apps vs a plain savings tile).'},
   ],
   hookPick: 'Hook A — the metaphor gives the video its visual identity (weather) and is quotable; the boiler grounds it immediately.',
-  variants: [{id: 'B', label: 'Hook B (direct scenario) vs. Hook A (metaphor) + alt opening', hook: 'b', opening: 'boilerFirst'}],
+  variants: [{id: 'B', label: 'Hook C ("boring account" contrast) + app-tiles opening vs. Hook A (metaphor)', hook: 'c', opening: 'boringAccount'}],
   publish: {
     titles: ['Storms don’t send calendar invites', 'Your money umbrella: the emergency fund', 'What to do before the boiler breaks'],
     caption:

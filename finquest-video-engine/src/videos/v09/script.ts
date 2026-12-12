@@ -17,7 +17,7 @@ export const script: VideoScript = {
     {id: 'ella', say: 'Ella starts at eighteen. At twenty-eight, she stops adding money. Total put in: twelve thousand pounds.', show: 'Ella starts at 18. / At 28, she stops adding money. / Put in: *£12,000.*'},
     {id: 'noah', say: 'Noah starts at twenty-eight, and keeps going until sixty-five. Total put in: forty-four thousand four hundred.', show: 'Noah starts at 28, / keeps going until 65. / Put in: *£44,400.*'},
     {id: 'finish', say: 'At sixty-five, Noah has about two hundred and ten thousand pounds.', show: 'At 65, Noah has about / *£210,000.*', pause: 0.25},
-    {id: 'ellaend', say: 'Ella has about two hundred and twenty-nine thousand. From barely a quarter of the money.', show: 'Ella has about *£229,000.* / From barely a quarter / of the money.', pause: 0.3},
+    {id: 'ellaend', say: 'Ella has about two hundred and twenty-nine thousand. From just over a quarter of the money.', show: 'Ella has about *£229,000.* / From just over a quarter / of the money.', pause: 0.3},
     {id: 'why', say: 'Her early money simply had ten extra years to compound.', show: 'Her early money had / *10 extra years* to compound.'},
     {id: 'honest', say: "To be fair, it's close. At six percent instead of seven, Noah would edge ahead.", show: "To be fair, it's close. / At *6%* instead of 7%, / Noah would edge ahead."},
     {id: 'point', say: "But either way, Ella's ten years did almost as much work as Noah's thirty-seven.", show: "Either way, Ella's *10 years* / did almost as much work / as Noah's 37."},
@@ -54,7 +54,7 @@ export const script: VideoScript = {
   facts: [
     {claim: 'Ella: £100/month age 18–28 (120 months) then held to 65 at 7% → ≈ £229,000', check: 'Monthly rate 7%/12. FV of annuity 120 months = £17,308; × (1+r)^444 → £228,988 ✓'},
     {claim: 'Noah: £100/month age 28–65 (444 months) at 7% → ≈ £210,000', check: 'FV = £209,654 ✓'},
-    {claim: 'Put in: £12,000 vs £44,400; "barely a quarter"', check: '12,000 ÷ 44,400 = 27% ✓'},
+    {claim: 'Put in: £12,000 vs £44,400; "just over a quarter"', check: '12,000 ÷ 44,400 = 27% ✓'},
     {claim: 'At 6%, Noah edges ahead', check: 'Ella £150,057 vs Noah £163,131 ✓'},
     {claim: "Ella's 10 years did almost as much work as Noah's 37", check: 'Holds at 6% (92%) and 7% (109%) ✓'},
     {claim: 'On-screen only: £100/month from 18 to 65 non-stop at 7% → ≈ £439,000 (£56,400 in)', check: 'FV of 564 monthly payments = £438,643 ✓ (shown as "≈ £439k", hypothetical)'},

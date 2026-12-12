@@ -39,13 +39,13 @@ export const script: VideoScript = {
   ],
   hooks: [
     {id: 'a', say: 'This coffee costs three pounds fifty. Or nine hundred and ten pounds. Depends how you count.', show: 'This coffee costs £3.50. Or £910. Depends how you count.', why: 'A familiar object, a contradiction (two prices for one coffee) and an unresolved "how?" in under four seconds.'},
-    {id: 'b', say: 'You probably spend one hundred and forty pounds a month without noticing.', show: 'You probably spend £140 a month without noticing.', why: 'Direct and personal, but it presumes the viewer\'s habits and can feel accusatory; also loses the visual surprise.'},
+    {id: 'b', say: 'Could three small habits be costing you one hundred and forty pounds a month?', show: 'Could 3 small habits be costing you £140 a month?', why: 'A direct question with a concrete monthly figure. Asked as a question about three habits, so it doesn\'t presume the viewer\'s spending, but it reveals the number before the story and loses the visual surprise.'},
     {id: 'c', say: 'Three small habits. One thousand six hundred and eighty pounds a year.', show: '3 small habits. £1,680 a year.', why: 'Tight and numeric, but gives away the payoff immediately so there is less reason to stay.'},
   ],
-  hookPick: 'Hook A. The "two prices" paradox is a curiosity gap that the video resolves within ten seconds, and a coffee cup is readable with the sound off. Hook B is strong but riskier in tone.',
-  variants: [{id: 'B', label: 'Hook B (direct "you") + £140 opening vs. Hook A (paradox)', hook: 'b', opening: 'monthly'}],
+  hookPick: 'Hook A. The "two prices" paradox is a curiosity gap that the video resolves within ten seconds, and a coffee cup is readable with the sound off. Hook B is a fair test, but it gives the number away before the story starts.',
+  variants: [{id: 'B', label: 'Hook B (direct question) + £140 opening vs. Hook A (paradox)', hook: 'b', opening: 'monthly'}],
   publish: {
-    titles: ['This coffee costs £910', 'The £140 a month you don’t notice', 'The × 260 trick for any habit'],
+    titles: ['This coffee costs £910', 'Where £140 a month quietly goes', 'The × 260 trick for any habit'],
     caption:
       '£3.50 a weekday is £910 a year. Add a £2.50 snack and a forgotten £9.99 subscription and it’s about £1,680 — roughly £140 a month.\n\nNot “never buy coffee”. Just choose it on purpose.\n\nTry it: weekday habit × 260 = yearly cost. What’s yours? 👇',
     hashtags: ['#FinQuest', '#Budgeting', '#MoneyTips', '#SpendingHabits', '#PersonalFinance', '#SaveMoney', '#UKFinance', '#LearnOnTikTok'],

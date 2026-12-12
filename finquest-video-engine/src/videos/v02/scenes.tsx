@@ -7,7 +7,7 @@ import {Figure} from '../../components/characters/Figure';
 import {blend, idle, pose, walk} from '../../components/characters/rig';
 import {ArrowPath, Bus, Calendar, Clock, Gamepad, Ground, Jar, Note, Padlock, Phone, Tag, Trainer, Wallet, Wrench} from '../../components/objects/Props';
 import {Badge, Bar, Lane, Rewind, Stamp, Txt} from '../../components/objects/Kit';
-import {Headline, Kicker, Pill} from '../../components/typography/Type';
+import {Counter, Headline, Kicker, Pill} from '../../components/typography/Type';
 import {Burst, Twinkle} from '../../components/fx/Particles';
 import {Camera, drift} from '../../components/camera/Camera';
 import {Sfx} from '../../components/audio/Sfx';
@@ -389,16 +389,27 @@ export const End: React.FC = () => {
 export const CountUp: React.FC = () => {
   const {f, word} = useScene();
   const fifty = word('hook', 'Fifty');
-  const v = lerp(0, 1000, prog(f, 8, Math.max(20, fifty + 10), EASE.inOut));
+  const thousand = word('hook', 'thousand');
+  const span = Math.max(18, thousand - fifty);
+  const N = 12;
+  const v = 20 * Math.round((20 + 980 * prog(f, fifty, span, EASE.inOut)) / 20); // whole £20 notes
   return (
     <AbsoluteFill>
       <Camera {...drift(f, 3, 8)}>
-        <Note x={540} y={760} s={1.6} value="£20" rot={Math.sin(f / 10) * 4} />
-        <QuestHUD value={v} y={470} w={860} />
-        <Kicker x={540} y={940} text="× 50 weeks" at={fifty} size={34} color={C.gold} />
+        {Array.from({length: N}).map((_, i) => {
+          const t0 = i === 0 ? -99 : fifty + (i * span) / N;
+          const k = prog(f, t0, 8, EASE.out);
+          if (k <= 0) return null;
+          const jx = Math.sin(i * 2.7) * 12;
+          const rot = i === 0 ? Math.sin(f / 10) * 4 * (1 - prog(f, fifty, 10)) : Math.sin(i * 1.9) * 5;
+          return <Note key={i} x={540 + jx} y={lerp(560, 880 - i * 16, k)} s={1.35} rot={rot} o={k} value="£20" />;
+        })}
+        <Counter x={540} y={400} value={v} at={2} size={140} color={C.gold} label="Saved" format={(x) => `£${Math.round(x).toLocaleString('en-GB')}`} bump={thousand} />
+        <Kicker x={540} y={1010} text="× 50 weeks" at={fifty} size={34} color={C.gold} />
       </Camera>
+      <Burst x={540} y={740} at={thousand} color={C.gold} />
       <Sfx name="paper" at={2} volume={0.4} />
-      <Sfx name="coins" at={fifty + 10} volume={0.4} />
+      <Sfx name="coins" at={thousand} volume={0.4} />
     </AbsoluteFill>
   );
 };

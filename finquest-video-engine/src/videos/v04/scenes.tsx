@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {useScene} from '../../engine/scene';
 import {C, FONT, LAYOUT} from '../../engine/theme';
-import {EASE, lerp, prog} from '../../engine/anim';
+import {EASE, clamp, lerp, pop, prog} from '../../engine/anim';
 import {ArrowPath, Basket, Calendar, Coin, Note, Tag} from '../../components/objects/Props';
 import {Bar, Dial, Txt} from '../../components/objects/Kit';
 import {Headline, Kicker, Pill} from '../../components/typography/Type';
@@ -330,12 +330,20 @@ export const End: React.FC = () => {
 export const BasketFirst: React.FC = () => {
   const {f, word} = useScene();
   const later = word('hook', 'later');
+  const same = word('hook', 'same');
+  const move = prog(f, later - 6, 16, EASE.inOut);
+  const pr = clamp(pop(f, later), 0, 1.2);
   return (
     <AbsoluteFill>
       <Camera {...drift(f, 3, 10)}>
-        <Basket x={540} y={900} s={1.6} />
-        <Tag x={540} y={560} text={f > later ? '£26.88' : '£20.00'} accent={f > later ? C.red : C.gold} s={1.8} />
+        <Basket x={lerp(540, 290, move)} y={lerp(900, 880, move)} s={lerp(1.6, 1.15, move)} />
+        <Tag x={lerp(540, 290, move)} y={lerp(560, 650, move)} text="£20.00" accent={C.gold} s={lerp(1.8, 1.3, move)} />
+        <Basket x={790} y={880} s={1.15 * pr} o={prog(f, later, 6)} />
+        <Tag x={790} y={650} text="£26.88" accent={C.red} s={1.3 * pr} o={prog(f, later + 4, 6)} />
+        <Kicker x={290} y={1040} text="Then" at={later} size={26} color={C.gold} />
+        <Kicker x={790} y={1040} text="10 years on" at={later + 4} size={26} color={C.red} />
       </Camera>
+      <Kicker x={540} y={1190} text="Example: prices up 3% a year" at={same} size={28} color={C.inkSoft} />
       <Sfx name="register" at={later} volume={0.4} />
     </AbsoluteFill>
   );

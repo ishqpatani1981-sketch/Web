@@ -19,7 +19,14 @@ export const Place: React.FC<Base & {w: number; h: number; tint?: keyof typeof a
   tint = 'ink',
   children,
 }) => {
+  const fid = `halo${React.useId().replace(/[^a-zA-Z0-9]/g, '')}`;
   if (o <= 0.001) return null;
+  // Glow is drawn as a separate halo layer built from the line art only, and
+  // the art is drawn once, crisp, on top. Text inside props is hidden from the
+  // halo layer, so labels never glow (brand rule: crisp text, no glow).
+  const col = accentRGB[tint];
+  const k = Math.min(glowS, 1.4);
+  const pad = Math.max(w, h) * 0.6 + 60;
   return (
     <svg
       width={w}
@@ -33,9 +40,30 @@ export const Place: React.FC<Base & {w: number; h: number; tint?: keyof typeof a
         opacity: o,
         transform: `rotate(${rot}deg) scale(${s})`,
         transformOrigin: '50% 50%',
-        filter: glowS > 0 ? glow(glowS, accentRGB[tint]) : undefined,
       }}
     >
+      {glowS > 0 ? (
+        <>
+          <defs>
+            <style>{'.fq-halo text{display:none}'}</style>
+            <filter id={fid} filterUnits="userSpaceOnUse" x={-w / 2 - pad} y={-h / 2 - pad} width={w + pad * 2} height={h + pad * 2} colorInterpolationFilters="sRGB">
+              <feFlood floodColor={`rgb(${col})`} floodOpacity={0.42 * k} />
+              <feComposite in2="SourceAlpha" operator="in" />
+              <feGaussianBlur stdDeviation={3 * glowS} result="near" />
+              <feFlood floodColor={`rgb(${col})`} floodOpacity={0.16 * k} />
+              <feComposite in2="SourceAlpha" operator="in" />
+              <feGaussianBlur stdDeviation={11 * glowS} result="far" />
+              <feMerge>
+                <feMergeNode in="far" />
+                <feMergeNode in="near" />
+              </feMerge>
+            </filter>
+          </defs>
+          <g className="fq-halo" filter={`url(#${fid})`} strokeLinecap="round" strokeLinejoin="round">
+            {children}
+          </g>
+        </>
+      ) : null}
       <g strokeLinecap="round" strokeLinejoin="round">{children}</g>
     </svg>
   );
@@ -530,7 +558,8 @@ export const CoinStack: React.FC<{x: number; base: number; n: number; rx?: numbe
   const count = Math.max(0, Math.floor(n));
   const partial = n - count;
   return (
-    <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, overflow: 'visible', opacity: o, filter: glow(0.8, accentRGB.gold)}}>
+    <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, overflow: 'visible', opacity: o}}>
+      <g style={{filter: glow(0.8, accentRGB.gold)}}>
       {Array.from({length: count + (partial > 0.01 ? 1 : 0)}).map((_, i) => {
         const cy = base - i * g - (i === count ? (1 - partial) * 30 : 0);
         const op = i === count ? partial : 1;
@@ -541,6 +570,7 @@ export const CoinStack: React.FC<{x: number; base: number; n: number; rx?: numbe
           </g>
         );
       })}
+      </g>
       {label ? (
         <text x={x} y={base + ry + 52} fill={C.ink} fontFamily={FONT.ui} fontWeight={800} fontSize={38} textAnchor="middle">
           {label}

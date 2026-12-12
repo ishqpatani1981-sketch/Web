@@ -1,103 +1,113 @@
 {
-  "_about": "Provenance of every narration clip: Speko /v1/synthesize, provider Gradium, voice 'Freddie' (s_k3kLBbgeK9-xUg), 48 kHz mono WAV. 'qc' = transcription check (Speko audio.transcribe) compared with the script.",
-  "v01": {
-    "synthesis_id": "57b7f6fb-eb59-4e85-8dee-d7d36b47e491",
-    "seconds": 65.12,
-    "qc": "transcript matches script"
-  },
-  "v01.hook-b": {
-    "synthesis_id": "f0603224-ff77-4a83-a9e5-79fa9f77079f",
-    "seconds": 6.64,
-    "qc": "matches"
-  },
-  "v02": {
-    "synthesis_id": "9146f97f-da76-4a17-9c96-ad468c267d59",
-    "seconds": 50.8,
-    "qc": "transcript matches script"
-  },
-  "v03": {
-    "synthesis_id": "5cb6d491-d45c-457a-99cd-9ddb680eb4e2",
-    "seconds": 60.0,
-    "qc": "transcript matches script"
-  },
-  "v04": {
-    "synthesis_id": "1e0ee3a9-7b64-4807-999d-aa52f6c15c65",
-    "seconds": 55.36,
-    "qc": "transcript matches script"
-  },
-  "v05": {
-    "synthesis_id": "8a118d40-b450-41ea-84d6-c2c47c26f55d",
-    "seconds": 53.12,
-    "qc": "transcript matches script"
-  },
-  "v06": {
-    "synthesis_id": "034c17b8-6293-43c9-b8a1-b49ed2efce7d",
-    "seconds": 64.32,
-    "qc": "transcript matches script"
-  },
-  "v07": {
-    "synthesis_id": "6b0fcd2b-0baa-4589-90ad-342e6dea8a1b",
-    "seconds": 54.88,
-    "qc": "transcript matches script"
-  },
-  "v08": {
-    "synthesis_id": "7abc5466-a4dc-4a7e-be85-25942c06d065",
-    "seconds": 63.12,
-    "qc": "transcript matches script"
-  },
-  "v09": {
-    "synthesis_id": "9012fe6c-c47f-42a0-b9a3-94d154848f87",
-    "seconds": 62.48,
-    "qc": "matches; transcriber heard the first 'Ella' as 'Ellie' (all later mentions 'Ella') - listen-check recommended"
-  },
-  "v10": {
-    "synthesis_id": "5927bab2-4713-4b4a-b7ce-209584f80e59",
-    "seconds": 52.72,
-    "qc": "transcript matches script"
-  },
-  "v02.hook-b": {
-    "synthesis_id": "bb3f059f-2f6e-4bde-9fec-2dcdf97260c4",
-    "seconds": 5.92,
-    "qc": "matches"
-  },
-  "v03.hook-b": {
-    "synthesis_id": "f22bbe35-946c-4626-a8c5-a59e0f6ea0c1",
-    "seconds": 4.48,
-    "qc": "matches"
-  },
-  "v04.hook-b": {
-    "synthesis_id": "4902f90c-aa1e-4df9-a202-0d11fcaea5f4",
-    "seconds": 7.2,
-    "qc": "matches"
-  },
-  "v05.hook-c": {
-    "synthesis_id": "c4856e33-c464-4a36-8398-e4658f392a1b",
-    "seconds": 4.24,
-    "qc": "matches"
-  },
-  "v06.hook-b": {
-    "synthesis_id": "311b581e-d2b9-4367-8670-40ccd159c240",
-    "seconds": 4.64,
-    "qc": "matches"
-  },
-  "v07.hook-c": {
-    "synthesis_id": "e8617afd-4004-4b6c-b156-fd877548657b",
-    "seconds": 3.68,
-    "qc": "matches (first take 8049ad97\u2026 transcribed as \"needle want\"; re-voiced as \"Need? Or want?\")"
-  },
-  "v08.hook-b": {
-    "synthesis_id": "1cad1167-286b-4be8-940a-bac74a294259",
-    "seconds": 4.0,
-    "qc": "matches"
-  },
-  "v09.hook-b": {
-    "synthesis_id": "181494cb-635a-4f1c-b7ca-88143681ec39",
-    "seconds": 4.8,
-    "qc": "matches"
-  },
-  "v10.hook-b": {
-    "synthesis_id": "b4a3b7df-8877-4e23-ad1b-1837617fedde",
-    "seconds": 4.8,
-    "qc": "matches"
-  }
+ "_about": "Provenance of every narration clip: Speko /v1/synthesize, provider Gradium, voice 'Freddie' (s_k3kLBbgeK9-xUg), 48 kHz mono WAV. 'qc' = transcription check (Speko audio.transcribe) compared with the script.",
+ "v01": {
+  "synthesis_id": "57b7f6fb-eb59-4e85-8dee-d7d36b47e491",
+  "seconds": 65.12,
+  "qc": "transcript matches script"
+ },
+ "v01.hook-b": {
+  "synthesis_id": "f0603224-ff77-4a83-a9e5-79fa9f77079f",
+  "seconds": 6.64,
+  "qc": "matches"
+ },
+ "v02": {
+  "synthesis_id": "9146f97f-da76-4a17-9c96-ad468c267d59",
+  "seconds": 50.8,
+  "qc": "transcript matches script"
+ },
+ "v03": {
+  "synthesis_id": "5cb6d491-d45c-457a-99cd-9ddb680eb4e2",
+  "seconds": 60.0,
+  "qc": "transcript matches script"
+ },
+ "v04": {
+  "synthesis_id": "1e0ee3a9-7b64-4807-999d-aa52f6c15c65",
+  "seconds": 55.36,
+  "qc": "transcript matches script"
+ },
+ "v05": {
+  "synthesis_id": "8a118d40-b450-41ea-84d6-c2c47c26f55d",
+  "seconds": 53.12,
+  "qc": "transcript matches script"
+ },
+ "v06": {
+  "synthesis_id": "034c17b8-6293-43c9-b8a1-b49ed2efce7d",
+  "seconds": 64.32,
+  "qc": "transcript matches script"
+ },
+ "v07": {
+  "synthesis_id": "6b0fcd2b-0baa-4589-90ad-342e6dea8a1b",
+  "seconds": 54.88,
+  "qc": "transcript matches script"
+ },
+ "v08": {
+  "synthesis_id": "7abc5466-a4dc-4a7e-be85-25942c06d065",
+  "seconds": 63.12,
+  "qc": "transcript matches script"
+ },
+ "v09": {
+  "synthesis_id": "9012fe6c-c47f-42a0-b9a3-94d154848f87",
+  "seconds": 62.48,
+  "qc": "matches; transcriber heard the first 'Ella' as 'Ellie' (all later mentions 'Ella') - listen-check recommended; ellaend beat re-voiced and spliced (see v09.patch-ellaend)"
+ },
+ "v10": {
+  "synthesis_id": "5927bab2-4713-4b4a-b7ce-209584f80e59",
+  "seconds": 52.72,
+  "qc": "transcript matches script"
+ },
+ "v02.hook-b": {
+  "synthesis_id": "bb3f059f-2f6e-4bde-9fec-2dcdf97260c4",
+  "seconds": 5.92,
+  "qc": "matches"
+ },
+ "v03.hook-b": {
+  "synthesis_id": "f7e6b066-084c-4228-8dad-b05c19fda5f1",
+  "seconds": 4.4,
+  "qc": "matches (\"could three small habits be costing you 140 pounds a month?\"); replaced the earlier \"You probably spend...\" take (unsourced claim about the viewer)"
+ },
+ "v04.hook-b": {
+  "synthesis_id": "4902f90c-aa1e-4df9-a202-0d11fcaea5f4",
+  "seconds": 7.2,
+  "qc": "matches"
+ },
+ "v05.hook-c": {
+  "synthesis_id": "c4856e33-c464-4a36-8398-e4658f392a1b",
+  "seconds": 4.24,
+  "qc": "matches"
+ },
+ "v06.hook-b": {
+  "synthesis_id": "311b581e-d2b9-4367-8670-40ccd159c240",
+  "seconds": 4.64,
+  "qc": "matches"
+ },
+ "v07.hook-c": {
+  "synthesis_id": "e8617afd-4004-4b6c-b156-fd877548657b",
+  "seconds": 3.68,
+  "qc": "matches (first take 8049ad97… transcribed as \"needle want\"; re-voiced as \"Need? Or want?\")"
+ },
+ "v08.hook-b": {
+  "synthesis_id": "1cad1167-286b-4be8-940a-bac74a294259",
+  "seconds": 4.0,
+  "qc": "matches"
+ },
+ "v09.hook-b": {
+  "synthesis_id": "181494cb-635a-4f1c-b7ca-88143681ec39",
+  "seconds": 4.8,
+  "qc": "matches"
+ },
+ "v10.hook-b": {
+  "synthesis_id": "b4a3b7df-8877-4e23-ad1b-1837617fedde",
+  "seconds": 4.8,
+  "qc": "matches"
+ },
+ "v10.hook-c": {
+  "synthesis_id": "4d753b89-ba51-47a3-8d0e-ba6590d16cdb",
+  "seconds": 3.92,
+  "qc": "matches"
+ },
+ "v09.patch-ellaend": {
+  "synthesis_id": "62fcdf1c-a664-4ffd-9cfd-1dfaccc9a632",
+  "seconds": 5.52,
+  "qc": "matches (\"Ella has about 229,000. From just over a quarter of the money.\"); spliced into v09.wav in place of the \"barely a quarter\" take, level-matched (-2.2 dB), original pauses kept"
+ }
 }

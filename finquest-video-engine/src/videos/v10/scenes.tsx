@@ -1,14 +1,14 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {useScene} from '../../engine/scene';
-import {C, LAYOUT} from '../../engine/theme';
+import {C, FONT, LAYOUT} from '../../engine/theme';
 import {EASE, clamp, lerp, pop, prog, rnd} from '../../engine/anim';
 import {Figure, handPos} from '../../components/characters/Figure';
 import {blend, idle, pose} from '../../components/characters/rig';
-import {Basket, Bus, Calendar, Card, Cloud, Coin, Envelope, House, Padlock, Place, Umbrella, Wrench} from '../../components/objects/Props';
+import {Basket, Bus, Calendar, Card, Cloud, Coin, Envelope, Gamepad, House, Padlock, Phone, Place, Trainer, Umbrella, Wrench} from '../../components/objects/Props';
 import {Bar, Boiler, Cross, Txt, Window} from '../../components/objects/Kit';
 import {Counter, Kicker, Pill} from '../../components/typography/Type';
-import {Burst} from '../../components/fx/Particles';
+import {Burst, Twinkle} from '../../components/fx/Particles';
 import {Camera, drift} from '../../components/camera/Camera';
 import {Sfx} from '../../components/audio/Sfx';
 
@@ -180,7 +180,7 @@ export const Without: React.FC = () => {
         {Array.from({length: 6}).map((_, i) => (
           <React.Fragment key={i}>
             <Coin x={760} y={G - 30 - i * 34} r={30} o={i < m ? 1 : 0} />
-            <div style={{position: 'absolute', left: 806, top: G - 48 - i * 34, opacity: i < m ? 0.8 : 0, fontFamily: 'Inter, sans-serif', fontWeight: 700, fontSize: 20, color: C.red}}>{`month ${i + 1}`}</div>
+            <div style={{position: 'absolute', left: 806, top: G - 48 - i * 34, opacity: i < m ? 0.8 : 0, fontFamily: FONT.ui, fontWeight: 700, fontSize: 20, color: C.red}}>{`month ${i + 1}`}</div>
           </React.Fragment>
         ))}
       </Camera>
@@ -319,7 +319,7 @@ export const HowMuch: React.FC = () => {
         const p = i === 0 ? pack : pop(f, i < 3 ? three + (i - 1) * 4 : six + (i - 3) * 4, 30, 12, 220);
         return (
           <div key={i} style={{position: 'absolute', left: b.x - 120, top: b.y - 100, width: 240, height: 200, borderRadius: 24, border: `5px solid ${i < 3 ? C.gold : C.ink}`, background: i === 0 ? 'transparent' : 'rgba(12,12,12,0.92)', transform: `scale(${clamp(p, 0, 1.1)})`, opacity: clamp(p * 2)}}>
-            <div style={{position: 'absolute', left: 0, right: 0, bottom: -44, textAlign: 'center', fontFamily: 'Inter, sans-serif', fontWeight: 700, fontSize: 22, color: C.inkSoft}}>{`Month ${i + 1}`}</div>
+            <div style={{position: 'absolute', left: 0, right: 0, bottom: -44, textAlign: 'center', fontFamily: FONT.ui, fontWeight: 700, fontSize: 22, color: C.inkSoft}}>{`Month ${i + 1}`}</div>
           </div>
         );
       })}
@@ -404,27 +404,57 @@ export const End: React.FC = () => {
   );
 };
 
-// ---------------------------------------------------------------- ALT OPENING (variant B) — boiler breaks, £600, now what?
-export const BoilerFirst: React.FC = () => {
+// ---------------------------------------------------------------- B opening (hook C): the boring account
+/** Flashy spending apps bounce for attention; the plain savings tile just sits
+ *  there (zzz). On "saves you" the apps drop away and the dull tile lights up. */
+export const BoringAccount: React.FC = () => {
   const {f, word} = useScene();
-  const breaks = word('hook', 'breaks');
-  const jan = word('hook', 'january');
-  const six = word('hook', 'six');
-  const what = word('hook', 'what');
-  const env = pop(f, six, 30, 11, 220);
-  const shake = f > breaks && f < breaks + 10 ? Math.sin(f * 2.3) * 8 : 0;
+  const boring = word('hook', 'boring');
+  const saves = word('hook', 'saves');
+  const fade = prog(f, saves, 14, EASE.inOut);
+  const lift = prog(f, saves, 16, EASE.out);
+  const tiles: {x: number; at: number; icon: (o: number, s: number) => React.ReactNode}[] = [
+    {x: 250, at: 0, icon: (o, sc) => <Trainer x={250} y={560} s={0.9 * sc} o={o} />},
+    {x: 540, at: 4, icon: (o, sc) => <Gamepad x={540} y={560} s={0.9 * sc} o={o} />},
+    {x: 830, at: 8, icon: (o, sc) => <Phone x={830} y={560} s={0.55 * sc} o={o} />},
+  ];
+  const zzz = prog(f, boring, 6) * (1 - prog(f, saves - 4, 8));
   return (
     <AbsoluteFill>
-      <Camera {...drift(f, 3, 23)} zoom={1.05 + prog(f, what, 20) * 0.06}>
-        <Window x={300} y={560} s={0.9} snow={prog(f, jan, 8)} />
-        <Boiler x={700 + shake} y={720} s={1.2} broken={prog(f, breaks, 8)} flame={1 - prog(f, breaks, 10)} />
-        <Envelope x={430} y={lerp(-200, 1000, clamp(env))} s={1.2} rot={lerp(-18, -6, clamp(env))} label="£600" accent={C.red} o={prog(f, six, 4)} />
-      </Camera>
-      <Pill x={300} y={360} text="January" at={jan} size={30} accent="ink" dark />
-      <Txt x={540} y={1180} text="Now what?" size={64} color={C.gold} at={what} align="center" />
-      <Sfx name="crack" at={breaks} volume={0.45} />
-      <Sfx name="paper" at={six + 4} volume={0.4} />
-      <Sfx name="pop" at={what} volume={0.35} />
+      {tiles.map((t, i) => {
+        const sc = clamp(pop(f, t.at), 0, 1.25);
+        const bob = Math.sin((f + i * 9) / 6) * 9 * (1 - fade);
+        return (
+          <div key={i} style={{position: 'absolute', inset: 0, transform: `translate(0px, ${bob + fade * 70}px) rotate(${fade * (i - 1) * 6}deg)`, transformOrigin: `${t.x}px 560px`, opacity: 1 - fade * 0.8}}>
+            <div style={{position: 'absolute', left: t.x - 112, top: 448, width: 224, height: 224, borderRadius: 52, border: `5px solid ${C.ink}`, background: C.fill, transform: `scale(${sc})`}} />
+            {t.icon(sc > 0.05 ? 1 : 0, sc)}
+            <Twinkle x={t.x + 96} y={462} at={t.at + 12} size={24} color={C.gold} />
+          </div>
+        );
+      })}
+      {/* the boring one: grey, flat line, asleep — until it is the one that helps */}
+      <div style={{position: 'absolute', left: 540 - 240, top: 850 - lift * 24, width: 480, height: 230, transform: `scale(${1 + lift * 0.08})`}}>
+        <div style={{position: 'absolute', inset: 0, borderRadius: 40, border: `5px solid ${C.inkFaint}`, background: C.fill}} />
+        <div style={{position: 'absolute', inset: 0, borderRadius: 40, border: `5px solid ${C.gold}`, opacity: lift, boxShadow: `0 0 34px rgba(245,196,81,${0.35 * lift})`}} />
+        <div style={{position: 'absolute', left: 40, top: 34, fontFamily: FONT.ui, fontWeight: 800, fontSize: 26, letterSpacing: 5, color: lift > 0.5 ? C.gold : C.inkSoft}}>SAVINGS</div>
+        <svg width={480} height={230} style={{position: 'absolute', inset: 0}}>
+          <line x1={40} x2={440} y1={150} y2={150} stroke={lift > 0.5 ? C.gold : C.inkSoft} strokeWidth={6} strokeLinecap="round" />
+        </svg>
+      </div>
+      {['z', 'z', 'z'].map((z, i) => {
+        const t = ((f - boring) / 30 + i / 3) % 1;
+        return f > boring ? (
+          <div key={i} style={{position: 'absolute', left: 790 + i * 22 + t * 30, top: 820 - t * 110, opacity: zzz * Math.sin(t * Math.PI), fontFamily: FONT.ui, fontWeight: 800, fontSize: 34 + i * 8, color: C.inkSoft}}>
+            {z}
+          </div>
+        ) : null;
+      })}
+      <Kicker x={540} y={1150} text="Emergency fund" at={saves + 6} size={30} color={C.gold} />
+      <Sfx name="pop" at={0} volume={0.3} />
+      <Sfx name="pop" at={4} volume={0.3} />
+      <Sfx name="pop" at={8} volume={0.3} />
+      <Sfx name="whoosh-soft" at={saves} volume={0.3} />
+      <Sfx name="chime" at={saves + 6} volume={0.35} />
     </AbsoluteFill>
   );
 };

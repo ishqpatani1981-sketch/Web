@@ -47,6 +47,18 @@ const exportOne = async (id: string) => {
   ];
   w(`content/storyboards/${id}.md`, sb.join('\n'));
 
+  // which cut uses which hook (main = first hook; variants name theirs)
+  const usedBy = (hid: string, i: number) =>
+    [i === 0 ? 'main cut' : '', ...(s.variants ?? []).filter((v) => v.hook === hid).map((v) => v.id)].filter(Boolean);
+  // caption footer: general-information note, plus a risk line when the video talks about investing
+  const invests = s.beats.some((b) => /invest/i.test(b.say));
+  const cap = s.publish.caption;
+  const footer = [
+    /advice/i.test(cap) ? '' : 'General info, not personal financial advice. Examples are illustrative.',
+    invests && !/go down|can fall|fall as well/i.test(cap) ? 'Investments can go down as well as up.' : '',
+  ]
+    .filter(Boolean)
+    .join(' ');
   const md: string[] = [
     `# ${String(s.number).padStart(2, '0')} — ${s.title}`,
     '',
@@ -57,13 +69,17 @@ const exportOne = async (id: string) => {
     '',
     s.publish.caption,
     '',
+    ...(footer ? [footer, ''] : []),
     '## Hashtags',
     '',
     s.publish.hashtags.join(' '),
     '',
     '## Hooks (first line)',
     '',
-    ...s.hooks.map((h, i) => `${i + 1}. **${plain(h.show)}** — ${h.why}${i === 0 ? ' _(used in main cut)_' : ''}`),
+    ...s.hooks.map((h, i) => {
+      const u = usedBy(h.id, i);
+      return `${i + 1}. **${plain(h.show)}** — ${h.why}${u.length ? ` _(used in ${u.join(' and ')})_` : ''}`;
+    }),
     '',
     `**Strongest:** ${s.hookPick}`,
     '',
@@ -74,6 +90,12 @@ const exportOne = async (id: string) => {
     '## Fact & calculation log',
     '',
     ...s.facts.map((f) => `- **${f.claim}** — ${f.check}`),
+    '',
+    '## Before you post',
+    '',
+    "- Turn on the platform's AI / synthetic-content label: the voiceover is AI-generated (Speko, Gradium voice).",
+    '- Subtitles are burned in, so leave the platform\'s auto-captions off to avoid doubled text.',
+    '- Upload the MP4 as it is: 1080×1920, 30 fps, H.264 + AAC, mixed to −14 LUFS. No logo or watermark is burned in.',
     '',
   ];
   w(`content/metadata/${id}.md`, md.join('\n'));

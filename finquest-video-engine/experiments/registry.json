@@ -49,12 +49,12 @@
     "video": "v03",
     "control": "renders/video-03/FINQUEST_03_small-spending.mp4",
     "treatment": "renders/video-03/FINQUEST_03_small-spending_B.mp4",
-    "label": "Hook B (direct \"you\") + £140 opening vs. Hook A (paradox)",
+    "label": "Hook B (direct question) + £140 opening vs. Hook A (paradox)",
     "changes": [
-      "hook a → b: \"You probably spend one hundred and forty pounds a month without noticing.\"",
+      "hook a → b: \"Could three small habits be costing you one hundred and forty pounds a month?\"",
       "opening scene → monthly"
     ],
-    "hypothesis": "Hook B (direct \"you\") + £140 opening vs. Hook A (paradox): the change improves the hook-hold (3-second) rate without lowering completion.",
+    "hypothesis": "Hook B (direct question) + £140 opening vs. Hook A (paradox): the change improves the hook-hold (3-second) rate without lowering completion.",
     "primaryMetric": "three_second_rate",
     "status": "planned",
     "notes": ""
@@ -154,12 +154,12 @@
     "video": "v10",
     "control": "renders/video-10/FINQUEST_10_emergency-fund.mp4",
     "treatment": "renders/video-10/FINQUEST_10_emergency-fund_B.mp4",
-    "label": "Hook B (direct scenario) vs. Hook A (metaphor) + alt opening",
+    "label": "Hook C (\"boring account\" contrast) + app-tiles opening vs. Hook A (metaphor)",
     "changes": [
-      "hook a → b: \"Your boiler breaks in January. Six hundred pounds. Now what?\"",
-      "opening scene → boilerFirst"
+      "hook a → c: \"The most boring account you own might be the one that saves you.\"",
+      "opening scene → boringAccount"
     ],
-    "hypothesis": "Hook B (direct scenario) vs. Hook A (metaphor) + alt opening: the change improves the hook-hold (3-second) rate without lowering completion.",
+    "hypothesis": "Hook C (\"boring account\" contrast) + app-tiles opening vs. Hook A (metaphor): the change improves the hook-hold (3-second) rate without lowering completion.",
     "primaryMetric": "three_second_rate",
     "status": "planned",
     "notes": ""

@@ -20,7 +20,7 @@ Educational, not financial advice.
 ## Hooks (first line)
 
 1. **Your £20 note is shrinking. Not the paper. What it can buy.** — A literal-sounding claim that is visually surprising (a shrinking note), immediately reframed into the real idea. Creates a "wait, what?" without being clickbait. _(used in main cut)_
-2. **This basket cost £20. Ten years later, the same basket costs almost £27.** — Concrete and honest, but needs the "hypothetical 3%" caveat early, which slows the hook.
+2. **This basket cost £20. Ten years later, the same basket costs almost £27.** — Concrete and honest, but needs the "hypothetical 3%" caveat early, which slows the hook. _(used in B)_
 3. **Money doesn't sit still. It loses value while you're not looking.** — Intriguing but vague — no number or object to anchor it.
 
 **Strongest:** Hook A. The shrinking-note image is a strong sound-off visual and the twist ("not the paper") defines inflation in eight words.
@@ -37,3 +37,9 @@ Educational, not financial advice.
 - **UK CPI 11.1% in the 12 months to October 2022, highest in over 40 years** — ONS Consumer price inflation bulletin, October 2022: CPI rose 11.1%; widely reported as the highest since 1981 (41 years) ✓
 - **Bank of England inflation target 2%** — Government-set CPI target of 2% ✓
 - **3% a year** — Labelled "imagine" — hypothetical round number.
+
+## Before you post
+
+- Turn on the platform's AI / synthetic-content label: the voiceover is AI-generated (Speko, Gradium voice).
+- Subtitles are burned in, so leave the platform's auto-captions off to avoid doubled text.
+- Upload the MP4 as it is: 1080×1920, 30 fps, H.264 + AAC, mixed to −14 LUFS. No logo or watermark is burned in.
