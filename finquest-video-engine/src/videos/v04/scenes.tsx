@@ -109,8 +109,15 @@ export const Rise: React.FC = () => {
 export const Ten: React.FC = () => {
   const {f, word} = useScene();
   const eighty = word('ten', 'eighty-eight');
-  const run = prog(f, 0, Math.max(30, eighty - 2), EASE.inOut);
+  const span = Math.max(30, eighty - 2);
+  const run = prog(f, 0, span, EASE.inOut);
   const yr = 1 + run * 9;
+  // the year shown is the conveyor tick nearest the basket; `ticks` holds the frame each new year (2…10) first shows
+  const yearAt = (fr: number) => Math.round(1 + 9 * prog(fr, 0, span, EASE.inOut));
+  const ticks = Array.from({length: 9}, (_, i) => {
+    for (let fr = 0; fr <= span; fr++) if (yearAt(fr) >= i + 2) return fr;
+    return span;
+  });
   const shift = 360 + run * 9 * 360;
   return (
     <AbsoluteFill>
@@ -128,11 +135,12 @@ export const Ten: React.FC = () => {
         })}
         <Basket x={540} y={G - 130} s={1.35} items={['bread', 'milk', 'apple', 'cheese', 'eggs', 'pasta']} />
         <Burst x={540} y={560} at={eighty} color={C.red} n={12} r={200} />
-        <Tag x={540} y={560} text={money(price(yr))} accent={C.red} s={1.8} />
-        <Txt x={540} y={380} text={`Year ${Math.floor(yr)}`} size={44} color={C.inkSoft} />
+        {/* the tag steps with the year label (and the tick SFX) so every frame shows a true pair: Year n → 20 × 1.03^n */}
+        <Tag x={540} y={560} text={money(price(yearAt(f)))} accent={C.red} s={1.8} />
+        <Txt x={540} y={380} text={`Year ${yearAt(f)}`} size={44} color={C.inkSoft} />
       </Camera>
-      {Array.from({length: 9}, (_, i) => (
-        <Sfx key={i} name="tick" at={Math.round(((i + 1) / 9) * Math.max(30, eighty - 2))} volume={0.25} />
+      {ticks.map((at, i) => (
+        <Sfx key={i} name="tick" at={at} volume={0.25} />
       ))}
       <Sfx name="impact" at={eighty} volume={0.4} />
     </AbsoluteFill>
