@@ -30,6 +30,6 @@
 | 6 | ellaend | `ellaend` | cut | Ella's snowball rolls in slightly bigger: £229,000. Side-by-side "put in" bars: £12,000 vs £44,400 (27%). |
 | 7 | why | `why` | blur | Zoom into Ella's lane ages 18–28: a highlighted "+10 years" bracket where her snowball already rolls while Noah's lane is empty. |
 | 8 | honest | `honest` | cut | A rate slider moves from 7% to 6%; the two pots re-balance live — Noah's £163,000 now edges Ella's £150,000. |
-| 9 | point | `point` | wipe | Two "effort" bars: Ella's 10 years vs Noah's 37 years, with near-equal outcome bars beside them. |
+| 9 | point | `point` | wipe | Two "effort" bars grow: Ella's 10 years vs Noah's 37 years; pill "Similar results at 6% or 7%". |
 | 10 | best | `best` | cut | A third runner (outline only) starts at 18 and never stops: the biggest snowball. "Early + consistent". |
 | 11 | end | `end` | iris | Hourglass beside a wallet; the wallet can refill, the hourglass cannot. Closing headline. |
