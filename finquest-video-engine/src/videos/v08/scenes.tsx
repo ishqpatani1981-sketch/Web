@@ -409,11 +409,11 @@ export const End: React.FC = () => {
         <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
           <line x1={60} y1={G} x2={1020} y2={G} stroke={C.ink} strokeWidth={4} opacity={0.4} />
         </svg>
-        {/* left: flashy car, hidden weights */}
+        {/* left: flashy car, hidden weights (generic debts, same labels as the definition scene; not Leo's figures) */}
         <Car x={300} y={G - 90} s={0.85} o={prog(f, 0, 8)} />
         <Figure x={160} y={G} scale={0.7} pose={idle(pose('cheer'), f / 30)} facing={1} expression="happy" />
         {[0, 1, 2].map((i) => (
-          <Weight key={i} x={220 + i * 120} y={G + 110} s={0.5} text={['£6k', '£500', '£2k'][i]} o={reveal} />
+          <Weight key={i} x={220 + i * 120} y={G + 110} s={0.5} text={['LOAN', 'CAR', 'CARD'][i]} o={reveal} />
         ))}
         <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: reveal}}>
           {[0, 1, 2].map((i) => (
