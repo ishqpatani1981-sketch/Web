@@ -1,8 +1,8 @@
 stream|codec_name=h264|width=1080|height=1920|pix_fmt=yuv420p|r_frame_rate=30/1|
 stream|codec_name=aac|sample_rate=48000|r_frame_rate=0/0
-format|duration=56.300000|size=116120996|bit_rate=16500319
+format|duration=56.300000|size=115586925|bit_rate=16424429
 
-[Parsed_ebur128_0 @ 0x563dcf526500] Summary:
+[Parsed_ebur128_0 @ 0x56030e7ba500] Summary:
 
   Integrated loudness:
     I:         -14.0 LUFS
