@@ -43,10 +43,10 @@ export const script: VideoScript = {
   ],
   hooks: [
     {id: 'a', say: "Fifty pounds. Six things. You can't afford them all. Ready?", show: "£50. Six things. You can't afford them all. Ready?", why: 'Turns the lesson into a game with a clear rule and stakes; the viewer plays along, which drives completion.'},
-    {id: 'b', say: 'Most people get at least one of these wrong.', show: 'Most people get at least one of these wrong.', why: 'Strong challenge, but "most people" implies a statistic we do not have — rejected for accuracy.'},
+    {id: 'b', say: 'Think you can tell a need from a want? Try these six.', show: 'Think you can tell a need from a want? Try these six.', why: 'A direct challenge, but with no £50 limit nothing has to be cut, so the stakes are lower than A.'},
     {id: 'c', say: 'Need? Or want? You have one second for each.', show: 'Need? Or want? One second each.', why: 'Fast and game-like, but the budget constraint (the real lesson) is missing.'},
   ],
-  hookPick: 'Hook A. It sets the rules, the budget and the stakes in four seconds and invites participation. Hook B was rejected because it implies an unsupported statistic.',
+  hookPick: 'Hook A. It sets the rules, the budget and the stakes in four seconds and invites participation. Hook B challenges the viewer too, but without a budget nothing is at stake.',
   variants: [{id: 'B', label: 'Hook C (speed challenge) vs. Hook A (budget challenge) + alt opening', hook: 'c', opening: 'speedRound'}],
   publish: {
     titles: ['£50. Six things. Can you afford them?', 'Needs vs wants: the £50 challenge', 'Swipe: need or want?'],

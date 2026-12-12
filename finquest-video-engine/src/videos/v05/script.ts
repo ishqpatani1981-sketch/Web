@@ -37,7 +37,7 @@ export const script: VideoScript = {
   ],
   hooks: [
     {id: 'a', say: 'Same wage. Same bills. One of them saves more than three times as much. Here\'s the only difference.', show: 'Same wage. Same bills. One saves more than 3× as much. Here’s the only difference.', why: 'Controlled comparison + a "single variable" promise is irresistible: the viewer wants to find the one difference.'},
-    {id: 'b', say: "If you save what's left at the end of the month, you'll probably save almost nothing.", show: "Save what's left at the end of the month? You'll probably save almost nothing.", why: 'Calls out a common habit, but sounds preachy and lacks the comparison visual.'},
+    {id: 'b', say: "Nothing left to save at the end of the month? Try doing it the other way round.", show: "Nothing left to save at the end of the month? Try doing it the other way round.", why: 'Relatable and hints at the fix, but there is no comparison to watch, so it lands slower than A.'},
     {id: 'c', say: 'The order you do two things on payday decides how much you save.', show: 'The order you do two things on payday decides how much you save.', why: 'Clever and accurate, but abstract — the viewer has to imagine it.'},
   ],
   hookPick: 'Hook A — a fair test with one variable, readable instantly via two identical characters.',
