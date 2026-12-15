@@ -209,3 +209,12 @@ http://www.imperialdentalcare.co.uk/ | no qualifying fault/email/Ltd | 2026-12-1
 https://neemdentalclinic.co.uk/ | no qualifying fault/email/Ltd | 2026-12-11
 https://lawyerslondon.uk/ | web design agency (competitor) - skip | 2026-12-11
 https://www.freelancerfinancials.co.uk/ | "Loading form..." only, no email | 2026-12-11
+http://honestrestaurant.co.uk/ | no fault (footer 2026) | 2026-12-15
+https://kapilhairstudio.co.uk/ | 503 temporary booking notice, no Ltd shown | 2026-12-15
+https://www.farmhousepizza-northharrow.co.uk/ | no email published | 2026-12-15
+http://www.krinabeauty.com/ | server error but no email | 2026-12-15
+https://indiangastrokitchen.com/ | no email, no fault | 2026-12-15
+https://sapphirehouserestaurant.co.uk/ | no fault, no Ltd | 2026-12-15
+http://www.nonarosa.com/ | no fault (footer 2026) | 2026-12-15
+http://www.pandas.kitchen/ | possible hidden slider template text, no Ltd shown - held | 2026-12-15
+http://www.ramsrestaurant.co.uk/ | no fault, no Ltd | 2026-12-15
